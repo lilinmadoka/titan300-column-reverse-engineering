@@ -1,0 +1,364 @@
+{
+  "mode": "reliable_baseline",
+  "level": "L3",
+  "cohort": "dev12",
+  "seeds": [
+    722,
+    259,
+    700,
+    551,
+    910,
+    412,
+    846,
+    53,
+    371,
+    698,
+    909,
+    944
+  ],
+  "elapsed_s": 585.6,
+  "summary": {
+    "rel_candidate": {
+      "n": 12,
+      "converged": 12,
+      "mean_total_with_fail0": 0.80673,
+      "mean_total_conv": 0.80673,
+      "sd_total_conv": 0.0385,
+      "min_total_conv": 0.72815,
+      "median_total_conv": 0.81399,
+      "mean_accuracy": 0.81727,
+      "mean_interval": 0.79092,
+      "mean_coverage": 0.9664,
+      "mean_well": 27.42,
+      "total_bound_hits": 9
+    }
+  },
+  "results": [
+    {
+      "level": "L3",
+      "seed": 722,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 722,
+          "acquisitions": 96,
+          "collect_s": 407.08,
+          "fit_s": 302.26,
+          "converged": true,
+          "nfev": 71,
+          "total": 0.77654,
+          "accuracy": 0.77104,
+          "interval": 0.78479,
+          "coverage": 0.9615,
+          "identifiability": {
+            "well": 28,
+            "coarse": 19,
+            "not": 5
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 259,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 259,
+          "acquisitions": 96,
+          "collect_s": 393.2,
+          "fit_s": 396.65,
+          "converged": true,
+          "nfev": 79,
+          "total": 0.77981,
+          "accuracy": 0.79277,
+          "interval": 0.76037,
+          "coverage": 0.9231,
+          "identifiability": {
+            "well": 26,
+            "coarse": 19,
+            "not": 7
+          },
+          "bound_hits": [
+            "c1_lens.hysteresis",
+            "c2_lens.half_width_mm"
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 700,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 700,
+          "acquisitions": 96,
+          "collect_s": 260.76,
+          "fit_s": 138.56,
+          "converged": true,
+          "nfev": 45,
+          "total": 0.76962,
+          "accuracy": 0.77244,
+          "interval": 0.76538,
+          "coverage": 0.9231,
+          "identifiability": {
+            "well": 26,
+            "coarse": 21,
+            "not": 5
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 551,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 551,
+          "acquisitions": 96,
+          "collect_s": 230.12,
+          "fit_s": 154.34,
+          "converged": true,
+          "nfev": 45,
+          "total": 0.83361,
+          "accuracy": 0.8526,
+          "interval": 0.80512,
+          "coverage": 1.0,
+          "identifiability": {
+            "well": 28,
+            "coarse": 19,
+            "not": 5
+          },
+          "bound_hits": [
+            "diffraction_lens.hysteresis",
+            "projector_lens_1.hysteresis"
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 910,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 910,
+          "acquisitions": 96,
+          "collect_s": 207.89,
+          "fit_s": 190.59,
+          "converged": true,
+          "nfev": 55,
+          "total": 0.86776,
+          "accuracy": 0.9093,
+          "interval": 0.80547,
+          "coverage": 0.9808,
+          "identifiability": {
+            "well": 28,
+            "coarse": 19,
+            "not": 5
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 412,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 412,
+          "acquisitions": 96,
+          "collect_s": 0.0,
+          "fit_s": 302.28,
+          "converged": true,
+          "nfev": 60,
+          "total": 0.82317,
+          "accuracy": 0.84291,
+          "interval": 0.79355,
+          "coverage": 0.9808,
+          "identifiability": {
+            "well": 28,
+            "coarse": 19,
+            "not": 5
+          },
+          "bound_hits": [
+            "mini_condenser.hysteresis"
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 846,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 846,
+          "acquisitions": 96,
+          "collect_s": 392.31,
+          "fit_s": 191.04,
+          "converged": true,
+          "nfev": 43,
+          "total": 0.84003,
+          "accuracy": 0.86067,
+          "interval": 0.80907,
+          "coverage": 1.0,
+          "identifiability": {
+            "well": 28,
+            "coarse": 19,
+            "not": 5
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 53,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 53,
+          "acquisitions": 96,
+          "collect_s": 0.0,
+          "fit_s": 166.07,
+          "converged": true,
+          "nfev": 37,
+          "total": 0.82933,
+          "accuracy": 0.84449,
+          "interval": 0.80659,
+          "coverage": 0.9808,
+          "identifiability": {
+            "well": 28,
+            "coarse": 19,
+            "not": 5
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 371,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 371,
+          "acquisitions": 96,
+          "collect_s": 0.0,
+          "fit_s": 126.74,
+          "converged": true,
+          "nfev": 33,
+          "total": 0.79567,
+          "accuracy": 0.78691,
+          "interval": 0.80879,
+          "coverage": 1.0,
+          "identifiability": {
+            "well": 27,
+            "coarse": 20,
+            "not": 5
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 698,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 698,
+          "acquisitions": 96,
+          "collect_s": 0.0,
+          "fit_s": 304.65,
+          "converged": true,
+          "nfev": 69,
+          "total": 0.80481,
+          "accuracy": 0.80543,
+          "interval": 0.80388,
+          "coverage": 0.9808,
+          "identifiability": {
+            "well": 28,
+            "coarse": 19,
+            "not": 5
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 909,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 909,
+          "acquisitions": 96,
+          "collect_s": 0.0,
+          "fit_s": 359.8,
+          "converged": true,
+          "nfev": 67,
+          "total": 0.72815,
+          "accuracy": 0.71087,
+          "interval": 0.75407,
+          "coverage": 0.8846,
+          "identifiability": {
+            "well": 26,
+            "coarse": 19,
+            "not": 7
+          },
+          "bound_hits": [
+            "c1_lens.hysteresis"
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 944,
+      "arms": {
+        "rel_candidate": {
+          "arm": "rel_candidate",
+          "level": "L3",
+          "seed": 944,
+          "acquisitions": 96,
+          "collect_s": 0.0,
+          "fit_s": 162.79,
+          "converged": true,
+          "nfev": 25,
+          "total": 0.83228,
+          "accuracy": 0.85785,
+          "interval": 0.79392,
+          "coverage": 0.9808,
+          "identifiability": {
+            "well": 28,
+            "coarse": 18,
+            "not": 6
+          },
+          "bound_hits": [
+            "mini_condenser.hysteresis",
+            "objective_lens.hysteresis",
+            "projector_lens_2.hysteresis"
+          ]
+        }
+      }
+    }
+  ]
+}

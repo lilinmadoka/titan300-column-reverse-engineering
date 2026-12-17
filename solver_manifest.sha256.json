@@ -1,0 +1,13 @@
+{
+  "sealed_source": "tools/titan_next/submission_bundle",
+  "files": {
+    "solve.py": "278d68a606a73b38393ffb6c9b3a09e1dd2ac8296d545a78eca3c6d169109168",
+    "client.py": "6496dd63750de6d8737fe2c0d167b858cb9ffb11de36b3e5cf04b6f24dd3937e",
+    "physics.py": "2abeb704a44fcb3e6a73d0df2c5a461bb798cde2cf6dd2d1e467ce8e63af329a",
+    "ml_module.py": "5786c818430e82a59c618678d3d4ef2e4422e70f1c38708904fdbe7494c98cde",
+    "l1_solver.py": "d193b86d22b823a50f55cfa67a4e88951208413930ff596c1bb30acb775eba0f",
+    "oracle_compat.py": "847697a124bf25131827bdee0298900513175a216d4b7273022d7cf2135f19e0",
+    "models/ml_L2.json": "62c68816dd447ca51033e8e362b58d07bb98a758b8e525f8f528f43f295af269",
+    "models/ml_L3.json": "8f33b77f31dd4366115642ef6d14a66d855cd6fb733a1135c2294c9d96ff7e6b"
+  }
+}

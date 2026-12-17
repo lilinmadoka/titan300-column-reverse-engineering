@@ -1,0 +1,983 @@
+{
+  "generated_utc": "2026-12-16 05:37 UTC",
+  "frozen_code_and_model_sha256": {
+    "tools/titan_next/physics.py": "02d8234960467b14bce2677afb63cf80aa57096084f876f9348dfb5d877cae78",
+    "tools/titan_next/ml_module.py": "b27f1a01f6171a220baac66b0f9d37a53c780a149cca35cc0beb96ac40426900",
+    "tools/titan_next/client.py": "4fda9b03d7d6d4c29b5589b386f95375510ebb7030236685867b5effaadced5e",
+    "outputs/titan_next/models/ml_L2.json": "8f2a3531374a02742df2c17a23c489943852f8565a8f4651518952c441f7cbd3",
+    "outputs/titan_next/models/ml_L3.json": "ce335c7d38b172be43b748bba6344812e7e358e1a6a0fdb01f673450618bba85"
+  },
+  "held_out_L2": [
+    428,
+    10,
+    195,
+    990,
+    841,
+    98,
+    579,
+    995
+  ],
+  "held_out_L3": [
+    831,
+    183,
+    284,
+    216,
+    799,
+    649
+  ],
+  "elapsed_s": 110.5,
+  "summary": {
+    "L2": {
+      "ml_full": {
+        "n": 8,
+        "converged": 8,
+        "mean_total_with_fail0": 0.96037,
+        "mean_total_conv": 0.96037,
+        "median_total_conv": 0.97027,
+        "sd_total_conv": 0.02351,
+        "min_total_conv": 0.91634,
+        "max_total_conv": 0.9792,
+        "mean_accuracy": 0.9666,
+        "mean_interval": 0.95101,
+        "mean_coverage": 0.8599,
+        "mean_well": 32.62,
+        "total_not": 0,
+        "total_bound_hits": 0
+      },
+      "physics_v2_pure": {
+        "n": 8,
+        "converged": 8,
+        "mean_total_with_fail0": 0.93614,
+        "mean_total_conv": 0.93614,
+        "median_total_conv": 0.94314,
+        "sd_total_conv": 0.03665,
+        "min_total_conv": 0.88291,
+        "max_total_conv": 0.97227,
+        "mean_accuracy": 0.94794,
+        "mean_interval": 0.91844,
+        "mean_coverage": 0.7803,
+        "mean_well": 31.88,
+        "total_not": 0,
+        "total_bound_hits": 0
+      }
+    },
+    "L3": {
+      "ml_full": {
+        "n": 6,
+        "converged": 6,
+        "mean_total_with_fail0": 0.96597,
+        "mean_total_conv": 0.96597,
+        "median_total_conv": 0.96626,
+        "sd_total_conv": 0.00868,
+        "min_total_conv": 0.95275,
+        "max_total_conv": 0.97749,
+        "mean_accuracy": 0.97305,
+        "mean_interval": 0.95535,
+        "mean_coverage": 0.9808,
+        "mean_well": 47.17,
+        "total_not": 0,
+        "total_bound_hits": 0
+      },
+      "physics_v2_pure": {
+        "n": 6,
+        "converged": 6,
+        "mean_total_with_fail0": 0.93687,
+        "mean_total_conv": 0.93687,
+        "median_total_conv": 0.93865,
+        "sd_total_conv": 0.02218,
+        "min_total_conv": 0.91059,
+        "max_total_conv": 0.96408,
+        "mean_accuracy": 0.94895,
+        "mean_interval": 0.91873,
+        "mean_coverage": 0.8173,
+        "mean_well": 48.33,
+        "total_not": 0,
+        "total_bound_hits": 0
+      }
+    }
+  },
+  "results": [
+    {
+      "level": "L2",
+      "seed": 428,
+      "acquisitions": 101,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 22,
+        "init_source": "ml_warm_start",
+        "total": 0.9792,
+        "accuracy": 0.9888,
+        "interval": 0.9648,
+        "coverage": 1.0,
+        "mean_abs_z": 0.368,
+        "identifiability": {
+          "well": 33,
+          "coarse": 0,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 88,
+        "au_matched": 13,
+        "au_raw": 13,
+        "radius_used": 8,
+        "worst3": [
+          {
+            "param": "c3_lens.z_mm",
+            "tot": 0.9207,
+            "err_sp": 0.082,
+            "sig_sp": 0.082,
+            "cov": true
+          },
+          {
+            "param": "projector_lens_1.z_mm",
+            "tot": 0.9326,
+            "err_sp": 0.026,
+            "sig_sp": 0.149,
+            "cov": true
+          },
+          {
+            "param": "intermediate_lens.z_mm",
+            "tot": 0.936,
+            "err_sp": 0.025,
+            "sig_sp": 0.14,
+            "cov": true
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 36,
+        "total": 0.97227,
+        "accuracy": 0.97976,
+        "interval": 0.96104,
+        "coverage": 1.0,
+        "identifiability": {
+          "well": 32,
+          "coarse": 1,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L2",
+      "seed": 10,
+      "acquisitions": 101,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 26,
+        "init_source": "ml_warm_start",
+        "total": 0.97105,
+        "accuracy": 0.97178,
+        "interval": 0.96995,
+        "coverage": 0.9697,
+        "mean_abs_z": 0.87,
+        "identifiability": {
+          "well": 33,
+          "coarse": 0,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 88,
+        "au_matched": 13,
+        "au_raw": 13,
+        "radius_used": 7,
+        "worst3": [
+          {
+            "param": "projector_lens_2.z_mm",
+            "tot": 0.8764,
+            "err_sp": 0.138,
+            "sig_sp": 0.114,
+            "cov": true
+          },
+          {
+            "param": "projector_lens_1.z_mm",
+            "tot": 0.8818,
+            "err_sp": 0.13,
+            "sig_sp": 0.112,
+            "cov": true
+          },
+          {
+            "param": "intermediate_lens.z_mm",
+            "tot": 0.8847,
+            "err_sp": 0.128,
+            "sig_sp": 0.106,
+            "cov": true
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 32,
+        "total": 0.96771,
+        "accuracy": 0.96857,
+        "interval": 0.96641,
+        "coverage": 1.0,
+        "identifiability": {
+          "well": 32,
+          "coarse": 1,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L2",
+      "seed": 195,
+      "acquisitions": 101,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 29,
+        "init_source": "ml_warm_start",
+        "total": 0.97865,
+        "accuracy": 0.98682,
+        "interval": 0.96638,
+        "coverage": 1.0,
+        "mean_abs_z": 0.328,
+        "identifiability": {
+          "well": 32,
+          "coarse": 1,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 88,
+        "au_matched": 13,
+        "au_raw": 13,
+        "radius_used": 8,
+        "worst3": [
+          {
+            "param": "projector_lens_2.z_mm",
+            "tot": 0.9022,
+            "err_sp": 0.08,
+            "sig_sp": 0.141,
+            "cov": true
+          },
+          {
+            "param": "projector_lens_1.z_mm",
+            "tot": 0.9079,
+            "err_sp": 0.073,
+            "sig_sp": 0.138,
+            "cov": true
+          },
+          {
+            "param": "intermediate_lens.z_mm",
+            "tot": 0.9141,
+            "err_sp": 0.066,
+            "sig_sp": 0.13,
+            "cov": true
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 33,
+        "total": 0.96727,
+        "accuracy": 0.97118,
+        "interval": 0.96141,
+        "coverage": 1.0,
+        "identifiability": {
+          "well": 32,
+          "coarse": 1,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L2",
+      "seed": 990,
+      "acquisitions": 101,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 38,
+        "init_source": "ml_warm_start",
+        "total": 0.95847,
+        "accuracy": 0.9559,
+        "interval": 0.96231,
+        "coverage": 0.8485,
+        "mean_abs_z": 1.214,
+        "identifiability": {
+          "well": 32,
+          "coarse": 1,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 88,
+        "au_matched": 13,
+        "au_raw": 13,
+        "radius_used": 8,
+        "worst3": [
+          {
+            "param": "projector_lens_2.z_mm",
+            "tot": 0.8255,
+            "err_sp": 0.215,
+            "sig_sp": 0.128,
+            "cov": true
+          },
+          {
+            "param": "projector_lens_1.z_mm",
+            "tot": 0.8325,
+            "err_sp": 0.205,
+            "sig_sp": 0.125,
+            "cov": true
+          },
+          {
+            "param": "intermediate_lens.z_mm",
+            "tot": 0.8384,
+            "err_sp": 0.198,
+            "sig_sp": 0.119,
+            "cov": true
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 36,
+        "total": 0.89646,
+        "accuracy": 0.91824,
+        "interval": 0.86379,
+        "coverage": 0.4848,
+        "identifiability": {
+          "well": 31,
+          "coarse": 2,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L2",
+      "seed": 841,
+      "acquisitions": 101,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 29,
+        "init_source": "ml_warm_start",
+        "total": 0.97701,
+        "accuracy": 0.98468,
+        "interval": 0.96552,
+        "coverage": 1.0,
+        "mean_abs_z": 0.442,
+        "identifiability": {
+          "well": 32,
+          "coarse": 1,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 88,
+        "au_matched": 13,
+        "au_raw": 13,
+        "radius_used": 7,
+        "worst3": [
+          {
+            "param": "mini_condenser.z_mm",
+            "tot": 0.9076,
+            "err_sp": 0.097,
+            "sig_sp": 0.093,
+            "cov": true
+          },
+          {
+            "param": "projector_lens_2.z_mm",
+            "tot": 0.9231,
+            "err_sp": 0.044,
+            "sig_sp": 0.145,
+            "cov": true
+          },
+          {
+            "param": "projector_lens_1.z_mm",
+            "tot": 0.9252,
+            "err_sp": 0.042,
+            "sig_sp": 0.141,
+            "cov": true
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 32,
+        "total": 0.96787,
+        "accuracy": 0.9727,
+        "interval": 0.96064,
+        "coverage": 1.0,
+        "identifiability": {
+          "well": 32,
+          "coarse": 1,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L2",
+      "seed": 98,
+      "acquisitions": 101,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 28,
+        "init_source": "ml_warm_start",
+        "total": 0.91634,
+        "accuracy": 0.93214,
+        "interval": 0.89263,
+        "coverage": 0.5152,
+        "mean_abs_z": 1.916,
+        "identifiability": {
+          "well": 33,
+          "coarse": 0,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 88,
+        "au_matched": 13,
+        "au_raw": 13,
+        "radius_used": 7,
+        "worst3": [
+          {
+            "param": "projector_lens_2.z_mm",
+            "tot": 0.6232,
+            "err_sp": 0.318,
+            "sig_sp": 0.121,
+            "cov": false
+          },
+          {
+            "param": "projector_lens_1.z_mm",
+            "tot": 0.6285,
+            "err_sp": 0.312,
+            "sig_sp": 0.119,
+            "cov": false
+          },
+          {
+            "param": "intermediate_lens.z_mm",
+            "tot": 0.639,
+            "err_sp": 0.297,
+            "sig_sp": 0.112,
+            "cov": false
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 37,
+        "total": 0.91902,
+        "accuracy": 0.93394,
+        "interval": 0.89665,
+        "coverage": 0.6364,
+        "identifiability": {
+          "well": 32,
+          "coarse": 1,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L2",
+      "seed": 579,
+      "acquisitions": 101,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 26,
+        "init_source": "ml_warm_start",
+        "total": 0.93273,
+        "accuracy": 0.9418,
+        "interval": 0.91914,
+        "coverage": 0.5455,
+        "mean_abs_z": 1.706,
+        "identifiability": {
+          "well": 33,
+          "coarse": 0,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 88,
+        "au_matched": 13,
+        "au_raw": 13,
+        "radius_used": 8,
+        "worst3": [
+          {
+            "param": "projector_lens_2.z_mm",
+            "tot": 0.6937,
+            "err_sp": 0.279,
+            "sig_sp": 0.119,
+            "cov": false
+          },
+          {
+            "param": "projector_lens_1.z_mm",
+            "tot": 0.6954,
+            "err_sp": 0.274,
+            "sig_sp": 0.116,
+            "cov": false
+          },
+          {
+            "param": "intermediate_lens.z_mm",
+            "tot": 0.7052,
+            "err_sp": 0.262,
+            "sig_sp": 0.11,
+            "cov": false
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 30,
+        "total": 0.88291,
+        "accuracy": 0.90952,
+        "interval": 0.84299,
+        "coverage": 0.5152,
+        "identifiability": {
+          "well": 32,
+          "coarse": 1,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L2",
+      "seed": 995,
+      "acquisitions": 99,
+      "elapsed_s": 85.51,
+      "ml_full": {
+        "converged": true,
+        "nfev": 39,
+        "init_source": "ml_warm_start",
+        "total": 0.96949,
+        "accuracy": 0.97091,
+        "interval": 0.96735,
+        "coverage": 1.0,
+        "mean_abs_z": 0.76,
+        "identifiability": {
+          "well": 33,
+          "coarse": 0,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 86,
+        "au_matched": 13,
+        "au_raw": 13,
+        "radius_used": 7,
+        "worst3": [
+          {
+            "param": "projector_lens_2.z_mm",
+            "tot": 0.8699,
+            "err_sp": 0.142,
+            "sig_sp": 0.126,
+            "cov": true
+          },
+          {
+            "param": "projector_lens_1.z_mm",
+            "tot": 0.8782,
+            "err_sp": 0.13,
+            "sig_sp": 0.123,
+            "cov": true
+          },
+          {
+            "param": "intermediate_lens.z_mm",
+            "tot": 0.886,
+            "err_sp": 0.12,
+            "sig_sp": 0.117,
+            "cov": true
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 31,
+        "total": 0.9156,
+        "accuracy": 0.92958,
+        "interval": 0.89462,
+        "coverage": 0.6061,
+        "identifiability": {
+          "well": 32,
+          "coarse": 1,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 831,
+      "acquisitions": 187,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 42,
+        "init_source": "current_start",
+        "total": 0.96591,
+        "accuracy": 0.97225,
+        "interval": 0.9564,
+        "coverage": 1.0,
+        "mean_abs_z": 0.531,
+        "identifiability": {
+          "well": 46,
+          "coarse": 6,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 144,
+        "au_matched": 18,
+        "au_raw": 18,
+        "radius_used": 40,
+        "worst3": [
+          {
+            "param": "c1_lens.z_mm",
+            "tot": 0.7716,
+            "err_sp": 0.246,
+            "sig_sp": 0.253,
+            "cov": true
+          },
+          {
+            "param": "c2_lens.z_mm",
+            "tot": 0.8239,
+            "err_sp": 0.175,
+            "sig_sp": 0.217,
+            "cov": true
+          },
+          {
+            "param": "c2_aperture.z_mm",
+            "tot": 0.8384,
+            "err_sp": 0.154,
+            "sig_sp": 0.209,
+            "cov": true
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 54,
+        "total": 0.91059,
+        "accuracy": 0.93335,
+        "interval": 0.87645,
+        "coverage": 0.6538,
+        "identifiability": {
+          "well": 47,
+          "coarse": 5,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 183,
+      "acquisitions": 187,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 47,
+        "init_source": "current_start",
+        "total": 0.96068,
+        "accuracy": 0.97205,
+        "interval": 0.94363,
+        "coverage": 0.9038,
+        "mean_abs_z": 0.629,
+        "identifiability": {
+          "well": 50,
+          "coarse": 2,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 144,
+        "au_matched": 18,
+        "au_raw": 18,
+        "radius_used": 40,
+        "worst3": [
+          {
+            "param": "c2_lens.z_mm",
+            "tot": 0.6774,
+            "err_sp": 0.255,
+            "sig_sp": 0.096,
+            "cov": false
+          },
+          {
+            "param": "gun_deflector.z_mm",
+            "tot": 0.6989,
+            "err_sp": 0.16,
+            "sig_sp": 0.029,
+            "cov": false
+          },
+          {
+            "param": "c1_lens.z_mm",
+            "tot": 0.7181,
+            "err_sp": 0.293,
+            "sig_sp": 0.135,
+            "cov": false
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 45,
+        "total": 0.96408,
+        "accuracy": 0.97599,
+        "interval": 0.94622,
+        "coverage": 0.9423,
+        "identifiability": {
+          "well": 50,
+          "coarse": 2,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 284,
+      "acquisitions": 187,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 29,
+        "init_source": "ml_warm_start",
+        "total": 0.97749,
+        "accuracy": 0.9884,
+        "interval": 0.96113,
+        "coverage": 1.0,
+        "mean_abs_z": 0.338,
+        "identifiability": {
+          "well": 47,
+          "coarse": 5,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 144,
+        "au_matched": 18,
+        "au_raw": 18,
+        "radius_used": 38,
+        "worst3": [
+          {
+            "param": "c1_lens.z_mm",
+            "tot": 0.8759,
+            "err_sp": 0.09,
+            "sig_sp": 0.212,
+            "cov": true
+          },
+          {
+            "param": "c3_lens.hysteresis",
+            "tot": 0.8853,
+            "err_sp": 0.116,
+            "sig_sp": 0.126,
+            "cov": true
+          },
+          {
+            "param": "c2_lens.hysteresis",
+            "tot": 0.9207,
+            "err_sp": 0.055,
+            "sig_sp": 0.131,
+            "cov": true
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 40,
+        "total": 0.91653,
+        "accuracy": 0.94157,
+        "interval": 0.87897,
+        "coverage": 0.6154,
+        "identifiability": {
+          "well": 50,
+          "coarse": 2,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 216,
+      "acquisitions": 187,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 45,
+        "init_source": "current_start",
+        "total": 0.96661,
+        "accuracy": 0.97174,
+        "interval": 0.95891,
+        "coverage": 1.0,
+        "mean_abs_z": 0.615,
+        "identifiability": {
+          "well": 47,
+          "coarse": 5,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 144,
+        "au_matched": 18,
+        "au_raw": 18,
+        "radius_used": 41,
+        "worst3": [
+          {
+            "param": "c3_lens.hysteresis",
+            "tot": 0.8222,
+            "err_sp": 0.208,
+            "sig_sp": 0.153,
+            "cov": true
+          },
+          {
+            "param": "c1_lens.z_mm",
+            "tot": 0.8414,
+            "err_sp": 0.152,
+            "sig_sp": 0.203,
+            "cov": true
+          },
+          {
+            "param": "mini_condenser.z_mm",
+            "tot": 0.8698,
+            "err_sp": 0.146,
+            "sig_sp": 0.118,
+            "cov": true
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 48,
+        "total": 0.92528,
+        "accuracy": 0.92789,
+        "interval": 0.92135,
+        "coverage": 0.7308,
+        "identifiability": {
+          "well": 50,
+          "coarse": 2,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 799,
+      "acquisitions": 187,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 40,
+        "init_source": "current_start",
+        "total": 0.97238,
+        "accuracy": 0.97944,
+        "interval": 0.9618,
+        "coverage": 1.0,
+        "mean_abs_z": 0.551,
+        "identifiability": {
+          "well": 47,
+          "coarse": 5,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 144,
+        "au_matched": 18,
+        "au_raw": 18,
+        "radius_used": 41,
+        "worst3": [
+          {
+            "param": "c3_lens.hysteresis",
+            "tot": 0.8776,
+            "err_sp": 0.118,
+            "sig_sp": 0.148,
+            "cov": true
+          },
+          {
+            "param": "c1_lens.z_mm",
+            "tot": 0.9001,
+            "err_sp": 0.047,
+            "sig_sp": 0.219,
+            "cov": true
+          },
+          {
+            "param": "c2_lens.hysteresis",
+            "tot": 0.9142,
+            "err_sp": 0.078,
+            "sig_sp": 0.108,
+            "cov": true
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 40,
+        "total": 0.9527,
+        "accuracy": 0.95242,
+        "interval": 0.95312,
+        "coverage": 0.9808,
+        "identifiability": {
+          "well": 47,
+          "coarse": 5,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 649,
+      "acquisitions": 187,
+      "elapsed_s": 0.0,
+      "ml_full": {
+        "converged": true,
+        "nfev": 49,
+        "init_source": "current_start",
+        "total": 0.95275,
+        "accuracy": 0.95442,
+        "interval": 0.95026,
+        "coverage": 0.9808,
+        "mean_abs_z": 0.593,
+        "identifiability": {
+          "well": 46,
+          "coarse": 6,
+          "not": 0
+        },
+        "bound_hits": [],
+        "valid_centroids": 144,
+        "au_matched": 18,
+        "au_raw": 18,
+        "radius_used": 38,
+        "worst3": [
+          {
+            "param": "c1_lens.z_mm",
+            "tot": 0.6911,
+            "err_sp": 0.377,
+            "sig_sp": 0.26,
+            "cov": true
+          },
+          {
+            "param": "c2_lens.z_mm",
+            "tot": 0.7139,
+            "err_sp": 0.352,
+            "sig_sp": 0.23,
+            "cov": true
+          },
+          {
+            "param": "c2_aperture.z_mm",
+            "tot": 0.7408,
+            "err_sp": 0.312,
+            "sig_sp": 0.221,
+            "cov": true
+          }
+        ]
+      },
+      "physics_v2_pure": {
+        "converged": true,
+        "nfev": 38,
+        "total": 0.95202,
+        "accuracy": 0.9625,
+        "interval": 0.93629,
+        "coverage": 0.9808,
+        "identifiability": {
+          "well": 46,
+          "coarse": 6,
+          "not": 0
+        },
+        "bound_hits": []
+      }
+    }
+  ]
+}

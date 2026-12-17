@@ -1,0 +1,69 @@
+{
+  "tag": "titan:next:v2",
+  "scope": "Fresh unseen practice dev stress-test sets for tools/titan_next. Zero overlap with 139 previously seen seeds or 14 reserved final holdout seeds.",
+  "order": "ascending sha256('titan:next:v2:{seed}') over 0..999 excluding all 153 forbidden seeds",
+  "excluded_count": 153,
+  "excluded_groups": {
+    "archived_51": 51,
+    "legacy_dev_4": 4,
+    "reserved_holdout_L2_8": 8,
+    "reserved_holdout_L3_6": 6,
+    "holdout80_L1_30": 30,
+    "holdout80_L2_30": 30,
+    "holdout80_L3_20": 20,
+    "spot_check_L2_2": 2,
+    "spot_check_L3_2": 2
+  },
+  "reserved_holdout_L2_UNTOUCHED": [
+    428,
+    10,
+    195,
+    990,
+    841,
+    98,
+    579,
+    995
+  ],
+  "reserved_holdout_L3_UNTOUCHED": [
+    831,
+    183,
+    284,
+    216,
+    799,
+    649
+  ],
+  "legacy_dev_regression": [
+    244,
+    979,
+    424,
+    308
+  ],
+  "dev_L2": [
+    735,
+    696,
+    75,
+    898,
+    146,
+    513,
+    714,
+    105,
+    232,
+    404,
+    556,
+    42
+  ],
+  "dev_L3": [
+    722,
+    259,
+    700,
+    551,
+    910,
+    412,
+    846,
+    53,
+    371,
+    698,
+    909,
+    944
+  ]
+}

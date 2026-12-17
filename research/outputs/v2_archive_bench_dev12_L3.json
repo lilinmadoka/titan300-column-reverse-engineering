@@ -1,0 +1,2014 @@
+{
+  "mode": "v2",
+  "level": "L3",
+  "cohort": "dev12",
+  "seeds": [
+    722,
+    259,
+    700,
+    551,
+    910,
+    412,
+    846,
+    53,
+    371,
+    698,
+    909,
+    944
+  ],
+  "elapsed_s": 1207.9,
+  "summary": {
+    "physics_v2": {
+      "n": 12,
+      "converged": 12,
+      "mean_total_with_fail0": 0.91004,
+      "mean_total_conv": 0.91004,
+      "sd_total_conv": 0.02587,
+      "min_total_conv": 0.86456,
+      "median_total_conv": 0.91351,
+      "mean_accuracy": 0.92686,
+      "mean_interval": 0.88481,
+      "mean_coverage": 0.7083,
+      "mean_well": 45.92,
+      "total_bound_hits": 1
+    },
+    "ablate_no_radius": {
+      "n": 12,
+      "converged": 12,
+      "mean_total_with_fail0": 0.89409,
+      "mean_total_conv": 0.89409,
+      "sd_total_conv": 0.02469,
+      "min_total_conv": 0.85333,
+      "median_total_conv": 0.89851,
+      "mean_accuracy": 0.90358,
+      "mean_interval": 0.87986,
+      "mean_coverage": 0.7436,
+      "mean_well": 44.17,
+      "total_bound_hits": 1
+    },
+    "ablate_no_au_no_rad": {
+      "n": 12,
+      "converged": 12,
+      "mean_total_with_fail0": 0.86052,
+      "mean_total_conv": 0.86052,
+      "sd_total_conv": 0.03934,
+      "min_total_conv": 0.76446,
+      "median_total_conv": 0.86964,
+      "mean_accuracy": 0.87114,
+      "mean_interval": 0.8446,
+      "mean_coverage": 0.9471,
+      "mean_well": 34.33,
+      "total_bound_hits": 0
+    }
+  },
+  "results": [
+    {
+      "level": "L3",
+      "seed": 722,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 722,
+          "acquisitions": 153,
+          "collect_s": 459.5,
+          "fit_s": 405.65,
+          "converged": true,
+          "nfev": 49,
+          "total": 0.87165,
+          "accuracy": 0.88797,
+          "interval": 0.84718,
+          "coverage": 0.5962,
+          "mean_abs_z": 22.647,
+          "identifiability": {
+            "well": 50,
+            "coarse": 2,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 14,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 21,
+          "xy_rms": 1.082,
+          "au_rms": 0.7,
+          "rad_rms": 0.753,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.212,
+              "err_sp": 0.738,
+              "sig_sp": 0.055,
+              "cov": false
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.224,
+              "err_sp": 0.72,
+              "sig_sp": 0.057,
+              "cov": false
+            },
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.31,
+              "err_sp": 0.582,
+              "sig_sp": 0.006,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 722,
+          "acquisitions": 153,
+          "collect_s": 459.5,
+          "fit_s": 351.35,
+          "converged": true,
+          "nfev": 47,
+          "total": 0.89911,
+          "accuracy": 0.92452,
+          "interval": 0.861,
+          "coverage": 0.7885,
+          "mean_abs_z": 11.202,
+          "identifiability": {
+            "well": 50,
+            "coarse": 2,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 14,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 0,
+          "xy_rms": 0.901,
+          "au_rms": 0.671,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.105,
+              "err_sp": 0.893,
+              "sig_sp": 0.004,
+              "cov": false
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.464,
+              "err_sp": 0.418,
+              "sig_sp": 0.089,
+              "cov": false
+            },
+            {
+              "param": "c2_lens.gain",
+              "tot": 0.527,
+              "err_sp": 0.327,
+              "sig_sp": 0.054,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 722,
+          "acquisitions": 153,
+          "collect_s": 459.5,
+          "fit_s": 272.27,
+          "converged": true,
+          "nfev": 43,
+          "total": 0.76446,
+          "accuracy": 0.76657,
+          "interval": 0.7613,
+          "coverage": 0.6154,
+          "mean_abs_z": 24.86,
+          "identifiability": {
+            "well": 39,
+            "coarse": 13,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 14,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.985,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.124,
+              "err_sp": 1.506,
+              "sig_sp": 0.676,
+              "cov": false
+            },
+            {
+              "param": "intermediate_lens.z_mm",
+              "tot": 0.156,
+              "err_sp": 1.415,
+              "sig_sp": 0.663,
+              "cov": false
+            },
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.175,
+              "err_sp": 1.38,
+              "sig_sp": 0.659,
+              "cov": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 259,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 259,
+          "acquisitions": 153,
+          "collect_s": 389.12,
+          "fit_s": 410.64,
+          "converged": true,
+          "nfev": 38,
+          "total": 0.89304,
+          "accuracy": 0.91344,
+          "interval": 0.86245,
+          "coverage": 0.6538,
+          "mean_abs_z": 1.651,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 16,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 22,
+          "xy_rms": 0.859,
+          "au_rms": 0.686,
+          "rad_rms": 0.654,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.51,
+              "err_sp": 0.379,
+              "sig_sp": 0.099,
+              "cov": false
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.521,
+              "err_sp": 0.367,
+              "sig_sp": 0.097,
+              "cov": false
+            },
+            {
+              "param": "intermediate_lens.z_mm",
+              "tot": 0.536,
+              "err_sp": 0.35,
+              "sig_sp": 0.093,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 259,
+          "acquisitions": 153,
+          "collect_s": 389.12,
+          "fit_s": 370.23,
+          "converged": true,
+          "nfev": 38,
+          "total": 0.85547,
+          "accuracy": 0.87338,
+          "interval": 0.82861,
+          "coverage": 0.5577,
+          "mean_abs_z": 2.372,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 16,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 0,
+          "xy_rms": 0.845,
+          "au_rms": 0.686,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.082,
+              "err_sp": 1.271,
+              "sig_sp": 0.466,
+              "cov": false
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.329,
+              "err_sp": 0.838,
+              "sig_sp": 0.403,
+              "cov": false
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.462,
+              "err_sp": 0.715,
+              "sig_sp": 0.376,
+              "cov": true
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 259,
+          "acquisitions": 153,
+          "collect_s": 389.12,
+          "fit_s": 392.8,
+          "converged": true,
+          "nfev": 41,
+          "total": 0.84717,
+          "accuracy": 0.83982,
+          "interval": 0.8582,
+          "coverage": 0.9808,
+          "mean_abs_z": 0.719,
+          "identifiability": {
+            "well": 34,
+            "coarse": 18,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 16,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.816,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.219,
+              "err_sp": 1.333,
+              "sig_sp": 0.658,
+              "cov": false
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.29,
+              "err_sp": 0.932,
+              "sig_sp": 0.601,
+              "cov": true
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.362,
+              "err_sp": 0.817,
+              "sig_sp": 0.584,
+              "cov": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 700,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 700,
+          "acquisitions": 153,
+          "collect_s": 365.27,
+          "fit_s": 454.01,
+          "converged": true,
+          "nfev": 28,
+          "total": 0.92756,
+          "accuracy": 0.94697,
+          "interval": 0.89844,
+          "coverage": 0.75,
+          "mean_abs_z": 1.114,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 12,
+          "au_matched": 17,
+          "au_raw": 17,
+          "radius_used": 21,
+          "xy_rms": 1.011,
+          "au_rms": 0.788,
+          "rad_rms": 0.55,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.623,
+              "err_sp": 0.303,
+              "sig_sp": 0.11,
+              "cov": false
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.659,
+              "err_sp": 0.282,
+              "sig_sp": 0.109,
+              "cov": false
+            },
+            {
+              "param": "intermediate_lens.z_mm",
+              "tot": 0.667,
+              "err_sp": 0.271,
+              "sig_sp": 0.104,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 700,
+          "acquisitions": 153,
+          "collect_s": 365.27,
+          "fit_s": 466.53,
+          "converged": true,
+          "nfev": 40,
+          "total": 0.89792,
+          "accuracy": 0.89769,
+          "interval": 0.89826,
+          "coverage": 0.7692,
+          "mean_abs_z": 1.192,
+          "identifiability": {
+            "well": 43,
+            "coarse": 9,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 12,
+          "au_matched": 17,
+          "au_raw": 17,
+          "radius_used": 0,
+          "xy_rms": 0.991,
+          "au_rms": 0.792,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.236,
+              "err_sp": 1.111,
+              "sig_sp": 0.694,
+              "cov": true
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.439,
+              "err_sp": 0.697,
+              "sig_sp": 0.555,
+              "cov": true
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.527,
+              "err_sp": 0.567,
+              "sig_sp": 0.495,
+              "cov": true
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 700,
+          "acquisitions": 153,
+          "collect_s": 365.27,
+          "fit_s": 390.24,
+          "converged": true,
+          "nfev": 33,
+          "total": 0.86806,
+          "accuracy": 0.87922,
+          "interval": 0.85132,
+          "coverage": 1.0,
+          "mean_abs_z": 0.486,
+          "identifiability": {
+            "well": 33,
+            "coarse": 19,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 12,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.903,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.306,
+              "err_sp": 0.867,
+              "sig_sp": 0.772,
+              "cov": true
+            },
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.436,
+              "err_sp": 0.677,
+              "sig_sp": 0.651,
+              "cov": true
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.461,
+              "err_sp": 0.631,
+              "sig_sp": 0.667,
+              "cov": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 551,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 551,
+          "acquisitions": 153,
+          "collect_s": 410.38,
+          "fit_s": 507.36,
+          "converged": true,
+          "nfev": 45,
+          "total": 0.91489,
+          "accuracy": 0.92459,
+          "interval": 0.90034,
+          "coverage": 0.6346,
+          "mean_abs_z": 1.889,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 12,
+          "au_matched": 17,
+          "au_raw": 17,
+          "radius_used": 21,
+          "xy_rms": 0.785,
+          "au_rms": 0.77,
+          "rad_rms": 0.509,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "gun_deflector.z_mm",
+              "tot": 0.539,
+              "err_sp": 0.308,
+              "sig_sp": 0.044,
+              "cov": false
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.725,
+              "err_sp": 0.349,
+              "sig_sp": 0.196,
+              "cov": true
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.728,
+              "err_sp": 0.35,
+              "sig_sp": 0.184,
+              "cov": true
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 551,
+          "acquisitions": 153,
+          "collect_s": 410.38,
+          "fit_s": 466.86,
+          "converged": true,
+          "nfev": 49,
+          "total": 0.93084,
+          "accuracy": 0.93538,
+          "interval": 0.92403,
+          "coverage": 0.7885,
+          "mean_abs_z": 1.155,
+          "identifiability": {
+            "well": 44,
+            "coarse": 8,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 12,
+          "au_matched": 17,
+          "au_raw": 17,
+          "radius_used": 0,
+          "xy_rms": 0.771,
+          "au_rms": 0.772,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.658,
+              "err_sp": 0.393,
+              "sig_sp": 0.362,
+              "cov": true
+            },
+            {
+              "param": "c3_lens.z_mm",
+              "tot": 0.793,
+              "err_sp": 0.246,
+              "sig_sp": 0.174,
+              "cov": true
+            },
+            {
+              "param": "intermediate_lens.z_mm",
+              "tot": 0.794,
+              "err_sp": 0.245,
+              "sig_sp": 0.12,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 551,
+          "acquisitions": 153,
+          "collect_s": 410.38,
+          "fit_s": 331.97,
+          "converged": true,
+          "nfev": 36,
+          "total": 0.86649,
+          "accuracy": 0.88603,
+          "interval": 0.83719,
+          "coverage": 0.9423,
+          "mean_abs_z": 10.579,
+          "identifiability": {
+            "well": 35,
+            "coarse": 17,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 12,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.73,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "gun_deflector.z_mm",
+              "tot": 0.458,
+              "err_sp": 0.378,
+              "sig_sp": 0.003,
+              "cov": false
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.564,
+              "err_sp": 0.568,
+              "sig_sp": 0.312,
+              "cov": true
+            },
+            {
+              "param": "beam_deflector_upper.z_mm",
+              "tot": 0.572,
+              "err_sp": 0.527,
+              "sig_sp": 0.385,
+              "cov": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 910,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 910,
+          "acquisitions": 153,
+          "collect_s": 352.11,
+          "fit_s": 410.78,
+          "converged": true,
+          "nfev": 39,
+          "total": 0.93912,
+          "accuracy": 0.94903,
+          "interval": 0.92426,
+          "coverage": 0.8269,
+          "mean_abs_z": 0.981,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 12,
+          "au_matched": 17,
+          "au_raw": 17,
+          "radius_used": 22,
+          "xy_rms": 0.819,
+          "au_rms": 0.707,
+          "rad_rms": 0.521,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.757,
+              "err_sp": 0.268,
+              "sig_sp": 0.127,
+              "cov": false
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.774,
+              "err_sp": 0.258,
+              "sig_sp": 0.125,
+              "cov": false
+            },
+            {
+              "param": "c3_lens.hysteresis",
+              "tot": 0.787,
+              "err_sp": 0.121,
+              "sig_sp": 0.543,
+              "cov": true
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 910,
+          "acquisitions": 153,
+          "collect_s": 352.11,
+          "fit_s": 237.24,
+          "converged": true,
+          "nfev": 38,
+          "total": 0.92087,
+          "accuracy": 0.92312,
+          "interval": 0.91749,
+          "coverage": 0.8269,
+          "mean_abs_z": 0.99,
+          "identifiability": {
+            "well": 43,
+            "coarse": 9,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 12,
+          "au_matched": 17,
+          "au_raw": 17,
+          "radius_used": 0,
+          "xy_rms": 0.803,
+          "au_rms": 0.709,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.396,
+              "err_sp": 0.721,
+              "sig_sp": 0.749,
+              "cov": true
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.625,
+              "err_sp": 0.378,
+              "sig_sp": 0.593,
+              "cov": true
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.691,
+              "err_sp": 0.286,
+              "sig_sp": 0.523,
+              "cov": true
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 910,
+          "acquisitions": 153,
+          "collect_s": 352.11,
+          "fit_s": 210.49,
+          "converged": true,
+          "nfev": 38,
+          "total": 0.89033,
+          "accuracy": 0.91422,
+          "interval": 0.85448,
+          "coverage": 1.0,
+          "mean_abs_z": 0.482,
+          "identifiability": {
+            "well": 33,
+            "coarse": 18,
+            "not": 1
+          },
+          "valid_centroids": 118,
+          "direct_8192": 12,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.764,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.477,
+              "err_sp": 0.541,
+              "sig_sp": 0.981,
+              "cov": true
+            },
+            {
+              "param": "beam_deflector_upper.z_mm",
+              "tot": 0.599,
+              "err_sp": 0.424,
+              "sig_sp": 0.575,
+              "cov": true
+            },
+            {
+              "param": "beam_deflector_lower.z_mm",
+              "tot": 0.628,
+              "err_sp": 0.393,
+              "sig_sp": 0.517,
+              "cov": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 412,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 412,
+          "acquisitions": 153,
+          "collect_s": 345.82,
+          "fit_s": 388.51,
+          "converged": true,
+          "nfev": 43,
+          "total": 0.91213,
+          "accuracy": 0.93146,
+          "interval": 0.88314,
+          "coverage": 0.6538,
+          "mean_abs_z": 1.207,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 20,
+          "au_matched": 17,
+          "au_raw": 17,
+          "radius_used": 22,
+          "xy_rms": 0.95,
+          "au_rms": 0.709,
+          "rad_rms": 0.552,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.636,
+              "err_sp": 0.302,
+              "sig_sp": 0.115,
+              "cov": false
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.637,
+              "err_sp": 0.3,
+              "sig_sp": 0.113,
+              "cov": false
+            },
+            {
+              "param": "intermediate_lens.z_mm",
+              "tot": 0.662,
+              "err_sp": 0.279,
+              "sig_sp": 0.108,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 412,
+          "acquisitions": 153,
+          "collect_s": 345.82,
+          "fit_s": 236.67,
+          "converged": true,
+          "nfev": 41,
+          "total": 0.8827,
+          "accuracy": 0.88133,
+          "interval": 0.88476,
+          "coverage": 0.6923,
+          "mean_abs_z": 1.318,
+          "identifiability": {
+            "well": 44,
+            "coarse": 8,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 20,
+          "au_matched": 17,
+          "au_raw": 17,
+          "radius_used": 0,
+          "xy_rms": 0.934,
+          "au_rms": 0.711,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.162,
+              "err_sp": 1.128,
+              "sig_sp": 0.516,
+              "cov": false
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.418,
+              "err_sp": 0.767,
+              "sig_sp": 0.438,
+              "cov": true
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.491,
+              "err_sp": 0.657,
+              "sig_sp": 0.402,
+              "cov": true
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 412,
+          "acquisitions": 153,
+          "collect_s": 345.82,
+          "fit_s": 204.18,
+          "converged": true,
+          "nfev": 35,
+          "total": 0.87122,
+          "accuracy": 0.88267,
+          "interval": 0.85405,
+          "coverage": 1.0,
+          "mean_abs_z": 0.474,
+          "identifiability": {
+            "well": 33,
+            "coarse": 19,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 20,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.886,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.242,
+              "err_sp": 1.018,
+              "sig_sp": 0.655,
+              "cov": true
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.455,
+              "err_sp": 0.667,
+              "sig_sp": 0.57,
+              "cov": true
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.521,
+              "err_sp": 0.563,
+              "sig_sp": 0.543,
+              "cov": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 846,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 846,
+          "acquisitions": 153,
+          "collect_s": 330.02,
+          "fit_s": 279.44,
+          "converged": true,
+          "nfev": 37,
+          "total": 0.93757,
+          "accuracy": 0.94464,
+          "interval": 0.92697,
+          "coverage": 1.0,
+          "mean_abs_z": 0.736,
+          "identifiability": {
+            "well": 41,
+            "coarse": 11,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 11,
+          "au_matched": 16,
+          "au_raw": 16,
+          "radius_used": 22,
+          "xy_rms": 1.014,
+          "au_rms": 0.746,
+          "rad_rms": 0.655,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c2_lens.hysteresis",
+              "tot": 0.779,
+              "err_sp": 0.183,
+              "sig_sp": 0.384,
+              "cov": true
+            },
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.808,
+              "err_sp": 0.219,
+              "sig_sp": 0.178,
+              "cov": true
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.814,
+              "err_sp": 0.212,
+              "sig_sp": 0.173,
+              "cov": true
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 846,
+          "acquisitions": 153,
+          "collect_s": 330.02,
+          "fit_s": 262.34,
+          "converged": true,
+          "nfev": 40,
+          "total": 0.90701,
+          "accuracy": 0.89932,
+          "interval": 0.91856,
+          "coverage": 0.9808,
+          "mean_abs_z": 0.874,
+          "identifiability": {
+            "well": 41,
+            "coarse": 11,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 11,
+          "au_matched": 16,
+          "au_raw": 16,
+          "radius_used": 0,
+          "xy_rms": 1.0,
+          "au_rms": 0.746,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.272,
+              "err_sp": 0.971,
+              "sig_sp": 0.573,
+              "cov": true
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.44,
+              "err_sp": 0.714,
+              "sig_sp": 0.492,
+              "cov": true
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.52,
+              "err_sp": 0.596,
+              "sig_sp": 0.44,
+              "cov": true
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 846,
+          "acquisitions": 153,
+          "collect_s": 330.02,
+          "fit_s": 223.77,
+          "converged": true,
+          "nfev": 40,
+          "total": 0.88265,
+          "accuracy": 0.89877,
+          "interval": 0.85846,
+          "coverage": 0.9808,
+          "mean_abs_z": 0.508,
+          "identifiability": {
+            "well": 34,
+            "coarse": 18,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 11,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.973,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.463,
+              "err_sp": 0.631,
+              "sig_sp": 0.655,
+              "cov": true
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.64,
+              "err_sp": 0.346,
+              "sig_sp": 0.613,
+              "cov": true
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.654,
+              "err_sp": 0.319,
+              "sig_sp": 0.631,
+              "cov": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 53,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 53,
+          "acquisitions": 153,
+          "collect_s": 534.71,
+          "fit_s": 282.84,
+          "converged": true,
+          "nfev": 45,
+          "total": 0.90383,
+          "accuracy": 0.92711,
+          "interval": 0.86891,
+          "coverage": 0.6731,
+          "mean_abs_z": 1.391,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 15,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 21,
+          "xy_rms": 0.771,
+          "au_rms": 0.7,
+          "rad_rms": 0.56,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.547,
+              "err_sp": 0.369,
+              "sig_sp": 0.122,
+              "cov": false
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.563,
+              "err_sp": 0.353,
+              "sig_sp": 0.118,
+              "cov": false
+            },
+            {
+              "param": "intermediate_lens.z_mm",
+              "tot": 0.572,
+              "err_sp": 0.341,
+              "sig_sp": 0.113,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 53,
+          "acquisitions": 153,
+          "collect_s": 534.71,
+          "fit_s": 380.99,
+          "converged": true,
+          "nfev": 64,
+          "total": 0.8923,
+          "accuracy": 0.90957,
+          "interval": 0.8664,
+          "coverage": 0.6731,
+          "mean_abs_z": 1.376,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 15,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 0,
+          "xy_rms": 0.76,
+          "au_rms": 0.701,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.465,
+              "err_sp": 0.674,
+              "sig_sp": 0.483,
+              "cov": true
+            },
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.561,
+              "err_sp": 0.357,
+              "sig_sp": 0.12,
+              "cov": false
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.578,
+              "err_sp": 0.341,
+              "sig_sp": 0.117,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 53,
+          "acquisitions": 153,
+          "collect_s": 534.71,
+          "fit_s": 383.73,
+          "converged": true,
+          "nfev": 56,
+          "total": 0.91252,
+          "accuracy": 0.95168,
+          "interval": 0.8538,
+          "coverage": 1.0,
+          "mean_abs_z": 0.332,
+          "identifiability": {
+            "well": 33,
+            "coarse": 19,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 15,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.715,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.676,
+              "err_sp": 0.253,
+              "sig_sp": 0.757,
+              "cov": true
+            },
+            {
+              "param": "objective_lens.z_mm",
+              "tot": 0.759,
+              "err_sp": 0.176,
+              "sig_sp": 0.515,
+              "cov": true
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.766,
+              "err_sp": 0.128,
+              "sig_sp": 0.645,
+              "cov": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 371,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 371,
+          "acquisitions": 153,
+          "collect_s": 271.82,
+          "fit_s": 248.26,
+          "converged": true,
+          "nfev": 34,
+          "total": 0.92919,
+          "accuracy": 0.94169,
+          "interval": 0.91045,
+          "coverage": 0.5962,
+          "mean_abs_z": 1.47,
+          "identifiability": {
+            "well": 50,
+            "coarse": 2,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 16,
+          "au_matched": 17,
+          "au_raw": 17,
+          "radius_used": 20,
+          "xy_rms": 0.796,
+          "au_rms": 0.676,
+          "rad_rms": 0.584,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.738,
+              "err_sp": 0.266,
+              "sig_sp": 0.122,
+              "cov": false
+            },
+            {
+              "param": "c3_lens.hysteresis",
+              "tot": 0.738,
+              "err_sp": 0.266,
+              "sig_sp": 0.343,
+              "cov": true
+            },
+            {
+              "param": "beam_deflector_upper.z_mm",
+              "tot": 0.744,
+              "err_sp": 0.208,
+              "sig_sp": 0.084,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 371,
+          "acquisitions": 153,
+          "collect_s": 271.82,
+          "fit_s": 248.36,
+          "converged": true,
+          "nfev": 35,
+          "total": 0.91787,
+          "accuracy": 0.92366,
+          "interval": 0.90919,
+          "coverage": 0.6923,
+          "mean_abs_z": 1.17,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 16,
+          "au_matched": 17,
+          "au_raw": 17,
+          "radius_used": 0,
+          "xy_rms": 0.789,
+          "au_rms": 0.671,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.493,
+              "err_sp": 0.574,
+              "sig_sp": 0.685,
+              "cov": true
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.694,
+              "err_sp": 0.265,
+              "sig_sp": 0.581,
+              "cov": true
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.734,
+              "err_sp": 0.22,
+              "sig_sp": 0.502,
+              "cov": true
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 371,
+          "acquisitions": 153,
+          "collect_s": 271.82,
+          "fit_s": 233.9,
+          "converged": true,
+          "nfev": 36,
+          "total": 0.8932,
+          "accuracy": 0.91408,
+          "interval": 0.86189,
+          "coverage": 0.9808,
+          "mean_abs_z": 1.841,
+          "identifiability": {
+            "well": 37,
+            "coarse": 15,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 16,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.749,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.409,
+              "err_sp": 0.444,
+              "sig_sp": 0.006,
+              "cov": false
+            },
+            {
+              "param": "beam_deflector_upper.z_mm",
+              "tot": 0.642,
+              "err_sp": 0.365,
+              "sig_sp": 0.532,
+              "cov": true
+            },
+            {
+              "param": "c3_lens.z_mm",
+              "tot": 0.643,
+              "err_sp": 0.393,
+              "sig_sp": 0.432,
+              "cov": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 698,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 698,
+          "acquisitions": 153,
+          "collect_s": 187.04,
+          "fit_s": 329.55,
+          "converged": true,
+          "nfev": 39,
+          "total": 0.93761,
+          "accuracy": 0.93915,
+          "interval": 0.93528,
+          "coverage": 0.9615,
+          "mean_abs_z": 0.938,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 22,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 22,
+          "xy_rms": 0.914,
+          "au_rms": 0.772,
+          "rad_rms": 0.593,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c3_lens.hysteresis",
+              "tot": 0.713,
+              "err_sp": 0.277,
+              "sig_sp": 0.434,
+              "cov": true
+            },
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.725,
+              "err_sp": 0.31,
+              "sig_sp": 0.285,
+              "cov": true
+            },
+            {
+              "param": "c3_lens.z_mm",
+              "tot": 0.774,
+              "err_sp": 0.22,
+              "sig_sp": 0.1,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 698,
+          "acquisitions": 153,
+          "collect_s": 187.04,
+          "fit_s": 381.95,
+          "converged": true,
+          "nfev": 47,
+          "total": 0.90072,
+          "accuracy": 0.8982,
+          "interval": 0.9045,
+          "coverage": 0.9231,
+          "mean_abs_z": 0.977,
+          "identifiability": {
+            "well": 44,
+            "coarse": 8,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 22,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 0,
+          "xy_rms": 0.9,
+          "au_rms": 0.773,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.092,
+              "err_sp": 1.15,
+              "sig_sp": 0.429,
+              "cov": false
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.29,
+              "err_sp": 0.771,
+              "sig_sp": 0.32,
+              "cov": false
+            },
+            {
+              "param": "c2_aperture.z_mm",
+              "tot": 0.38,
+              "err_sp": 0.658,
+              "sig_sp": 0.278,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 698,
+          "acquisitions": 153,
+          "collect_s": 187.04,
+          "fit_s": 271.31,
+          "converged": true,
+          "nfev": 43,
+          "total": 0.82151,
+          "accuracy": 0.79804,
+          "interval": 0.85672,
+          "coverage": 1.0,
+          "mean_abs_z": 0.828,
+          "identifiability": {
+            "well": 33,
+            "coarse": 18,
+            "not": 1
+          },
+          "valid_centroids": 118,
+          "direct_8192": 22,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.838,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.221,
+              "err_sp": 1.28,
+              "sig_sp": 0.811,
+              "cov": true
+            },
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.234,
+              "err_sp": 1.022,
+              "sig_sp": 0.713,
+              "cov": true
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.244,
+              "err_sp": 1.106,
+              "sig_sp": 0.641,
+              "cov": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 909,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 909,
+          "acquisitions": 153,
+          "collect_s": 316.71,
+          "fit_s": 350.7,
+          "converged": true,
+          "nfev": 46,
+          "total": 0.88934,
+          "accuracy": 0.91486,
+          "interval": 0.85106,
+          "coverage": 0.5769,
+          "mean_abs_z": 4.961,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 16,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 21,
+          "xy_rms": 0.926,
+          "au_rms": 0.66,
+          "rad_rms": 0.677,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.528,
+              "err_sp": 0.373,
+              "sig_sp": 0.11,
+              "cov": false
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.531,
+              "err_sp": 0.369,
+              "sig_sp": 0.108,
+              "cov": false
+            },
+            {
+              "param": "c3_lens.z_mm",
+              "tot": 0.545,
+              "err_sp": 0.348,
+              "sig_sp": 0.099,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 909,
+          "acquisitions": 153,
+          "collect_s": 316.71,
+          "fit_s": 320.25,
+          "converged": true,
+          "nfev": 45,
+          "total": 0.87097,
+          "accuracy": 0.8879,
+          "interval": 0.84558,
+          "coverage": 0.6346,
+          "mean_abs_z": 1.691,
+          "identifiability": {
+            "well": 44,
+            "coarse": 8,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 16,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 0,
+          "xy_rms": 0.911,
+          "au_rms": 0.659,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.352,
+              "err_sp": 0.869,
+              "sig_sp": 0.464,
+              "cov": true
+            },
+            {
+              "param": "c3_lens.z_mm",
+              "tot": 0.447,
+              "err_sp": 0.504,
+              "sig_sp": 0.176,
+              "cov": false
+            },
+            {
+              "param": "c2_lens.z_mm",
+              "tot": 0.514,
+              "err_sp": 0.612,
+              "sig_sp": 0.421,
+              "cov": true
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 909,
+          "acquisitions": 153,
+          "collect_s": 316.71,
+          "fit_s": 168.99,
+          "converged": true,
+          "nfev": 37,
+          "total": 0.83611,
+          "accuracy": 0.82077,
+          "interval": 0.85913,
+          "coverage": 0.9615,
+          "mean_abs_z": 12.574,
+          "identifiability": {
+            "well": 34,
+            "coarse": 18,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 16,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.868,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.261,
+              "err_sp": 0.979,
+              "sig_sp": 0.612,
+              "cov": true
+            },
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.272,
+              "err_sp": 0.963,
+              "sig_sp": 0.601,
+              "cov": true
+            },
+            {
+              "param": "intermediate_lens.z_mm",
+              "tot": 0.285,
+              "err_sp": 0.942,
+              "sig_sp": 0.595,
+              "cov": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 944,
+      "arms": {
+        "physics_v2": {
+          "arm": "physics_v2",
+          "level": "L3",
+          "seed": 944,
+          "acquisitions": 153,
+          "collect_s": 389.3,
+          "fit_s": 437.75,
+          "converged": true,
+          "nfev": 57,
+          "total": 0.86456,
+          "accuracy": 0.90147,
+          "interval": 0.8092,
+          "coverage": 0.5769,
+          "mean_abs_z": 2.131,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "valid_centroids": 118,
+          "direct_8192": 14,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 23,
+          "xy_rms": 0.889,
+          "au_rms": 0.863,
+          "rad_rms": 0.669,
+          "bound_hits": [
+            "objective_lens.hysteresis"
+          ],
+          "worst3": [
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.382,
+              "err_sp": 0.517,
+              "sig_sp": 0.097,
+              "cov": false
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.391,
+              "err_sp": 0.506,
+              "sig_sp": 0.096,
+              "cov": false
+            },
+            {
+              "param": "intermediate_lens.z_mm",
+              "tot": 0.411,
+              "err_sp": 0.479,
+              "sig_sp": 0.092,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_radius": {
+          "arm": "ablate_no_radius",
+          "level": "L3",
+          "seed": 944,
+          "acquisitions": 153,
+          "collect_s": 389.3,
+          "fit_s": 376.72,
+          "converged": true,
+          "nfev": 53,
+          "total": 0.85333,
+          "accuracy": 0.88894,
+          "interval": 0.79991,
+          "coverage": 0.5962,
+          "mean_abs_z": 2.022,
+          "identifiability": {
+            "well": 42,
+            "coarse": 8,
+            "not": 2
+          },
+          "valid_centroids": 118,
+          "direct_8192": 14,
+          "au_matched": 18,
+          "au_raw": 18,
+          "radius_used": 0,
+          "xy_rms": 0.879,
+          "au_rms": 0.863,
+          "rad_rms": null,
+          "bound_hits": [
+            "objective_lens.hysteresis"
+          ],
+          "worst3": [
+            {
+              "param": "projector_lens_2.z_mm",
+              "tot": 0.384,
+              "err_sp": 0.515,
+              "sig_sp": 0.098,
+              "cov": false
+            },
+            {
+              "param": "projector_lens_1.z_mm",
+              "tot": 0.393,
+              "err_sp": 0.504,
+              "sig_sp": 0.097,
+              "cov": false
+            },
+            {
+              "param": "intermediate_lens.z_mm",
+              "tot": 0.414,
+              "err_sp": 0.477,
+              "sig_sp": 0.093,
+              "cov": false
+            }
+          ]
+        },
+        "ablate_no_au_no_rad": {
+          "arm": "ablate_no_au_no_rad",
+          "level": "L3",
+          "seed": 944,
+          "acquisitions": 153,
+          "collect_s": 389.3,
+          "fit_s": 384.52,
+          "converged": true,
+          "nfev": 51,
+          "total": 0.87255,
+          "accuracy": 0.90178,
+          "interval": 0.82871,
+          "coverage": 0.9038,
+          "mean_abs_z": 27.867,
+          "identifiability": {
+            "well": 34,
+            "coarse": 17,
+            "not": 1
+          },
+          "valid_centroids": 118,
+          "direct_8192": 14,
+          "au_matched": 0,
+          "au_raw": 0,
+          "radius_used": 0,
+          "xy_rms": 0.814,
+          "au_rms": null,
+          "rad_rms": null,
+          "bound_hits": [],
+          "worst3": [
+            {
+              "param": "c1_lens.z_mm",
+              "tot": 0.162,
+              "err_sp": 0.856,
+              "sig_sp": 0.224,
+              "cov": false
+            },
+            {
+              "param": "gun_deflector.z_mm",
+              "tot": 0.627,
+              "err_sp": 0.188,
+              "sig_sp": 0.001,
+              "cov": false
+            },
+            {
+              "param": "c1_lens.gain",
+              "tot": 0.63,
+              "err_sp": 0.194,
+              "sig_sp": 0.011,
+              "cov": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

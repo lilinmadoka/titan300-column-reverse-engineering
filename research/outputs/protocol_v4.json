@@ -1,0 +1,51 @@
+{
+  "generated_utc": "2026-12-16 12:34:18 UTC",
+  "description": "v4 upgrade governance: develop/ablate strictly on dev12 + NominalModel; one-shot final validation on brand-new untouched 14-seed v4 holdout (strictly disjoint from all prior 164+ seen/dev/v3-holdout seeds).",
+  "excluded_prior_seeds_count": 182,
+  "dev_L2": [
+    735,
+    696,
+    75,
+    898,
+    146,
+    513,
+    714,
+    105,
+    232,
+    404,
+    556,
+    42
+  ],
+  "dev_L3": [
+    722,
+    259,
+    700,
+    551,
+    910,
+    412,
+    846,
+    53,
+    371,
+    698,
+    909,
+    944
+  ],
+  "v4_reserved_holdout_L2_UNTOUCHED": [
+    852,
+    373,
+    519,
+    264,
+    393,
+    176,
+    633,
+    220
+  ],
+  "v4_reserved_holdout_L3_UNTOUCHED": [
+    938,
+    655,
+    379,
+    642,
+    941,
+    7
+  ]
+}

@@ -1,0 +1,1143 @@
+{
+  "level": "L3",
+  "cohort": "dev12",
+  "seeds": [
+    722,
+    259,
+    700,
+    551,
+    910,
+    412,
+    846,
+    53,
+    371,
+    698,
+    909,
+    944
+  ],
+  "elapsed_s": 2296.5,
+  "summary": {
+    "physics_v2_pure": {
+      "n": 12,
+      "converged": 12,
+      "mean_total_with_fail0": 0.91004,
+      "mean_total_conv": 0.91004,
+      "sd_total_conv": 0.02587,
+      "min_total_conv": 0.86456,
+      "median_total_conv": 0.91351,
+      "mean_accuracy": 0.92686,
+      "mean_interval": 0.88481,
+      "mean_coverage": 0.7083,
+      "mean_well": 45.92,
+      "total_bound_hits": 1
+    },
+    "ml_bias_only": {
+      "n": 12,
+      "converged": 12,
+      "mean_total_with_fail0": 0.94318,
+      "mean_total_conv": 0.94318,
+      "sd_total_conv": 0.01208,
+      "min_total_conv": 0.92067,
+      "median_total_conv": 0.94732,
+      "mean_accuracy": 0.95257,
+      "mean_interval": 0.92909,
+      "mean_coverage": 0.9696,
+      "mean_well": 45.33,
+      "total_bound_hits": 1
+    },
+    "ml_cal_only": {
+      "n": 12,
+      "converged": 12,
+      "mean_total_with_fail0": 0.92129,
+      "mean_total_conv": 0.92129,
+      "sd_total_conv": 0.02293,
+      "min_total_conv": 0.87746,
+      "median_total_conv": 0.93074,
+      "mean_accuracy": 0.92686,
+      "mean_interval": 0.91291,
+      "mean_coverage": 0.8862,
+      "mean_well": 45.92,
+      "total_bound_hits": 1
+    },
+    "ml_full": {
+      "n": 12,
+      "converged": 12,
+      "mean_total_with_fail0": 0.93415,
+      "mean_total_conv": 0.93415,
+      "sd_total_conv": 0.02636,
+      "min_total_conv": 0.86097,
+      "median_total_conv": 0.94291,
+      "mean_accuracy": 0.94444,
+      "mean_interval": 0.9187,
+      "mean_coverage": 0.9535,
+      "mean_well": 46.0,
+      "total_bound_hits": 0
+    }
+  },
+  "paired_vs_pure_physics": {
+    "ml_bias_only": {
+      "mean_delta_total": 0.03314,
+      "mean_delta_accuracy": 0.0257,
+      "mean_delta_interval": 0.04429,
+      "mean_delta_nfev": 0.58,
+      "wins_total": 11,
+      "losses_total": 1
+    },
+    "ml_cal_only": {
+      "mean_delta_total": 0.01124,
+      "mean_delta_accuracy": 0.0,
+      "mean_delta_interval": 0.02811,
+      "mean_delta_nfev": 0.0,
+      "wins_total": 10,
+      "losses_total": 2
+    },
+    "ml_full": {
+      "mean_delta_total": 0.0241,
+      "mean_delta_accuracy": 0.01757,
+      "mean_delta_interval": 0.0339,
+      "mean_delta_nfev": 1.58,
+      "wins_total": 10,
+      "losses_total": 2
+    }
+  },
+  "results": [
+    {
+      "level": "L3",
+      "seed": 722,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 722,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 49,
+          "init_source": "current_start",
+          "total": 0.87165,
+          "accuracy": 0.88797,
+          "interval": 0.84718,
+          "coverage": 0.5962,
+          "mean_abs_z": 22.647,
+          "identifiability": {
+            "well": 50,
+            "coarse": 2,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 722,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 49,
+          "init_source": "current_start",
+          "total": 0.92067,
+          "accuracy": 0.93629,
+          "interval": 0.89722,
+          "coverage": 0.9231,
+          "mean_abs_z": 1.004,
+          "identifiability": {
+            "well": 50,
+            "coarse": 2,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 722,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 49,
+          "init_source": "current_start",
+          "total": 0.87746,
+          "accuracy": 0.88797,
+          "interval": 0.8617,
+          "coverage": 0.8077,
+          "mean_abs_z": 23.382,
+          "identifiability": {
+            "well": 50,
+            "coarse": 2,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 722,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 42,
+          "init_source": "ml_warm_start",
+          "total": 0.91597,
+          "accuracy": 0.92824,
+          "interval": 0.89757,
+          "coverage": 0.8846,
+          "mean_abs_z": 8.7,
+          "identifiability": {
+            "well": 50,
+            "coarse": 2,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 259,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 259,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 38,
+          "init_source": "current_start",
+          "total": 0.89304,
+          "accuracy": 0.91344,
+          "interval": 0.86245,
+          "coverage": 0.6538,
+          "mean_abs_z": 1.651,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 259,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 43,
+          "init_source": "current_start",
+          "total": 0.95685,
+          "accuracy": 0.96715,
+          "interval": 0.9414,
+          "coverage": 1.0,
+          "mean_abs_z": 0.571,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 259,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 38,
+          "init_source": "current_start",
+          "total": 0.91126,
+          "accuracy": 0.91344,
+          "interval": 0.90798,
+          "coverage": 0.7308,
+          "mean_abs_z": 1.287,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 259,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 43,
+          "init_source": "current_start",
+          "total": 0.95524,
+          "accuracy": 0.96715,
+          "interval": 0.93737,
+          "coverage": 0.9615,
+          "mean_abs_z": 0.532,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 700,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 700,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 28,
+          "init_source": "current_start",
+          "total": 0.92756,
+          "accuracy": 0.94697,
+          "interval": 0.89844,
+          "coverage": 0.75,
+          "mean_abs_z": 1.114,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 700,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 33,
+          "init_source": "current_start",
+          "total": 0.95684,
+          "accuracy": 0.972,
+          "interval": 0.93411,
+          "coverage": 1.0,
+          "mean_abs_z": 0.352,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 700,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 28,
+          "init_source": "current_start",
+          "total": 0.94157,
+          "accuracy": 0.94697,
+          "interval": 0.93347,
+          "coverage": 1.0,
+          "mean_abs_z": 0.826,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 700,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 35,
+          "init_source": "ml_warm_start",
+          "total": 0.95559,
+          "accuracy": 0.97151,
+          "interval": 0.93171,
+          "coverage": 1.0,
+          "mean_abs_z": 0.324,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 551,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 551,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 45,
+          "init_source": "current_start",
+          "total": 0.91489,
+          "accuracy": 0.92459,
+          "interval": 0.90034,
+          "coverage": 0.6346,
+          "mean_abs_z": 1.889,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 551,
+          "fit_s": 551.91,
+          "converged": true,
+          "nfev": 43,
+          "init_source": "current_start",
+          "total": 0.94018,
+          "accuracy": 0.94503,
+          "interval": 0.93291,
+          "coverage": 1.0,
+          "mean_abs_z": 0.443,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 551,
+          "fit_s": 610.68,
+          "converged": true,
+          "nfev": 45,
+          "init_source": "current_start",
+          "total": 0.9229,
+          "accuracy": 0.92459,
+          "interval": 0.92036,
+          "coverage": 0.9231,
+          "mean_abs_z": 1.5,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 551,
+          "fit_s": 524.79,
+          "converged": true,
+          "nfev": 43,
+          "init_source": "ml_warm_start",
+          "total": 0.94954,
+          "accuracy": 0.96589,
+          "interval": 0.92501,
+          "coverage": 0.9808,
+          "mean_abs_z": 3.752,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 910,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 910,
+          "fit_s": 0.0,
+          "converged": true,
+          "nfev": 39,
+          "init_source": "current_start",
+          "total": 0.93912,
+          "accuracy": 0.94903,
+          "interval": 0.92426,
+          "coverage": 0.8269,
+          "mean_abs_z": 0.981,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 910,
+          "fit_s": 571.27,
+          "converged": true,
+          "nfev": 38,
+          "init_source": "current_start",
+          "total": 0.94563,
+          "accuracy": 0.95438,
+          "interval": 0.93252,
+          "coverage": 1.0,
+          "mean_abs_z": 0.506,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 910,
+          "fit_s": 535.27,
+          "converged": true,
+          "nfev": 39,
+          "init_source": "current_start",
+          "total": 0.9413,
+          "accuracy": 0.94903,
+          "interval": 0.92971,
+          "coverage": 0.9808,
+          "mean_abs_z": 0.76,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 910,
+          "fit_s": 464.08,
+          "converged": true,
+          "nfev": 33,
+          "init_source": "ml_warm_start",
+          "total": 0.94514,
+          "accuracy": 0.95602,
+          "interval": 0.92882,
+          "coverage": 1.0,
+          "mean_abs_z": 0.45,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 412,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 412,
+          "fit_s": 648.56,
+          "converged": true,
+          "nfev": 43,
+          "init_source": "current_start",
+          "total": 0.91213,
+          "accuracy": 0.93146,
+          "interval": 0.88314,
+          "coverage": 0.6538,
+          "mean_abs_z": 1.207,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 412,
+          "fit_s": 624.71,
+          "converged": true,
+          "nfev": 39,
+          "init_source": "current_start",
+          "total": 0.94827,
+          "accuracy": 0.95869,
+          "interval": 0.93265,
+          "coverage": 1.0,
+          "mean_abs_z": 0.748,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 412,
+          "fit_s": 564.74,
+          "converged": true,
+          "nfev": 43,
+          "init_source": "current_start",
+          "total": 0.93126,
+          "accuracy": 0.93146,
+          "interval": 0.93097,
+          "coverage": 1.0,
+          "mean_abs_z": 0.908,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 412,
+          "fit_s": 357.24,
+          "converged": true,
+          "nfev": 39,
+          "init_source": "current_start",
+          "total": 0.9472,
+          "accuracy": 0.95869,
+          "interval": 0.92997,
+          "coverage": 1.0,
+          "mean_abs_z": 0.584,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 846,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 846,
+          "fit_s": 526.31,
+          "converged": true,
+          "nfev": 37,
+          "init_source": "current_start",
+          "total": 0.93757,
+          "accuracy": 0.94464,
+          "interval": 0.92697,
+          "coverage": 1.0,
+          "mean_abs_z": 0.736,
+          "identifiability": {
+            "well": 41,
+            "coarse": 11,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 846,
+          "fit_s": 614.93,
+          "converged": true,
+          "nfev": 36,
+          "init_source": "current_start",
+          "total": 0.94693,
+          "accuracy": 0.9605,
+          "interval": 0.92657,
+          "coverage": 1.0,
+          "mean_abs_z": 0.371,
+          "identifiability": {
+            "well": 41,
+            "coarse": 11,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 846,
+          "fit_s": 493.07,
+          "converged": true,
+          "nfev": 37,
+          "init_source": "current_start",
+          "total": 0.93404,
+          "accuracy": 0.94464,
+          "interval": 0.91814,
+          "coverage": 0.9808,
+          "mean_abs_z": 0.635,
+          "identifiability": {
+            "well": 41,
+            "coarse": 11,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 846,
+          "fit_s": 390.01,
+          "converged": true,
+          "nfev": 36,
+          "init_source": "ml_warm_start",
+          "total": 0.94069,
+          "accuracy": 0.9603,
+          "interval": 0.91127,
+          "coverage": 0.9615,
+          "mean_abs_z": 0.801,
+          "identifiability": {
+            "well": 44,
+            "coarse": 8,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 53,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 53,
+          "fit_s": 614.9,
+          "converged": true,
+          "nfev": 45,
+          "init_source": "current_start",
+          "total": 0.90383,
+          "accuracy": 0.92711,
+          "interval": 0.86891,
+          "coverage": 0.6731,
+          "mean_abs_z": 1.391,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 53,
+          "fit_s": 582.9,
+          "converged": true,
+          "nfev": 48,
+          "init_source": "current_start",
+          "total": 0.94797,
+          "accuracy": 0.95449,
+          "interval": 0.93818,
+          "coverage": 1.0,
+          "mean_abs_z": 0.7,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 53,
+          "fit_s": 553.77,
+          "converged": true,
+          "nfev": 45,
+          "init_source": "current_start",
+          "total": 0.93023,
+          "accuracy": 0.92711,
+          "interval": 0.9349,
+          "coverage": 0.9615,
+          "mean_abs_z": 1.034,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 53,
+          "fit_s": 390.77,
+          "converged": true,
+          "nfev": 48,
+          "init_source": "current_start",
+          "total": 0.94693,
+          "accuracy": 0.95449,
+          "interval": 0.9356,
+          "coverage": 1.0,
+          "mean_abs_z": 0.569,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 371,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 371,
+          "fit_s": 464.39,
+          "converged": true,
+          "nfev": 34,
+          "init_source": "current_start",
+          "total": 0.92919,
+          "accuracy": 0.94169,
+          "interval": 0.91045,
+          "coverage": 0.5962,
+          "mean_abs_z": 1.47,
+          "identifiability": {
+            "well": 50,
+            "coarse": 2,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 371,
+          "fit_s": 585.95,
+          "converged": true,
+          "nfev": 38,
+          "init_source": "current_start",
+          "total": 0.9477,
+          "accuracy": 0.95455,
+          "interval": 0.93743,
+          "coverage": 1.0,
+          "mean_abs_z": 0.626,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 371,
+          "fit_s": 434.82,
+          "converged": true,
+          "nfev": 34,
+          "init_source": "current_start",
+          "total": 0.94063,
+          "accuracy": 0.94169,
+          "interval": 0.93903,
+          "coverage": 0.9423,
+          "mean_abs_z": 1.192,
+          "identifiability": {
+            "well": 50,
+            "coarse": 2,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 371,
+          "fit_s": 501.39,
+          "converged": true,
+          "nfev": 45,
+          "init_source": "ml_warm_start",
+          "total": 0.93468,
+          "accuracy": 0.95195,
+          "interval": 0.90879,
+          "coverage": 0.9231,
+          "mean_abs_z": 0.876,
+          "identifiability": {
+            "well": 50,
+            "coarse": 2,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 698,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 698,
+          "fit_s": 595.63,
+          "converged": true,
+          "nfev": 39,
+          "init_source": "current_start",
+          "total": 0.93761,
+          "accuracy": 0.93915,
+          "interval": 0.93528,
+          "coverage": 0.9615,
+          "mean_abs_z": 0.938,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 698,
+          "fit_s": 588.52,
+          "converged": true,
+          "nfev": 39,
+          "init_source": "current_start",
+          "total": 0.92427,
+          "accuracy": 0.91835,
+          "interval": 0.93315,
+          "coverage": 1.0,
+          "mean_abs_z": 0.888,
+          "identifiability": {
+            "well": 43,
+            "coarse": 9,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 698,
+          "fit_s": 542.83,
+          "converged": true,
+          "nfev": 39,
+          "init_source": "current_start",
+          "total": 0.93607,
+          "accuracy": 0.93915,
+          "interval": 0.93145,
+          "coverage": 0.9808,
+          "mean_abs_z": 0.768,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 698,
+          "fit_s": 377.38,
+          "converged": true,
+          "nfev": 41,
+          "init_source": "ml_warm_start",
+          "total": 0.91746,
+          "accuracy": 0.92563,
+          "interval": 0.90521,
+          "coverage": 0.9038,
+          "mean_abs_z": 1.31,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 909,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 909,
+          "fit_s": 625.31,
+          "converged": true,
+          "nfev": 46,
+          "init_source": "current_start",
+          "total": 0.88934,
+          "accuracy": 0.91486,
+          "interval": 0.85106,
+          "coverage": 0.5769,
+          "mean_abs_z": 4.961,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 909,
+          "fit_s": 611.94,
+          "converged": true,
+          "nfev": 46,
+          "init_source": "current_start",
+          "total": 0.95289,
+          "accuracy": 0.96025,
+          "interval": 0.94184,
+          "coverage": 0.9808,
+          "mean_abs_z": 0.969,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 909,
+          "fit_s": 555.07,
+          "converged": true,
+          "nfev": 46,
+          "init_source": "current_start",
+          "total": 0.91112,
+          "accuracy": 0.91486,
+          "interval": 0.90552,
+          "coverage": 0.6731,
+          "mean_abs_z": 3.707,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": []
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 909,
+          "fit_s": 472.79,
+          "converged": true,
+          "nfev": 63,
+          "init_source": "ml_warm_start",
+          "total": 0.86097,
+          "accuracy": 0.84612,
+          "interval": 0.88323,
+          "coverage": 0.8269,
+          "mean_abs_z": 1.348,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    },
+    {
+      "level": "L3",
+      "seed": 944,
+      "arms": {
+        "physics_v2_pure": {
+          "arm": "physics_v2_pure",
+          "level": "L3",
+          "seed": 944,
+          "fit_s": 766.58,
+          "converged": true,
+          "nfev": 57,
+          "init_source": "current_start",
+          "total": 0.86456,
+          "accuracy": 0.90147,
+          "interval": 0.8092,
+          "coverage": 0.5769,
+          "mean_abs_z": 2.131,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": [
+            "objective_lens.hysteresis"
+          ]
+        },
+        "ml_bias_only": {
+          "arm": "ml_bias_only",
+          "level": "L3",
+          "seed": 944,
+          "fit_s": 756.97,
+          "converged": true,
+          "nfev": 55,
+          "init_source": "current_start",
+          "total": 0.92993,
+          "accuracy": 0.94913,
+          "interval": 0.90114,
+          "coverage": 0.7308,
+          "mean_abs_z": 1.081,
+          "identifiability": {
+            "well": 46,
+            "coarse": 6,
+            "not": 0
+          },
+          "bound_hits": [
+            "objective_lens.hysteresis"
+          ]
+        },
+        "ml_cal_only": {
+          "arm": "ml_cal_only",
+          "level": "L3",
+          "seed": 944,
+          "fit_s": 570.64,
+          "converged": true,
+          "nfev": 57,
+          "init_source": "current_start",
+          "total": 0.87758,
+          "accuracy": 0.90147,
+          "interval": 0.84175,
+          "coverage": 0.6538,
+          "mean_abs_z": 1.537,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": [
+            "objective_lens.hysteresis"
+          ]
+        },
+        "ml_full": {
+          "arm": "ml_full",
+          "level": "L3",
+          "seed": 944,
+          "fit_s": 182.67,
+          "converged": true,
+          "nfev": 51,
+          "init_source": "ml_warm_start",
+          "total": 0.94033,
+          "accuracy": 0.94727,
+          "interval": 0.92991,
+          "coverage": 1.0,
+          "mean_abs_z": 0.724,
+          "identifiability": {
+            "well": 45,
+            "coarse": 7,
+            "not": 0
+          },
+          "bound_hits": []
+        }
+      }
+    }
+  ]
+}

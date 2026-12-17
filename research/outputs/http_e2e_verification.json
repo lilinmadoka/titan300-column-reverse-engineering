@@ -1,0 +1,171 @@
+{
+  "generated_utc": "2026-12-16 09:12:38 UTC",
+  "server_module": "mlm3.column_oracle.server (local external/verified EDMORE v0.4.2; upstream budget_used sync also unit-tested)",
+  "cli_entrypoint": "tools/titan_next/solve.py",
+  "official_command_template": "python tools/titan_next/solve.py --level <L1|L2|L3> --seed <secret> --url http://127.0.0.1:8790 --out <L>_<secret>.json --team \"<team>\"",
+  "smoke_dir_entries": [
+    "L1_3.json",
+    "L2_3.json",
+    "L3_3.json",
+    "summary_L1_3.json",
+    "summary_L2_3.json",
+    "summary_L3_3.json",
+    "work_L1_3"
+  ],
+  "runs": [
+    {
+      "level": "L1",
+      "seed": 3,
+      "command": "python tools/titan_next/solve.py --level L1 --seed 3 --url http://127.0.0.1:<port> --out L1_3.json --team TitanNext",
+      "out_file": "runs/titan_next/http_e2e_smoke/L1_3.json",
+      "solve_stdout": "runs/titan_next/http_e2e_smoke/L1_3.json: 59 images, 41.72 of 3000 full acquisitions, 42.5 of 5400 s",
+      "wall_seconds": 43.2,
+      "server_info_after": {
+        "level": "L1",
+        "seed": 3,
+        "budget": 3000,
+        "acquisitions": 59,
+        "nominal_column": "titan_3217_tem.yaml",
+        "camera": "bm_ceta, 4096 x 4096 px of 14 um"
+      },
+      "submission_keys": [
+        "acquisitions",
+        "estimates",
+        "identifiability",
+        "images",
+        "level",
+        "seconds",
+        "seed",
+        "team"
+      ],
+      "images": 59,
+      "acquisitions_full_eq": 41.719,
+      "server_acquisitions_match": true,
+      "n_params": 18,
+      "total": 0.98878,
+      "accuracy": 0.99582,
+      "interval": 0.97821,
+      "coverage": 1.0,
+      "identifiability_counts": {
+        "well": 18,
+        "coarse": 0,
+        "not": 0
+      },
+      "identifiability_mismatches": 0,
+      "official_score_cli_tail": "score 0.989  (accuracy 0.996, interval 0.978)"
+    },
+    {
+      "level": "L2",
+      "seed": 3,
+      "command": "python tools/titan_next/solve.py --level L2 --seed 3 --url http://127.0.0.1:<port> --out L2_3.json --team TitanNext",
+      "out_file": "runs/titan_next/http_e2e_smoke/L2_3.json",
+      "solve_stdout": "runs/titan_next/http_e2e_smoke/L2_3.json: 101 images, 71.42 of 3000 full acquisitions, 107.7 of 5400 s",
+      "wall_seconds": 108.38,
+      "server_info_after": {
+        "level": "L2",
+        "seed": 3,
+        "budget": 3000,
+        "acquisitions": 101,
+        "nominal_column": "titan_3217_tem.yaml",
+        "camera": "bm_ceta, 4096 x 4096 px of 14 um"
+      },
+      "submission_keys": [
+        "acquisitions",
+        "estimates",
+        "identifiability",
+        "images",
+        "level",
+        "seconds",
+        "seed",
+        "team"
+      ],
+      "images": 101,
+      "acquisitions_full_eq": 71.418,
+      "server_acquisitions_match": true,
+      "n_params": 33,
+      "total": 0.97742,
+      "accuracy": 0.9868,
+      "interval": 0.96336,
+      "coverage": 1.0,
+      "identifiability_counts": {
+        "well": 28,
+        "coarse": 5,
+        "not": 0
+      },
+      "identifiability_mismatches": 0,
+      "official_score_cli_tail": "score 0.977  (accuracy 0.987, interval 0.963)"
+    },
+    {
+      "level": "L3",
+      "seed": 3,
+      "command": "python tools/titan_next/solve.py --level L3 --seed 3 --url http://127.0.0.1:<port> --out L3_3.json --team TitanNext",
+      "out_file": "runs/titan_next/http_e2e_smoke/L3_3.json",
+      "solve_stdout": "runs/titan_next/http_e2e_smoke/L3_3.json: 187 images, 120.80 of 3000 full acquisitions, 235.8 of 5400 s",
+      "wall_seconds": 236.44,
+      "server_info_after": {
+        "level": "L3",
+        "seed": 3,
+        "budget": 3000,
+        "acquisitions": 187,
+        "nominal_column": "titan_3217_tem.yaml",
+        "camera": "bm_ceta, 4096 x 4096 px of 14 um"
+      },
+      "submission_keys": [
+        "acquisitions",
+        "estimates",
+        "identifiability",
+        "images",
+        "level",
+        "seconds",
+        "seed",
+        "team"
+      ],
+      "images": 187,
+      "acquisitions_full_eq": 120.801,
+      "server_acquisitions_match": true,
+      "n_params": 52,
+      "total": 0.95583,
+      "accuracy": 0.95719,
+      "interval": 0.9538,
+      "coverage": 1.0,
+      "identifiability_counts": {
+        "well": 42,
+        "coarse": 10,
+        "not": 0
+      },
+      "identifiability_mismatches": 0,
+      "official_score_cli_tail": "score 0.956  (accuracy 0.957, interval 0.954)"
+    }
+  ],
+  "all_passed": true,
+  "frozen_holdout_posterior_reclassification_audit": {
+    "L2": {
+      "n_param_instances": 264,
+      "old_raw_counts": {
+        "well": 261,
+        "coarse": 3,
+        "not": 0
+      },
+      "new_posterior_counts": {
+        "well": 231,
+        "coarse": 33,
+        "not": 0
+      },
+      "reclassified_count": 32
+    },
+    "L3": {
+      "n_param_instances": 312,
+      "old_raw_counts": {
+        "well": 283,
+        "coarse": 29,
+        "not": 0
+      },
+      "new_posterior_counts": {
+        "well": 265,
+        "coarse": 47,
+        "not": 0
+      },
+      "reclassified_count": 18
+    }
+  }
+}

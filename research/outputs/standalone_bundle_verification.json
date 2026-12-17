@@ -1,0 +1,138 @@
+{
+  "generated_utc": "2026-12-16 20:29:03 UTC",
+  "version": "v4",
+  "python": "runs/titan_next/clean_venv/bin/python",
+  "sklearn_installed": false,
+  "detached_bundle_tested": true,
+  "all_passed": true,
+  "results": [
+    {
+      "mode": "mlm3",
+      "level": "L1",
+      "seed": 3,
+      "keys": [
+        "acquisitions",
+        "estimates",
+        "identifiability",
+        "images",
+        "level",
+        "seconds",
+        "seed",
+        "team"
+      ],
+      "images": 59,
+      "acquisitions": 41.719,
+      "seconds": 63.9,
+      "wall_s": 64.24,
+      "stdout": "/var/folders/45/4sp26l3n475fkg2lbh1jrdlm0000gn/T/titan_clean_bundle_v4_uyjyg7zj/outputs/mlm3_L1_3.json: 59 images, 41.72 of 3000 full acquisitions, 63.9 of 5400 s",
+      "stderr": "",
+      "total": 0.98878,
+      "accuracy": 0.99582,
+      "interval": 0.97821,
+      "coverage": 1.0,
+      "id_counts": {
+        "well": 18,
+        "coarse": 0,
+        "not": 0
+      },
+      "id_mismatches": 0,
+      "n_params": 18
+    },
+    {
+      "mode": "tem_twin3_only",
+      "level": "L1",
+      "seed": 3,
+      "keys": [
+        "acquisitions",
+        "estimates",
+        "identifiability",
+        "images",
+        "level",
+        "seconds",
+        "seed",
+        "team"
+      ],
+      "images": 59,
+      "acquisitions": 41.719,
+      "seconds": 63.9,
+      "wall_s": 64.29,
+      "stdout": "/var/folders/45/4sp26l3n475fkg2lbh1jrdlm0000gn/T/titan_clean_bundle_v4_uyjyg7zj/outputs/tem_twin3_only_L1_3.json: 59 images, 41.72 of 3000 full acquisitions, 63.9 of 5400 s",
+      "stderr": "",
+      "total": 0.98878,
+      "accuracy": 0.99582,
+      "interval": 0.97821,
+      "coverage": 1.0,
+      "id_counts": {
+        "well": 18,
+        "coarse": 0,
+        "not": 0
+      },
+      "id_mismatches": 0,
+      "n_params": 18
+    },
+    {
+      "mode": "tem_twin3_only",
+      "level": "L2",
+      "seed": 3,
+      "keys": [
+        "acquisitions",
+        "estimates",
+        "identifiability",
+        "images",
+        "level",
+        "seconds",
+        "seed",
+        "team"
+      ],
+      "images": 236,
+      "acquisitions": 169.806,
+      "seconds": 389.7,
+      "wall_s": 390.01,
+      "stdout": "/var/folders/45/4sp26l3n475fkg2lbh1jrdlm0000gn/T/titan_clean_bundle_v4_uyjyg7zj/outputs/tem_twin3_only_L2_3.json: 236 images, 169.81 of 3000 full acquisitions, 389.7 of 5400 s",
+      "stderr": "",
+      "total": 0.99502,
+      "accuracy": 0.99684,
+      "interval": 0.99229,
+      "coverage": 1.0,
+      "id_counts": {
+        "well": 33,
+        "coarse": 0,
+        "not": 0
+      },
+      "id_mismatches": 0,
+      "n_params": 33
+    },
+    {
+      "mode": "tem_twin3_only",
+      "level": "L3",
+      "seed": 3,
+      "keys": [
+        "acquisitions",
+        "estimates",
+        "identifiability",
+        "images",
+        "level",
+        "seconds",
+        "seed",
+        "team"
+      ],
+      "images": 445,
+      "acquisitions": 285.594,
+      "seconds": 922.6,
+      "wall_s": 922.93,
+      "stdout": "/var/folders/45/4sp26l3n475fkg2lbh1jrdlm0000gn/T/titan_clean_bundle_v4_uyjyg7zj/outputs/tem_twin3_only_L3_3.json: 445 images, 285.59 of 3000 full acquisitions, 922.6 of 5400 s",
+      "stderr": "",
+      "total": 0.98399,
+      "accuracy": 0.98597,
+      "interval": 0.98103,
+      "coverage": 0.98077,
+      "id_counts": {
+        "well": 52,
+        "coarse": 0,
+        "not": 0
+      },
+      "id_mismatches": 0,
+      "n_params": 52
+    }
+  ]
+}
