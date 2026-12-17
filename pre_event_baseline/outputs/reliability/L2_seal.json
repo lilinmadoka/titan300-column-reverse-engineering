@@ -1,0 +1,418 @@
+[
+  {
+    "level": "L2",
+    "seed": 244,
+    "arm": "baseline",
+    "frames": 75,
+    "measurements_sha256": "da7a246bd158d2e97f2d89fdf77a7946ea11cbfbf1fabbdda2504cdb34ce6eed",
+    "fit_sha256": "6f6a21eab528d8117382a90a3547a203f6b3a14b27bf29dd0928d95e8f79a97e",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 4,
+        "nfev": 18,
+        "cost": 3316.5245434945045,
+        "optimality": 36.60619789385729,
+        "seconds": 33.466138374991715
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "nfev": 14,
+        "cost": 593.0317114786054,
+        "optimality": 10.759076751793927,
+        "seconds": 35.68385350005701
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "b8102f38f402816cd23124444d12334cb3e90ebbf6e150ec9042e34e7491b57b"
+  },
+  {
+    "level": "L2",
+    "seed": 244,
+    "arm": "candidate",
+    "frames": 75,
+    "measurements_sha256": "da7a246bd158d2e97f2d89fdf77a7946ea11cbfbf1fabbdda2504cdb34ce6eed",
+    "fit_sha256": "7e0870ec3388ed97e8d38e698519287a728c5b2aee38ce922e2afb76d6a38be0",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 11,
+        "cost": 3312.858355627703,
+        "optimality": 32.6359651382913,
+        "seconds": 23.259334958158433
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 14,
+        "cost": 589.7352114962524,
+        "optimality": 164.84175739838238,
+        "seconds": 24.151530916802585
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "f693977f592508192445b1c29d8503a40ec7014592c6e531a4380f204138a363"
+  },
+  {
+    "level": "L2",
+    "seed": 244,
+    "arm": "weighted",
+    "frames": 75,
+    "measurements_sha256": "da7a246bd158d2e97f2d89fdf77a7946ea11cbfbf1fabbdda2504cdb34ce6eed",
+    "fit_sha256": "ab57225cf46bca95e4bfbd3e1bc50886e0b4f4be4b9b78335b741a893c334e39",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 3,
+        "message": "`xtol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 19,
+        "cost": 189.57150698961232,
+        "optimality": 4.87218170250665,
+        "seconds": 23.68203950021416
+      },
+      {
+        "loss": "soft_l1",
+        "status": 3,
+        "message": "`xtol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 17,
+        "cost": 88.22690681600277,
+        "optimality": 0.5899753050199876,
+        "seconds": 17.4586762082763
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "7451b3cec722c8f0b4804b2bac43f2176f1298835741a20748250bb981e1d2f9"
+  },
+  {
+    "level": "L2",
+    "seed": 979,
+    "arm": "baseline",
+    "frames": 75,
+    "measurements_sha256": "6a60a3a1d4f84cc80d39a4b835569e9a1ce2e4c48f1192168b3f113f78547b15",
+    "fit_sha256": "c83c9a6ba796cf0a69a239d26aa83b86dd6551807ef8eb651cfa724eddcde101",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 3,
+        "nfev": 20,
+        "cost": 355.5332733051466,
+        "optimality": 35.51800972326493,
+        "seconds": 23.097222041804343
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "nfev": 8,
+        "cost": 178.2881419454043,
+        "optimality": 12.392972755905866,
+        "seconds": 9.36970445793122
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "03883d5b885e7c4634684dc90b941c1f8a82cb1ef08781182d46966e0e7c3117"
+  },
+  {
+    "level": "L2",
+    "seed": 979,
+    "arm": "candidate",
+    "frames": 75,
+    "measurements_sha256": "6a60a3a1d4f84cc80d39a4b835569e9a1ce2e4c48f1192168b3f113f78547b15",
+    "fit_sha256": "f1a0e70d3c1456fd4dd1ce68c47b16e395ed88b20b484376663f3365646844db",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 19,
+        "cost": 352.9953350156952,
+        "optimality": 16.200522989571436,
+        "seconds": 36.95891108410433
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 10,
+        "cost": 175.98063906902115,
+        "optimality": 12.395253342357977,
+        "seconds": 19.136718542315066
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "055b1e58402b051e9cf902543ba4108b8cdfe98319fa975fc9963a5d01296aa4"
+  },
+  {
+    "level": "L2",
+    "seed": 979,
+    "arm": "weighted",
+    "frames": 75,
+    "measurements_sha256": "6a60a3a1d4f84cc80d39a4b835569e9a1ce2e4c48f1192168b3f113f78547b15",
+    "fit_sha256": "6f7179a1764549bb8151cb2dfb94e23126150e01193a0b5ec0f4cd46ad9490b1",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 3,
+        "message": "`xtol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 19,
+        "cost": 83.71556085435961,
+        "optimality": 16.709382778234133,
+        "seconds": 25.03372437506914
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 7,
+        "cost": 62.651754360626015,
+        "optimality": 9.327247392440915,
+        "seconds": 10.036212666891515
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "1f1673c2a1a751bd8a21c84b557dc7f6eac76d3a5eae4370b2ca56e8b7a4e200"
+  },
+  {
+    "level": "L2",
+    "seed": 424,
+    "arm": "baseline",
+    "frames": 75,
+    "measurements_sha256": "7bcc82afe6a59176a430f5cef7bcb0026849f633c7fb5e2138997a35c64853a7",
+    "fit_sha256": "dbb2c0eac2fc748ec8cf2e39c3d35add97b8cdc548657d13d85b54fae74edcf8",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 3,
+        "nfev": 21,
+        "cost": 3821.0974157091878,
+        "optimality": 37.37152568676498,
+        "seconds": 34.041517958045006
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "nfev": 19,
+        "cost": 700.2826502481919,
+        "optimality": 10.470104980522771,
+        "seconds": 39.6320029576309
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "5a6ad753e861a4dec3d9cb81b2e4126cd83a38ad0b076293af69ee9843b3cc54"
+  },
+  {
+    "level": "L2",
+    "seed": 424,
+    "arm": "candidate",
+    "frames": 75,
+    "measurements_sha256": "7bcc82afe6a59176a430f5cef7bcb0026849f633c7fb5e2138997a35c64853a7",
+    "fit_sha256": "577d0f5f084ab7b2a624dcff780c23ba050c1e593c443864884d3e0d0585c3a2",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 16,
+        "cost": 3818.8931592268445,
+        "optimality": 18.289639755004746,
+        "seconds": 32.74133516708389
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 23,
+        "cost": 699.1325101716229,
+        "optimality": 5.809396799710478,
+        "seconds": 27.71276120794937
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "4f19b7459028c04c802476a32bd80ca9823ddf13fddbee3fa7b28505c9bab90d"
+  },
+  {
+    "level": "L2",
+    "seed": 424,
+    "arm": "weighted",
+    "frames": 75,
+    "measurements_sha256": "7bcc82afe6a59176a430f5cef7bcb0026849f633c7fb5e2138997a35c64853a7",
+    "fit_sha256": "101854b7b3a27a80903d8555e552fcb9915ebb3c77f44e8cbc18f24a084b56ab",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 17,
+        "cost": 182.1150928794707,
+        "optimality": 2.846937467168663,
+        "seconds": 26.003562917001545
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 7,
+        "cost": 108.20600257294322,
+        "optimality": 4.58137339874639,
+        "seconds": 8.70993575034663
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "e71ec9c480d1d410a46fcc4b9fd0ecd07164ba52d86bef7d86dcd800b9edcaa6"
+  },
+  {
+    "level": "L2",
+    "seed": 308,
+    "arm": "baseline",
+    "frames": 75,
+    "measurements_sha256": "5d90c2bc179405bffef8e9f87bb06983c68a0c7938f79a435f3f5347736be4ff",
+    "fit_sha256": "7a1cf0baea4fb1bef247993fc17a3012808ea02f9a130230b718977cacf591b7",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 2,
+        "nfev": 17,
+        "cost": 9247.203073062785,
+        "optimality": 21.2206474503802,
+        "seconds": 24.91027829190716
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "nfev": 23,
+        "cost": 899.9360519128757,
+        "optimality": 12.87269832728584,
+        "seconds": 26.06831720797345
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "6284781ad4104e1f8c3dfa3d31acf28353da0d03bbe1a71527dd32b8fd399c85"
+  },
+  {
+    "level": "L2",
+    "seed": 308,
+    "arm": "candidate",
+    "frames": 75,
+    "measurements_sha256": "5d90c2bc179405bffef8e9f87bb06983c68a0c7938f79a435f3f5347736be4ff",
+    "fit_sha256": "c88005fd0d22d14b79d401b706295f1a026cc84de9cb8686c894d73cc96b2820",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 15,
+        "cost": 9242.911710036817,
+        "optimality": 8.660703321854898,
+        "seconds": 24.33834325009957
+      },
+      {
+        "loss": "soft_l1",
+        "status": 3,
+        "message": "`xtol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 24,
+        "cost": 896.3324325327469,
+        "optimality": 8.972629343245671,
+        "seconds": 26.881971166934818
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "455536bc83918b7eb8c65f655e025c35a3846bb3e39ff8a57524289cccd7480b"
+  },
+  {
+    "level": "L2",
+    "seed": 308,
+    "arm": "weighted",
+    "frames": 75,
+    "measurements_sha256": "5d90c2bc179405bffef8e9f87bb06983c68a0c7938f79a435f3f5347736be4ff",
+    "fit_sha256": "7296e9f92b9f75edd785c56fe617572be87cb1e6583a0c4839093b5ee7214268",
+    "converged": true,
+    "rank": 33,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 3,
+        "message": "`xtol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 20,
+        "cost": 152.37042208236645,
+        "optimality": 4.269416231210705,
+        "seconds": 25.465948041994125
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 6,
+        "cost": 91.17957963069361,
+        "optimality": 12.95449635003847,
+        "seconds": 7.270930542144924
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "c22233d5b9b895a73445cdb37f7f90386da1747ca8df1b8a5e6e1dd986306032"
+  }
+]

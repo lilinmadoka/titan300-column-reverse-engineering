@@ -1,0 +1,10 @@
+{
+  "info": 3,
+  "hidden_parameters": 1,
+  "state": 2,
+  "reset": 17,
+  "set_specimen": 16,
+  "set_lens": 64,
+  "set_deflector": 16,
+  "acquire": 16
+}

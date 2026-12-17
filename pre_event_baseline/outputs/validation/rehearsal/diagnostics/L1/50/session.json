@@ -1,0 +1,43 @@
+{
+  "info": {
+    "level": "L1",
+    "seed": 50,
+    "budget": 16,
+    "acquisitions": 0,
+    "nominal_column": "titan_3217_tem.yaml",
+    "camera": "bm_ceta, 4096 x 4096 px of 14 um"
+  },
+  "parameters": {
+    "diffraction_lens": [
+      "gain",
+      "half_width_mm",
+      "z_mm"
+    ],
+    "intermediate_lens": [
+      "gain",
+      "half_width_mm",
+      "z_mm"
+    ],
+    "projector_lens_1": [
+      "gain",
+      "half_width_mm",
+      "z_mm"
+    ],
+    "projector_lens_2": [
+      "gain",
+      "half_width_mm",
+      "z_mm"
+    ],
+    "image_deflector_upper": [
+      "gain_mT_per_unit",
+      "rotation_deg",
+      "z_mm"
+    ],
+    "image_deflector_lower": [
+      "gain_mT_per_unit",
+      "rotation_deg",
+      "z_mm"
+    ]
+  },
+  "expected_frames": 16
+}

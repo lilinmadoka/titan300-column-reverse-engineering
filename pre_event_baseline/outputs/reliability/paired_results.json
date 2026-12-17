@@ -1,0 +1,297 @@
+{
+  "scope": "Same L2 measurements and original solver. Only legacy isolate flag supplied in memory. Raw harness failures preserved in new_seal.json.",
+  "summary": {
+    "L3": {
+      "baseline": {
+        "successful": 0,
+        "cases": 2,
+        "failure_zero": 0.0
+      },
+      "candidate": {
+        "successful": 2,
+        "cases": 2,
+        "failure_zero": 0.8225,
+        "score": 0.8225,
+        "accuracy": 0.835,
+        "interval": 0.804,
+        "coverage": 0.9807692307692308,
+        "min_score": 0.807,
+        "c3_mean_absolute_error_over_prior": 0.785,
+        "c3_covered": 2
+      }
+    },
+    "L2": {
+      "baseline": {
+        "successful": 2,
+        "cases": 2,
+        "failure_zero": 0.8645,
+        "score": 0.8645,
+        "accuracy": 0.868,
+        "interval": 0.8585,
+        "coverage": 0.9848484848484849,
+        "min_score": 0.864,
+        "c3_mean_absolute_error_over_prior": 1.94275,
+        "c3_covered": 1
+      },
+      "candidate": {
+        "successful": 2,
+        "cases": 2,
+        "failure_zero": 0.884,
+        "score": 0.884,
+        "accuracy": 0.899,
+        "interval": 0.863,
+        "coverage": 1,
+        "min_score": 0.883,
+        "c3_mean_absolute_error_over_prior": 0.196325,
+        "c3_covered": 2
+      },
+      "weighted": {
+        "successful": 2,
+        "cases": 2,
+        "failure_zero": 0.8765000000000001,
+        "score": 0.8765000000000001,
+        "accuracy": 0.8935,
+        "interval": 0.851,
+        "coverage": 1,
+        "min_score": 0.871,
+        "c3_mean_absolute_error_over_prior": 0.16717500000000002,
+        "c3_covered": 2
+      }
+    }
+  },
+  "rows": [
+    {
+      "level": "L3",
+      "seed": 28,
+      "arm": "baseline",
+      "status": 1,
+      "converged": false,
+      "observed": 96,
+      "measurements_sha256": "b12ac887a536646735390a371b5537e8e808086f10dcafc6b0185d3399df7b41"
+    },
+    {
+      "level": "L3",
+      "seed": 28,
+      "arm": "candidate",
+      "status": 0,
+      "converged": true,
+      "sha256": "2a14a529dc2719db1cb0b124f973575d376796d8a80ca5797774f956da83cfd8",
+      "rank": 52,
+      "frames": 96,
+      "observed": 96,
+      "measurements_sha256": "b12ac887a536646735390a371b5537e8e808086f10dcafc6b0185d3399df7b41",
+      "score": 0.807,
+      "accuracy": 0.805,
+      "interval": 0.81,
+      "coverage": 1,
+      "borderline": 0,
+      "c3": {
+        "accuracy": 0.133,
+        "interval": 0.5,
+        "absolute_error_over_prior": 0.8675,
+        "covered": 1,
+        "near_boundary": 0,
+        "class": "not"
+      },
+      "missed": []
+    },
+    {
+      "level": "L3",
+      "seed": 439,
+      "arm": "baseline",
+      "status": 1,
+      "converged": false,
+      "observed": 96,
+      "measurements_sha256": "c5a7dbf9fd41937bedd2303d26238f0458723385689a11cd16e317dfd240d9f5"
+    },
+    {
+      "level": "L3",
+      "seed": 439,
+      "arm": "candidate",
+      "status": 0,
+      "converged": true,
+      "sha256": "8650d764ddad851c9f02c68a81386542e4116a072dbccdd0e6236e0d73d2a1d0",
+      "rank": 52,
+      "frames": 96,
+      "observed": 96,
+      "measurements_sha256": "c5a7dbf9fd41937bedd2303d26238f0458723385689a11cd16e317dfd240d9f5",
+      "score": 0.838,
+      "accuracy": 0.865,
+      "interval": 0.798,
+      "coverage": 0.9615384615384616,
+      "borderline": 0,
+      "c3": {
+        "accuracy": 0.297,
+        "interval": 0.5,
+        "absolute_error_over_prior": 0.7025,
+        "covered": 1,
+        "near_boundary": 0,
+        "class": "not"
+      },
+      "missed": [
+        "projector_lens_1.hysteresis",
+        "projector_lens_2.hysteresis"
+      ]
+    },
+    {
+      "level": "L2",
+      "seed": 251,
+      "arm": "baseline",
+      "directory": "legacy_view",
+      "frames": 75,
+      "observed": 75,
+      "measurements_sha256": "f8bf695d1779163115b4fbab9c20570a6f2eadcbf144524195644eb65816b2d8",
+      "rank": 33,
+      "converged": true,
+      "status": 0,
+      "sha256": "085db981cb4f7e2c67283964f5eb41a6272e892abe2599f2e1910d0f0b484271",
+      "score": 0.865,
+      "accuracy": 0.868,
+      "interval": 0.859,
+      "coverage": 0.9696969696969697,
+      "borderline": 0,
+      "c3": {
+        "accuracy": 0.0,
+        "interval": 0.301,
+        "absolute_error_over_prior": 1.8955,
+        "covered": 0,
+        "near_boundary": 0,
+        "class": "not"
+      },
+      "missed": [
+        "c3_lens.z_mm"
+      ]
+    },
+    {
+      "level": "L2",
+      "seed": 251,
+      "arm": "candidate",
+      "status": 0,
+      "converged": true,
+      "sha256": "aab9a8e4eadadcbf5cfc1124af858547d0c1bb600f0b6611478c36cb93b06bff",
+      "rank": 33,
+      "frames": 75,
+      "observed": 75,
+      "measurements_sha256": "f8bf695d1779163115b4fbab9c20570a6f2eadcbf144524195644eb65816b2d8",
+      "score": 0.885,
+      "accuracy": 0.898,
+      "interval": 0.867,
+      "coverage": 1,
+      "borderline": 0,
+      "c3": {
+        "accuracy": 0.75,
+        "interval": 0.549,
+        "absolute_error_over_prior": 0.2499,
+        "covered": 1,
+        "near_boundary": 0,
+        "class": "not"
+      },
+      "missed": []
+    },
+    {
+      "level": "L2",
+      "seed": 251,
+      "arm": "weighted",
+      "status": 0,
+      "converged": true,
+      "sha256": "b3e190bc8be0486632e77294a693af90b3150c596aa2b4e8ad3b8f72901bc10d",
+      "rank": 33,
+      "frames": 75,
+      "observed": 75,
+      "measurements_sha256": "f8bf695d1779163115b4fbab9c20570a6f2eadcbf144524195644eb65816b2d8",
+      "score": 0.882,
+      "accuracy": 0.903,
+      "interval": 0.851,
+      "coverage": 1,
+      "borderline": 0,
+      "c3": {
+        "accuracy": 0.798,
+        "interval": 0.535,
+        "absolute_error_over_prior": 0.2016,
+        "covered": 1,
+        "near_boundary": 0,
+        "class": "not"
+      },
+      "missed": []
+    },
+    {
+      "level": "L2",
+      "seed": 620,
+      "arm": "baseline",
+      "directory": "legacy_view",
+      "frames": 75,
+      "observed": 75,
+      "measurements_sha256": "cfc2e6c53e4cb26dba07f9185533251622fea677d393896942f35a71c513a7ef",
+      "rank": 33,
+      "converged": true,
+      "status": 0,
+      "sha256": "e12786cda3af04a8848b20da7190c5291dfbc4cc7196e94a8ff2ab59888a062c",
+      "score": 0.864,
+      "accuracy": 0.868,
+      "interval": 0.858,
+      "coverage": 1,
+      "borderline": 0,
+      "c3": {
+        "accuracy": 0.0,
+        "interval": 0.5,
+        "absolute_error_over_prior": 1.99,
+        "covered": 1,
+        "near_boundary": 0,
+        "class": "not"
+      },
+      "missed": []
+    },
+    {
+      "level": "L2",
+      "seed": 620,
+      "arm": "candidate",
+      "status": 0,
+      "converged": true,
+      "sha256": "40e9301569619294bc854c6bc4d7ad7a8fd76f2209f51e174ba6ddc0486a2b19",
+      "rank": 33,
+      "frames": 75,
+      "observed": 75,
+      "measurements_sha256": "cfc2e6c53e4cb26dba07f9185533251622fea677d393896942f35a71c513a7ef",
+      "score": 0.883,
+      "accuracy": 0.9,
+      "interval": 0.859,
+      "coverage": 1,
+      "borderline": 0,
+      "c3": {
+        "accuracy": 0.857,
+        "interval": 0.5,
+        "absolute_error_over_prior": 0.14275,
+        "covered": 1,
+        "near_boundary": 0,
+        "class": "not"
+      },
+      "missed": []
+    },
+    {
+      "level": "L2",
+      "seed": 620,
+      "arm": "weighted",
+      "status": 0,
+      "converged": true,
+      "sha256": "eab5bbd17676b9d577ab2618e96114890e81b08c63573e2b65b5fdae1293e3e1",
+      "rank": 33,
+      "frames": 75,
+      "observed": 75,
+      "measurements_sha256": "cfc2e6c53e4cb26dba07f9185533251622fea677d393896942f35a71c513a7ef",
+      "score": 0.871,
+      "accuracy": 0.884,
+      "interval": 0.851,
+      "coverage": 1,
+      "borderline": 0,
+      "c3": {
+        "accuracy": 0.867,
+        "interval": 0.5,
+        "absolute_error_over_prior": 0.13275,
+        "covered": 1,
+        "near_boundary": 0,
+        "class": "not"
+      },
+      "missed": []
+    }
+  ]
+}

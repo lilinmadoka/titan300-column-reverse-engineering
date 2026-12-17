@@ -1,0 +1,16 @@
+[
+  {
+    "seed": 902,
+    "group": "practice",
+    "acquisitions": 51,
+    "used": 51,
+    "converged": true,
+    "weighted_rms": 2.579659293295969,
+    "robust": true,
+    "total": 0.9791521843823003,
+    "accuracy": 0.9813659997335643,
+    "interval": 0.9758314613554043,
+    "nominal": 0.39134773320438276,
+    "coverage": 1.0
+  }
+]

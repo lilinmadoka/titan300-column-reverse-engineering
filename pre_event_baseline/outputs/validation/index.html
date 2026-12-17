@@ -1,0 +1,1081 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Titan 300 | Independent practice results</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#12383b;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:auto;padding:30px 25px 64px}header,.row,.legend{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{border-bottom:1px solid #afc4c0;padding-bottom:16px}header,label,.label{font-weight:650;letter-spacing:.09em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(31px,4.5vw,53px);line-height:1.08;letter-spacing:-.04em;margin:36px 0 12px}h2{font-size:23px;line-height:1.2;letter-spacing:-.02em;margin:0}p{margin:10px 0 15px;color:#415f60;max-width:89ch}
+section{border:1px solid #d4dfdb;background:white;border-radius:17px;margin:20px 0;padding:25px}
+select{font:inherit;border:1px solid #8ea9a5;border-radius:50px;padding:7px 14px;background:white;color:#12383b}
+.grid{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(230px,1fr);gap:24px;margin:22px 0 12px}
+.legend{justify-content:start;font-size:14px;gap:20px;color:#426261}.legend b{color:#007e72}.legend em{color:#b04824;font-style:normal}
+svg{width:100%;display:block}svg text{fill:#4d686a;font:14px system-ui}aside{padding:22px;border-radius:14px;background:#eaf5ef}
+#kpi{font-size:41px;font-weight:620;letter-spacing:-.04em;line-height:1.2;color:#006e64;margin:8px 0}
+small,footer{font-size:14px;color:#536c6e}strong,summary{color:#006e64}summary{cursor:pointer;font-weight:600;margin:10px 0}
+.scroll{overflow-x:auto}table{width:100%;text-align:right;border-collapse:collapse;font-size:14px;white-space:nowrap}th,td{padding:9px 8px;border-bottom:1px solid #dfe8e3}th{color:#435f60;font-weight:500}td:first-child,th:first-child{text-align:left}tbody tr:hover{background:#f2f7f6}.note{border-left:3px solid #cc8050;padding-left:14px;margin:16px 0}
+@media(max-width:760px){main{padding:18px 10px}.grid{grid-template-columns:1fr}section{padding:15px}.legend{font-size:12px;gap:10px}svg text{font-size:17px}}
+</style>
+<main><header><span>Titan 300 &nbsp; / &nbsp; Experimental design</span><span>Independent practice &nbsp; · &nbsp; 12 Dec 2026</span></header>
+<h1>What do the next 43 frames buy?</h1>
+<p>Fit 18 hidden microscope parameters after 16 frames, then follow the same precomputed sequence to frame 59. Ten new simulated columns reveal how much precision changes with the imaging budget.</p>
+<section><div class="row"><h2>L1 &nbsp;·&nbsp; Score by measurement budget</h2>
+<div><label for="seed">View &nbsp;</label><select id="seed"><option value="mean">Mean of 10 seeds</option></select></div></div>
+<div class="grid"><div><div class="legend"><b>● D-optimal sequence</b><em>◆ Random 16</em><span>■ Compact 51</span></div><div id="chart"></div></div>
+<aside aria-live="polite"><div class="label">59 vs 16 frames</div><div id="kpi"></div><div id="change"></div><p id="case"></p><small>Higher is better. The horizontal axis shows frames used for fitting.</small></aside></div>
+<p id="result"></p><div class="note" id="interval"></div>
+<p id="redraw"></p><details><summary>Inspect all ten paired scores</summary><div id="l1rows" class="scroll"></div></details>
+<p><small>The model selects settings before imaging. Each designed run used 59 acquisitions. Shorter fits use only the first N observations. Compact 51 replays a separate reference-swap design on the same bank. Random 16 uses a fresh 16-image run with one random selection per seed.</small></p></section>
+<section><h2>L2 &nbsp;·&nbsp; Does the correction transfer?</h2><p>Repeat both 75-frame plans on five previously unused columns. In the second plan, turn off two upstream lenses during 19 measurements and lower the gun drive for three of them.</p>
+<div id="l2" class="scroll"></div><p id="l2result"></p>
+<small>Width and gain errors are mean absolute errors in units of the reported standard deviation for the mini-condenser. Coverage includes all 33 parameters.</small>
+<details><summary>Inspect the five L2 pairs</summary><div id="l2rows" class="scroll"></div></details></section>
+<section><h2>L3 &nbsp;·&nbsp; Which observations matter?</h2><p>Refit the original three evaluation columns after removing current measurements or upward paths. All three analyses use records from the same 96 acquisitions per column.</p><div id="l3" class="scroll"></div><p id="l3result"></p>
+<details><summary>Inspect the three L3 comparisons</summary><div id="l3rows" class="scroll"></div></details></section>
+<footer>Local practice with the public digital twin. The practice score weights accuracy at 60% and interval quality at 40%. The paired bootstrap resamples whole columns 10,000 times. Small samples limit precision. No leaderboard or physical microscope results.</footer></main>
+<script>
+const d={
+  "budgets": [
+    16,
+    20,
+    24,
+    28,
+    40,
+    51,
+    59
+  ],
+  "L1": {
+    "rows": {
+      "96": {
+        "16": {
+          "total": 0.9667878707820405,
+          "coverage": 1.0,
+          "accuracy": 0.9688600062143112,
+          "interval": 0.9636796676336343
+        },
+        "20": {
+          "total": 0.9668876338968455,
+          "coverage": 1.0,
+          "accuracy": 0.968790418777695,
+          "interval": 0.964033456575571
+        },
+        "24": {
+          "total": 0.9668804145853441,
+          "coverage": 1.0,
+          "accuracy": 0.968449212069978,
+          "interval": 0.9645272183583933
+        },
+        "28": {
+          "total": 0.9675037892899296,
+          "coverage": 1.0,
+          "accuracy": 0.9690671259963383,
+          "interval": 0.9651587842303164
+        },
+        "40": {
+          "total": 0.9757432325721563,
+          "coverage": 1.0,
+          "accuracy": 0.9791856768127778,
+          "interval": 0.9705795662112242
+        },
+        "51": {
+          "total": 0.9838627247475489,
+          "coverage": 1.0,
+          "accuracy": 0.9891750635631945,
+          "interval": 0.9758942165240803
+        },
+        "59": {
+          "total": 0.9887579130392936,
+          "coverage": 1.0,
+          "accuracy": 0.995678638016587,
+          "interval": 0.9783768255733537
+        },
+        "random16": {
+          "total": 0.8919122350863817,
+          "coverage": 1.0,
+          "accuracy": 0.945595736966539,
+          "interval": 0.8113869822661458
+        },
+        "compact51": {
+          "total": 0.986532149629431,
+          "coverage": 1.0,
+          "accuracy": 0.9926741183466447,
+          "interval": 0.9773191965536108
+        },
+        "redraw": {
+          "total": 0.9194493345531318,
+          "accuracy": 0.9355752063678281,
+          "interval": 0.8952605268310875,
+          "coverage": 1.0
+        }
+      },
+      "188": {
+        "16": {
+          "total": 0.9825315546370188,
+          "coverage": 1.0,
+          "accuracy": 0.9959424179580694,
+          "interval": 0.9624152596554433
+        },
+        "20": {
+          "total": 0.9824389298733562,
+          "coverage": 1.0,
+          "accuracy": 0.9948461476904562,
+          "interval": 0.9638281031477062
+        },
+        "24": {
+          "total": 0.9828209985717273,
+          "coverage": 1.0,
+          "accuracy": 0.9950767744112095,
+          "interval": 0.9644373348125045
+        },
+        "28": {
+          "total": 0.9820125368106261,
+          "coverage": 1.0,
+          "accuracy": 0.9933173698305193,
+          "interval": 0.9650552872807859
+        },
+        "40": {
+          "total": 0.9849818068556003,
+          "coverage": 1.0,
+          "accuracy": 0.99558804072197,
+          "interval": 0.9690724560560456
+        },
+        "51": {
+          "total": 0.9736429784039758,
+          "coverage": 1.0,
+          "accuracy": 0.9767949221670413,
+          "interval": 0.9689150627593777
+        },
+        "59": {
+          "total": 0.9855644414523496,
+          "coverage": 1.0,
+          "accuracy": 0.9938969851360889,
+          "interval": 0.9730656259267406
+        },
+        "random16": {
+          "total": 0.9694496989087896,
+          "coverage": 1.0,
+          "accuracy": 0.9741814293298722,
+          "interval": 0.9623521032771658
+        },
+        "compact51": {
+          "total": 0.9853410808413635,
+          "coverage": 1.0,
+          "accuracy": 0.9943626520790778,
+          "interval": 0.9718087239847922
+        },
+        "redraw": {
+          "total": 0.8714659913689563,
+          "accuracy": 0.8758413335232864,
+          "interval": 0.8649029781374613,
+          "coverage": 0.8
+        }
+      },
+      "276": {
+        "16": {
+          "total": 0.97718012133862,
+          "coverage": 1.0,
+          "accuracy": 0.9878870323825792,
+          "interval": 0.9611197547726812
+        },
+        "20": {
+          "total": 0.9780726321912884,
+          "coverage": 1.0,
+          "accuracy": 0.988079758467722,
+          "interval": 0.9630619427766379
+        },
+        "24": {
+          "total": 0.9790685078286785,
+          "coverage": 1.0,
+          "accuracy": 0.989363976677054,
+          "interval": 0.9636253045561153
+        },
+        "28": {
+          "total": 0.9820857414740325,
+          "coverage": 1.0,
+          "accuracy": 0.9939423132322658,
+          "interval": 0.9643008838366828
+        },
+        "40": {
+          "total": 0.9844423670213986,
+          "coverage": 1.0,
+          "accuracy": 0.9939629009733052,
+          "interval": 0.9701615660935387
+        },
+        "51": {
+          "total": 0.9859652096261431,
+          "coverage": 1.0,
+          "accuracy": 0.9923794528063211,
+          "interval": 0.9763438448558761
+        },
+        "59": {
+          "total": 0.9879878212342776,
+          "coverage": 1.0,
+          "accuracy": 0.9941462778845875,
+          "interval": 0.9787501362588132
+        },
+        "random16": {
+          "total": 0.9778145981891551,
+          "coverage": 1.0,
+          "accuracy": 0.9900031092778465,
+          "interval": 0.9595318315561175
+        },
+        "compact51": {
+          "total": 0.9883744938281381,
+          "coverage": 1.0,
+          "accuracy": 0.9953710067096417,
+          "interval": 0.9778797245058828
+        },
+        "redraw": {
+          "total": 0.9461355278817292,
+          "accuracy": 0.9688800767578397,
+          "interval": 0.9120187045675633,
+          "coverage": 1.0
+        }
+      },
+      "364": {
+        "16": {
+          "total": 0.9373206497418204,
+          "coverage": 0.8888888888888888,
+          "accuracy": 0.9242282463407262,
+          "interval": 0.9569592548434616
+        },
+        "20": {
+          "total": 0.9339914211140945,
+          "coverage": 0.8333333333333334,
+          "accuracy": 0.9223157191925119,
+          "interval": 0.9515049739964684
+        },
+        "24": {
+          "total": 0.9373122783118206,
+          "coverage": 0.8333333333333334,
+          "accuracy": 0.9243470754424161,
+          "interval": 0.9567600826159275
+        },
+        "28": {
+          "total": 0.9299367529156093,
+          "coverage": 0.6111111111111112,
+          "accuracy": 0.9210163787858059,
+          "interval": 0.9433173141103143
+        },
+        "40": {
+          "total": 0.9525073822746829,
+          "coverage": 1.0,
+          "accuracy": 0.9404588467882866,
+          "interval": 0.9705801855042773
+        },
+        "51": {
+          "total": 0.9728340168803097,
+          "coverage": 1.0,
+          "accuracy": 0.9702499520889742,
+          "interval": 0.9767101140673129
+        },
+        "59": {
+          "total": 0.9752709361351455,
+          "coverage": 1.0,
+          "accuracy": 0.9728785112606126,
+          "interval": 0.978859573446945
+        },
+        "random16": {
+          "total": 0.9669665202395288,
+          "coverage": 1.0,
+          "accuracy": 0.9754325710336802,
+          "interval": 0.9542674440483017
+        },
+        "compact51": {
+          "total": 0.9755585991604719,
+          "coverage": 1.0,
+          "accuracy": 0.9739733964034676,
+          "interval": 0.9779364032959786
+        },
+        "redraw": {
+          "total": 0.9567630230072436,
+          "accuracy": 0.9735681577838796,
+          "interval": 0.9315553208422894,
+          "coverage": 1.0
+        }
+      },
+      "452": {
+        "16": {
+          "total": 0.9812493215463921,
+          "coverage": 1.0,
+          "accuracy": 0.9938194131765494,
+          "interval": 0.9623941841011562
+        },
+        "20": {
+          "total": 0.9803116334416095,
+          "coverage": 1.0,
+          "accuracy": 0.9911186882263713,
+          "interval": 0.9641010512644671
+        },
+        "24": {
+          "total": 0.9787841350090573,
+          "coverage": 1.0,
+          "accuracy": 0.9882967880592255,
+          "interval": 0.964515155433805
+        },
+        "28": {
+          "total": 0.9815832949571268,
+          "coverage": 1.0,
+          "accuracy": 0.9925377064522003,
+          "interval": 0.9651516777145166
+        },
+        "40": {
+          "total": 0.9846003263241132,
+          "coverage": 1.0,
+          "accuracy": 0.9955010089857323,
+          "interval": 0.9682493023316846
+        },
+        "51": {
+          "total": 0.9873322266246978,
+          "coverage": 1.0,
+          "accuracy": 0.9959163218730043,
+          "interval": 0.9744560837522384
+        },
+        "59": {
+          "total": 0.9859294164070794,
+          "coverage": 1.0,
+          "accuracy": 0.9926484466170389,
+          "interval": 0.9758508710921403
+        },
+        "random16": {
+          "total": 0.9444370344342081,
+          "coverage": 1.0,
+          "accuracy": 0.9447128935000629,
+          "interval": 0.9440232458354259
+        },
+        "compact51": {
+          "total": 0.9857308812613267,
+          "coverage": 1.0,
+          "accuracy": 0.9934371125780189,
+          "interval": 0.9741715342862882
+        },
+        "redraw": {
+          "total": 0.9292247225477789,
+          "accuracy": 0.9377250465036082,
+          "interval": 0.9164742366140349,
+          "coverage": 0.8333333333333334
+        }
+      },
+      "540": {
+        "16": {
+          "total": 0.970918903360239,
+          "coverage": 1.0,
+          "accuracy": 0.9774894481431908,
+          "interval": 0.9610630861858114
+        },
+        "20": {
+          "total": 0.9691726354243178,
+          "coverage": 1.0,
+          "accuracy": 0.97343054731511,
+          "interval": 0.9627857675881292
+        },
+        "24": {
+          "total": 0.9699185075556849,
+          "coverage": 1.0,
+          "accuracy": 0.9743378428946922,
+          "interval": 0.963289504547174
+        },
+        "28": {
+          "total": 0.9692987121204328,
+          "coverage": 1.0,
+          "accuracy": 0.972903760422579,
+          "interval": 0.9638911396672137
+        },
+        "40": {
+          "total": 0.9832371834839839,
+          "coverage": 1.0,
+          "accuracy": 0.9922898617312619,
+          "interval": 0.9696581661130668
+        },
+        "51": {
+          "total": 0.9841306736475322,
+          "coverage": 1.0,
+          "accuracy": 0.989762343456384,
+          "interval": 0.9756831689342541
+        },
+        "59": {
+          "total": 0.9837759009833302,
+          "coverage": 1.0,
+          "accuracy": 0.9874178420817246,
+          "interval": 0.978312989335739
+        },
+        "random16": {
+          "total": 0.9645223470487424,
+          "coverage": 1.0,
+          "accuracy": 0.9730017346546865,
+          "interval": 0.9518032656398261
+        },
+        "compact51": {
+          "total": 0.9840644480074401,
+          "coverage": 1.0,
+          "accuracy": 0.9884726147786329,
+          "interval": 0.9774521978506507
+        },
+        "redraw": {
+          "total": 0.9419953146890094,
+          "accuracy": 0.960305311243505,
+          "interval": 0.9145303198572662,
+          "coverage": 1.0
+        }
+      },
+      "628": {
+        "16": {
+          "total": 0.9759554434881264,
+          "coverage": 1.0,
+          "accuracy": 0.9847804710528377,
+          "interval": 0.9627179021410593
+        },
+        "20": {
+          "total": 0.97793381379468,
+          "coverage": 1.0,
+          "accuracy": 0.9870856659929884,
+          "interval": 0.9642060354972174
+        },
+        "24": {
+          "total": 0.9780371797304315,
+          "coverage": 1.0,
+          "accuracy": 0.9869765328760107,
+          "interval": 0.9646281500120626
+        },
+        "28": {
+          "total": 0.9778128049833942,
+          "coverage": 1.0,
+          "accuracy": 0.986237674459237,
+          "interval": 0.96517550076963
+        },
+        "40": {
+          "total": 0.9736973566122589,
+          "coverage": 1.0,
+          "accuracy": 0.9757915515178771,
+          "interval": 0.9705560642538315
+        },
+        "51": {
+          "total": 0.9755833655684101,
+          "coverage": 1.0,
+          "accuracy": 0.9756358083621437,
+          "interval": 0.9755047013778094
+        },
+        "59": {
+          "total": 0.9823240225005496,
+          "coverage": 1.0,
+          "accuracy": 0.9850530297169359,
+          "interval": 0.9782305116759704
+        },
+        "random16": {
+          "total": 0.9621823917730015,
+          "coverage": 1.0,
+          "accuracy": 0.9731347150979628,
+          "interval": 0.9457539067855593
+        },
+        "compact51": {
+          "total": 0.981474356113007,
+          "coverage": 1.0,
+          "accuracy": 0.9842307382918527,
+          "interval": 0.9773397828447384
+        },
+        "redraw": {
+          "total": 0.9462564667473075,
+          "accuracy": 0.9660742368224114,
+          "interval": 0.9165298116346514,
+          "coverage": 1.0
+        }
+      },
+      "804": {
+        "16": {
+          "total": 0.9714459537772863,
+          "coverage": 1.0,
+          "accuracy": 0.9776664236144124,
+          "interval": 0.9621152490215974
+        },
+        "20": {
+          "total": 0.9735015435165021,
+          "coverage": 1.0,
+          "accuracy": 0.9798798614819881,
+          "interval": 0.963934066568273
+        },
+        "24": {
+          "total": 0.9743897898945935,
+          "coverage": 1.0,
+          "accuracy": 0.9808966662621074,
+          "interval": 0.9646294753433227
+        },
+        "28": {
+          "total": 0.9763839791358133,
+          "coverage": 1.0,
+          "accuracy": 0.9838958858336836,
+          "interval": 0.9651161190890077
+        },
+        "40": {
+          "total": 0.9743103526849392,
+          "coverage": 1.0,
+          "accuracy": 0.9769585872843582,
+          "interval": 0.9703380007858107
+        },
+        "51": {
+          "total": 0.9779351571701325,
+          "coverage": 1.0,
+          "accuracy": 0.9792341305638765,
+          "interval": 0.9759866970795161
+        },
+        "59": {
+          "total": 0.9809588417088541,
+          "coverage": 1.0,
+          "accuracy": 0.9826599790311364,
+          "interval": 0.9784071357254306
+        },
+        "random16": {
+          "total": 0.9770968510633791,
+          "coverage": 1.0,
+          "accuracy": 0.990248332509926,
+          "interval": 0.9573696288935588
+        },
+        "compact51": {
+          "total": 0.9802784899152648,
+          "coverage": 1.0,
+          "accuracy": 0.9821021448805448,
+          "interval": 0.9775430074673448
+        },
+        "redraw": {
+          "total": 0.9214583937379069,
+          "accuracy": 0.9214532278726315,
+          "interval": 0.92146614253582,
+          "coverage": 1.0
+        }
+      },
+      "892": {
+        "16": {
+          "total": 0.9569274958244378,
+          "coverage": 1.0,
+          "accuracy": 0.9541811659657026,
+          "interval": 0.9610469906125407
+        },
+        "20": {
+          "total": 0.9580394802168042,
+          "coverage": 1.0,
+          "accuracy": 0.9550268251113354,
+          "interval": 0.9625584628750075
+        },
+        "24": {
+          "total": 0.9558412326415229,
+          "coverage": 1.0,
+          "accuracy": 0.9519153559613898,
+          "interval": 0.9617300476617222
+        },
+        "28": {
+          "total": 0.954620653875053,
+          "coverage": 1.0,
+          "accuracy": 0.949464419120096,
+          "interval": 0.9623550060074881
+        },
+        "40": {
+          "total": 0.9761377765311937,
+          "coverage": 1.0,
+          "accuracy": 0.9949960976312489,
+          "interval": 0.9478502948811109
+        },
+        "51": {
+          "total": 0.9827306888795525,
+          "coverage": 1.0,
+          "accuracy": 0.9922966515155898,
+          "interval": 0.9683817449254966
+        },
+        "59": {
+          "total": 0.970050968384613,
+          "coverage": 1.0,
+          "accuracy": 0.9690108699628686,
+          "interval": 0.9716111160172295
+        },
+        "random16": {
+          "total": 0.9783348772047062,
+          "coverage": 1.0,
+          "accuracy": 0.9901131007771821,
+          "interval": 0.9606675418459927
+        },
+        "compact51": {
+          "total": 0.9689097189213953,
+          "coverage": 1.0,
+          "accuracy": 0.9676391027845523,
+          "interval": 0.9708156431266597
+        },
+        "redraw": {
+          "total": 0.916369439699233,
+          "accuracy": 0.9222859209746108,
+          "interval": 0.9074947177861663,
+          "coverage": 0.9777777777777777
+        }
+      },
+      "980": {
+        "16": {
+          "total": 0.9677907417039269,
+          "coverage": 1.0,
+          "accuracy": 0.9713838474212686,
+          "interval": 0.9624010831279143
+        },
+        "20": {
+          "total": 0.9667206182611388,
+          "coverage": 1.0,
+          "accuracy": 0.9684453623667737,
+          "interval": 0.9641335021026864
+        },
+        "24": {
+          "total": 0.9675653739966796,
+          "coverage": 1.0,
+          "accuracy": 0.9694995184395958,
+          "interval": 0.9646641573323053
+        },
+        "28": {
+          "total": 0.9675865309776283,
+          "coverage": 1.0,
+          "accuracy": 0.9691381560847623,
+          "interval": 0.9652590933169276
+        },
+        "40": {
+          "total": 0.9685756001662029,
+          "coverage": 1.0,
+          "accuracy": 0.9671246084640929,
+          "interval": 0.9707520877193679
+        },
+        "51": {
+          "total": 0.977349167186093,
+          "coverage": 1.0,
+          "accuracy": 0.9777817544042988,
+          "interval": 0.9767002863587843
+        },
+        "59": {
+          "total": 0.9843314219681382,
+          "coverage": 1.0,
+          "accuracy": 0.988368943384576,
+          "interval": 0.9782751398434814
+        },
+        "random16": {
+          "total": 0.9662427916210967,
+          "coverage": 1.0,
+          "accuracy": 0.9878972540046002,
+          "interval": 0.9337610980458417
+        },
+        "compact51": {
+          "total": 0.9834631992581482,
+          "coverage": 1.0,
+          "accuracy": 0.9875502966621819,
+          "interval": 0.9773325531520981
+        },
+        "redraw": {
+          "total": 0.9498812705880951,
+          "accuracy": 0.957200152229966,
+          "interval": 0.9389029481252886,
+          "coverage": 1.0
+        }
+      }
+    },
+    "means": {
+      "16": {
+        "total": 0.9688108056199908,
+        "coverage": 0.9888888888888889,
+        "accuracy": 0.9736238472269647,
+        "interval": 0.9615912432095299,
+        "minimum": 0.9373206497418204
+      },
+      "20": {
+        "total": 0.9687070341730637,
+        "coverage": 0.9833333333333334,
+        "accuracy": 0.9729018994622952,
+        "interval": 0.9624147362392164,
+        "minimum": 0.9339914211140945
+      },
+      "24": {
+        "total": 0.9690618418125541,
+        "coverage": 0.9833333333333334,
+        "accuracy": 0.9729159743093679,
+        "interval": 0.9632806430673332,
+        "minimum": 0.9373122783118206
+      },
+      "28": {
+        "total": 0.9688824796539646,
+        "coverage": 0.9611111111111111,
+        "accuracy": 0.9731520790217487,
+        "interval": 0.9624780806022883,
+        "minimum": 0.9299367529156093
+      },
+      "40": {
+        "total": 0.975823338452653,
+        "coverage": 1.0,
+        "accuracy": 0.9811857180910911,
+        "interval": 0.9677797689949958,
+        "minimum": 0.9525073822746829
+      },
+      "51": {
+        "total": 0.9801366208734396,
+        "coverage": 1.0,
+        "accuracy": 0.9839226400800828,
+        "interval": 0.9744575920634746,
+        "minimum": 0.9728340168803097
+      },
+      "59": {
+        "total": 0.9824951683813631,
+        "coverage": 1.0,
+        "accuracy": 0.9861759523092156,
+        "interval": 0.9769739924895844,
+        "minimum": 0.970050968384613
+      },
+      "random16": {
+        "total": 0.9598959345568989,
+        "coverage": 1.0,
+        "accuracy": 0.9744320877152358,
+        "interval": 0.9380917048193935,
+        "minimum": 0.8919122350863817
+      },
+      "compact51": {
+        "total": 0.9819727416935987,
+        "coverage": 1.0,
+        "accuracy": 0.9859813183514615,
+        "interval": 0.9759598767068044,
+        "minimum": 0.9689097189213953
+      },
+      "redraw": {
+        "total": 0.9298999484820392,
+        "accuracy": 0.9418908670079567,
+        "interval": 0.9119135706931629,
+        "coverage": 0.9611111111111111,
+        "minimum": 0.8714659913689563
+      }
+    },
+    "pairs": {
+      "16-random16": {
+        "n": 10,
+        "wins": 6,
+        "delta": 0.008914871063091889,
+        "median": 0.003972253197163378,
+        "interval": [
+          -0.0071614271293727215,
+          0.028148934127570545
+        ],
+        "worst": -0.029645870497708393,
+        "best": 0.0748756356956588
+      },
+      "16-redraw": {
+        "n": 10,
+        "wins": 9,
+        "delta": 0.038910857137951636,
+        "median": 0.035801324791047806,
+        "interval": [
+          0.020267880473608467,
+          0.05961556945416362
+        ],
+        "worst": -0.019442373265423196,
+        "best": 0.1110655632680625
+      },
+      "59-16": {
+        "n": 10,
+        "wins": 10,
+        "delta": 0.013684362761372271,
+        "median": 0.011832348759374445,
+        "interval": [
+          0.00841615874352688,
+          0.02030190644353491
+        ],
+        "worst": 0.0030328868153307598,
+        "best": 0.037950286393325094
+      },
+      "59-compact51": {
+        "n": 10,
+        "wins": 7,
+        "delta": 0.0005224266877644102,
+        "median": 0.0004518562022876593,
+        "interval": [
+          7.496959988008145e-05,
+          0.0010330890440846674
+        ],
+        "worst": -0.00038667259386049313,
+        "best": 0.00222576340986258
+      },
+      "compact51-51": {
+        "n": 10,
+        "wins": 7,
+        "delta": 0.001836120820159126,
+        "median": 0.0025393545419385988,
+        "interval": [
+          -0.0023540231709275107,
+          0.005345809181684968
+        ],
+        "worst": -0.013820969958157181,
+        "best": 0.01169810243738767
+      }
+    }
+  },
+  "L2": {
+    "rows": {
+      "117": {
+        "original": {
+          "total": 0.7714095316563778,
+          "coverage": 0.7878787878787878,
+          "accuracy": 0.7563242350676691,
+          "interval": 0.7940374765394408,
+          "half_width_mm": 8.20970556979261,
+          "gain": 10.927794024298525
+        },
+        "isolated": {
+          "total": 0.8158619051466355,
+          "coverage": 0.9393939393939394,
+          "accuracy": 0.7883683435984947,
+          "interval": 0.8571022474688467,
+          "half_width_mm": 0.0013277003004934869,
+          "gain": 0.1076701716094891
+        }
+      },
+      "293": {
+        "original": {
+          "total": 0.8472469809316225,
+          "coverage": 0.8787878787878788,
+          "accuracy": 0.864449264348486,
+          "interval": 0.8214435558063273,
+          "half_width_mm": 5.977058990628449,
+          "gain": 8.236069335423421
+        },
+        "isolated": {
+          "total": 0.8771237412623024,
+          "coverage": 0.9696969696969697,
+          "accuracy": 0.8860526678420789,
+          "interval": 0.8637303513926374,
+          "half_width_mm": 0.4164924406856637,
+          "gain": 0.6616593690780053
+        }
+      },
+      "469": {
+        "original": {
+          "total": 0.844370118243988,
+          "coverage": 0.7878787878787878,
+          "accuracy": 0.8621442824869481,
+          "interval": 0.8177088718795477,
+          "half_width_mm": 6.949188403902606,
+          "gain": 8.702246808296671
+        },
+        "isolated": {
+          "total": 0.8677242244711139,
+          "coverage": 0.8181818181818182,
+          "accuracy": 0.8760265541609141,
+          "interval": 0.8552707299364133,
+          "half_width_mm": 0.23413808910178469,
+          "gain": 0.12739867905626845
+        }
+      },
+      "645": {
+        "original": {
+          "total": 0.8128843133637019,
+          "coverage": 0.7878787878787878,
+          "accuracy": 0.817420044006041,
+          "interval": 0.8060807174001935,
+          "half_width_mm": 6.4886272631035755,
+          "gain": 8.080874089101817
+        },
+        "isolated": {
+          "total": 0.8377110298149687,
+          "coverage": 0.9090909090909091,
+          "accuracy": 0.838118893640924,
+          "interval": 0.8370992340760358,
+          "half_width_mm": 1.7878489027656432,
+          "gain": 1.6895628711813828
+        }
+      },
+      "821": {
+        "original": {
+          "total": 0.7872999531887406,
+          "coverage": 0.696969696969697,
+          "accuracy": 0.7799746359064061,
+          "interval": 0.7982879291122424,
+          "half_width_mm": 12.047308619398175,
+          "gain": 14.474235885696576
+        },
+        "isolated": {
+          "total": 0.8457167642053096,
+          "coverage": 0.9393939393939394,
+          "accuracy": 0.8382010492621607,
+          "interval": 0.8569903366200329,
+          "half_width_mm": 0.7529621731494626,
+          "gain": 0.6522180050818835
+        }
+      }
+    },
+    "means": {
+      "original": {
+        "total": 0.8126421794768862,
+        "coverage": 0.7878787878787878,
+        "accuracy": 0.81606249236311,
+        "interval": 0.8075117101475503,
+        "half_width_mm": 7.934377769365083,
+        "gain": 10.084244028563402,
+        "minimum": 0.7714095316563778
+      },
+      "isolated": {
+        "total": 0.848827532980066,
+        "coverage": 0.9151515151515152,
+        "accuracy": 0.8453535017009145,
+        "interval": 0.8540385798987932,
+        "half_width_mm": 0.6385538612006095,
+        "gain": 0.6477018192014058,
+        "minimum": 0.8158619051466355
+      }
+    },
+    "pairs": {
+      "isolated-original": {
+        "n": 5,
+        "wins": 5,
+        "delta": 0.03618535350317984,
+        "median": 0.029876760330679875,
+        "interval": [
+          0.02524768113749303,
+          0.04890590459824631
+        ],
+        "worst": 0.02335410622712586,
+        "best": 0.05841681101656904
+      }
+    }
+  },
+  "L3": {
+    "rows": {
+      "131": {
+        "centroids": {
+          "total": 0.7831092244161043,
+          "coverage": 0.9615384615384616,
+          "accuracy": 0.7987198097797978,
+          "interval": 0.7596933463705641
+        },
+        "descending": {
+          "total": 0.765966400347867,
+          "coverage": 1.0,
+          "accuracy": 0.7812160775715845,
+          "interval": 0.7430918845122907
+        },
+        "full": {
+          "total": 0.8260740389351229,
+          "accuracy": 0.8478158952931286,
+          "interval": 0.7934612543981143,
+          "coverage": 0.9615384615384616
+        }
+      },
+      "257": {
+        "centroids": {
+          "total": 0.6829236287177343,
+          "coverage": 0.9615384615384616,
+          "accuracy": 0.6316318443903082,
+          "interval": 0.7598613052088734
+        },
+        "descending": {
+          "total": 0.6653979335674574,
+          "coverage": 0.9615384615384616,
+          "accuracy": 0.6159099594217572,
+          "interval": 0.7396298947860074
+        },
+        "full": {
+          "total": 0.7677551501492454,
+          "accuracy": 0.7500480751603751,
+          "interval": 0.7943157626325511,
+          "coverage": 0.9615384615384616
+        }
+      },
+      "389": {
+        "centroids": {
+          "total": 0.753497095860436,
+          "coverage": 0.9807692307692307,
+          "accuracy": 0.7345449128817214,
+          "interval": 0.781925370328508
+        },
+        "descending": {
+          "total": 0.6995319512573537,
+          "coverage": 0.9807692307692307,
+          "accuracy": 0.6772759010455718,
+          "interval": 0.7329160265750265
+        },
+        "full": {
+          "total": 0.7695853834407392,
+          "accuracy": 0.7484266408229326,
+          "interval": 0.8013234973674491,
+          "coverage": 0.9807692307692307
+        }
+      }
+    },
+    "means": {
+      "centroids": {
+        "total": 0.7398433163314249,
+        "coverage": 0.967948717948718,
+        "accuracy": 0.7216321890172758,
+        "interval": 0.7671600073026484,
+        "minimum": 0.6829236287177343
+      },
+      "descending": {
+        "total": 0.710298761724226,
+        "coverage": 0.9807692307692307,
+        "accuracy": 0.6914673126796378,
+        "interval": 0.7385459352911082,
+        "minimum": 0.6653979335674574
+      },
+      "full": {
+        "total": 0.7878048575083691,
+        "accuracy": 0.7820968704254788,
+        "interval": 0.7963668381327048,
+        "coverage": 0.967948717948718,
+        "minimum": 0.7677551501492454
+      }
+    },
+    "pairs": {
+      "full-centroids": {
+        "n": 3,
+        "wins": 3,
+        "delta": 0.047961541176944324,
+        "median": 0.04296481451901857,
+        "interval": [
+          0.01608828758030323,
+          0.08483152143151118
+        ],
+        "worst": 0.01608828758030323,
+        "best": 0.08483152143151118
+      },
+      "full-descending": {
+        "n": 3,
+        "wins": 3,
+        "delta": 0.07750609578414318,
+        "median": 0.07005343218338556,
+        "interval": [
+          0.060107638587255874,
+          0.10235721658178809
+        ],
+        "worst": 0.060107638587255874,
+        "best": 0.10235721658178809
+      }
+    }
+  }
+}, $=id=>document.getElementById(id),fmt=v=>v.toFixed(4),signed=v=>(v>0?'+':'')+fmt(v),pct=v=>(v*100).toFixed(1)+'%';
+const label={redraw:'5-draw mean',random16:'Random 16',compact51:'Compact 51',isolated:'Isolated',original:'Original',centroids:'Centroids only',descending:'Descending only',full:'Full'};
+function table(id,head,rows){const tr=(cells,t)=>'<tr>'+cells.map(v=>'<'+t+'>'+v+'</'+t+'>').join('')+'</tr>';
+ $(id).innerHTML='<table><thead>'+tr(head,'th')+'</thead><tbody>'+rows.map(row=>tr(row,'td')).join('')+'</tbody></table>'}
+function detail(id,level,keys){
+ const g=d[level];table(id,['Seed',...keys.map(k=>label[k]||k)],[...Object.entries(g.rows),['Mean',g.means]].map(([s,r])=>[s,...keys.map(k=>fmt(r[k].total))]))}
+const g=d.L1,b=d.budgets;
+for(const seed of Object.keys(g.rows))$('seed').add(new Option('Seed '+seed,seed));
+function chart(){
+ const s=$('seed').value,mean=s==='mean',r=mean?g.means:g.rows[s], v=k=>r[k].total;
+ const floor=Math.floor((Math.min(...b.map(v),v('random16'),v('compact51'))-.007)*100)/100;
+ const x=n=>65+(n-16)*526/43,y=val=>30+230*(1-val)/(1-floor);
+ let svg='<svg viewBox="0 0 625 316" role="img" aria-label="Practice scores at seven budgets">';
+ for(let i=0;i<=4;i++){const n=1-(1-floor)*i/4;svg+='<path d="M61 '+y(n)+'H608" stroke="#dce6e1"/><text x="53" y="'+(y(n)+5)+'" text-anchor="end">'+n.toFixed(3)+'</text>'}
+ svg+='<polyline fill="none" stroke="#007e72" stroke-width="3" points="'+b.map(n=>x(n)+','+y(v(n))).join(' ')+'"/>';
+ for(let n of b){svg+='<text x="'+x(n)+'" y="287" text-anchor="middle">'+n+'</text><circle cx="'+x(n)+'" cy="'+y(v(n))+'" r="5" fill="#007e72"><title>'+n+' frames · '+fmt(v(n))+'</title></circle>'}
+ svg+='<path transform="translate('+x(16)+' '+y(v('random16'))+')" d="M0 -7L7 0L0 7L-7 0Z" fill="#b04824"><title>Random · '+fmt(v('random16'))+'</title></path><rect x="'+(x(51)-5)+'" y="'+(y(v('compact51'))-5)+'" width="10" height="10" fill="#394a71"><title>Compact · '+fmt(v('compact51'))+'</title></rect><text x="326" y="312" text-anchor="middle">Frames used</text></svg>';
+ $('chart').innerHTML=svg;
+ $('kpi').textContent=signed(v(59)-v(16));$('change').textContent=fmt(v(16))+' → '+fmt(v(59));
+ $('case').textContent='At 16 frames the design scores '+fmt(v(16))+' against '+fmt(v('random16'))+' for random selection. Compact 51 scores '+fmt(v('compact51'))+'.';
+}
+$('seed').onchange=chart;chart();
+const a=g.pairs['16-random16'],c=g.pairs['59-16'],z=g.pairs['59-compact51'];
+$('result').textContent='The designed 16 beats random selection on '+a.wins+' of 10 columns. The full sequence beats the first 16 on '+c.wins+' and beats Compact 51 on '+z.wins+'.';
+$('interval').textContent='Designed 16 minus random 16 · mean '+signed(a.delta)+' · paired 95% bootstrap interval ['+a.interval.map(signed).join(', ')+'].';
+const second=g.pairs['16-redraw'];
+$('redraw').textContent='Follow-up check · Five additional random subsets per stored bank averaged '+fmt(g.means.redraw.total)+'. The designed 16 won '+second.wins+' of 10 comparisons against the within-column averages. These 50 draws reuse images and are grouped by column.';
+detail('l1rows','L1',[...b,'random16','compact51','redraw']);
+const two=['original','isolated'],three=['centroids','descending','full'];
+table('l2',['Plan','Mean score','Lowest','Coverage','Width |z|','Gain |z|'],two.map(k=>{let r=d.L2.means[k];return [label[k],fmt(r.total),fmt(r.minimum),pct(r.coverage),r.half_width_mm.toFixed(2),r.gain.toFixed(2)]}));
+let u=d.L2.pairs['isolated-original'];
+$('l2result').textContent='The isolated plan wins '+u.wins+' of 5 pairs. Mean change '+signed(u.delta)+'. Both settings changed together, so their individual contributions remain uncertain.';
+detail('l2rows','L2',two);
+table('l3',['Observations','Frames used','Mean score','Accuracy','Interval','Coverage'],three.map((k,i)=>{let r=d.L3.means[k];return [label[k],[79,86,96][i],fmt(r.total),fmt(r.accuracy),fmt(r.interval),pct(r.coverage)]}));
+$('l3result').textContent='Mean score change from restoring current readings '+signed(d.L3.pairs['full-centroids'].delta)+'. Mean change from restoring upward paths '+signed(d.L3.pairs['full-descending'].delta)+'.';
+detail('l3rows','L3',three);
+</script></html>

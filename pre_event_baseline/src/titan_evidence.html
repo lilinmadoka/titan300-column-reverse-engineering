@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Titan 300 | Independent practice results</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#12383b;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1100px;margin:auto;padding:30px 25px 64px}header,.row,.legend{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{border-bottom:1px solid #afc4c0;padding-bottom:16px}header,label,.label{font-weight:650;letter-spacing:.09em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(31px,4.5vw,53px);line-height:1.08;letter-spacing:-.04em;margin:36px 0 12px}h2{font-size:23px;line-height:1.2;letter-spacing:-.02em;margin:0}p{margin:10px 0 15px;color:#415f60;max-width:89ch}
+section{border:1px solid #d4dfdb;background:white;border-radius:17px;margin:20px 0;padding:25px}
+select{font:inherit;border:1px solid #8ea9a5;border-radius:50px;padding:7px 14px;background:white;color:#12383b}
+.grid{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(230px,1fr);gap:24px;margin:22px 0 12px}
+.legend{justify-content:start;font-size:14px;gap:20px;color:#426261}.legend b{color:#007e72}.legend em{color:#b04824;font-style:normal}
+svg{width:100%;display:block}svg text{fill:#4d686a;font:14px system-ui}aside{padding:22px;border-radius:14px;background:#eaf5ef}
+#kpi{font-size:41px;font-weight:620;letter-spacing:-.04em;line-height:1.2;color:#006e64;margin:8px 0}
+small,footer{font-size:14px;color:#536c6e}strong,summary{color:#006e64}summary{cursor:pointer;font-weight:600;margin:10px 0}
+.scroll{overflow-x:auto}table{width:100%;text-align:right;border-collapse:collapse;font-size:14px;white-space:nowrap}th,td{padding:9px 8px;border-bottom:1px solid #dfe8e3}th{color:#435f60;font-weight:500}td:first-child,th:first-child{text-align:left}tbody tr:hover{background:#f2f7f6}.note{border-left:3px solid #cc8050;padding-left:14px;margin:16px 0}
+@media(max-width:760px){main{padding:18px 10px}.grid{grid-template-columns:1fr}section{padding:15px}.legend{font-size:12px;gap:10px}svg text{font-size:17px}}
+</style>
+<main><header><span>Titan 300 &nbsp; / &nbsp; Experimental design</span><span>Independent practice &nbsp; · &nbsp; 12 Dec 2026</span></header>
+<h1>What do the next 43 frames buy?</h1>
+<p>Fit 18 hidden microscope parameters after 16 frames, then follow the same precomputed sequence to frame 59. Ten new simulated columns reveal how much precision changes with the imaging budget.</p>
+<section><div class="row"><h2>L1 &nbsp;·&nbsp; Score by measurement budget</h2>
+<div><label for="seed">View &nbsp;</label><select id="seed"><option value="mean">Mean of 10 seeds</option></select></div></div>
+<div class="grid"><div><div class="legend"><b>● D-optimal sequence</b><em>◆ Random 16</em><span>■ Compact 51</span></div><div id="chart"></div></div>
+<aside aria-live="polite"><div class="label">59 vs 16 frames</div><div id="kpi"></div><div id="change"></div><p id="case"></p><small>Higher is better. The horizontal axis shows frames used for fitting.</small></aside></div>
+<p id="result"></p><div class="note" id="interval"></div>
+<p id="redraw"></p><details><summary>Inspect all ten paired scores</summary><div id="l1rows" class="scroll"></div></details>
+<p><small>The model selects settings before imaging. Each designed run used 59 acquisitions. Shorter fits use only the first N observations. Compact 51 replays a separate reference-swap design on the same bank. Random 16 uses a fresh 16-image run with one random selection per seed.</small></p></section>
+<section><h2>L2 &nbsp;·&nbsp; Does the correction transfer?</h2><p>Repeat both 75-frame plans on five previously unused columns. In the second plan, turn off two upstream lenses during 19 measurements and lower the gun drive for three of them.</p>
+<div id="l2" class="scroll"></div><p id="l2result"></p>
+<small>Width and gain errors are mean absolute errors in units of the reported standard deviation for the mini-condenser. Coverage includes all 33 parameters.</small>
+<details><summary>Inspect the five L2 pairs</summary><div id="l2rows" class="scroll"></div></details></section>
+<section><h2>L3 &nbsp;·&nbsp; Which observations matter?</h2><p>Refit the original three evaluation columns after removing current measurements or upward paths. All three analyses use records from the same 96 acquisitions per column.</p><div id="l3" class="scroll"></div><p id="l3result"></p>
+<details><summary>Inspect the three L3 comparisons</summary><div id="l3rows" class="scroll"></div></details></section>
+<footer>Local practice with the public digital twin. The practice score weights accuracy at 60% and interval quality at 40%. The paired bootstrap resamples whole columns 10,000 times. Small samples limit precision. No leaderboard or physical microscope results.</footer></main>
+<script>
+const d=__DATA__, $=id=>document.getElementById(id),fmt=v=>v.toFixed(4),signed=v=>(v>0?'+':'')+fmt(v),pct=v=>(v*100).toFixed(1)+'%';
+const label={redraw:'5-draw mean',random16:'Random 16',compact51:'Compact 51',isolated:'Isolated',original:'Original',centroids:'Centroids only',descending:'Descending only',full:'Full'};
+function table(id,head,rows){const tr=(cells,t)=>'<tr>'+cells.map(v=>'<'+t+'>'+v+'</'+t+'>').join('')+'</tr>';
+ $(id).innerHTML='<table><thead>'+tr(head,'th')+'</thead><tbody>'+rows.map(row=>tr(row,'td')).join('')+'</tbody></table>'}
+function detail(id,level,keys){
+ const g=d[level];table(id,['Seed',...keys.map(k=>label[k]||k)],[...Object.entries(g.rows),['Mean',g.means]].map(([s,r])=>[s,...keys.map(k=>fmt(r[k].total))]))}
+const g=d.L1,b=d.budgets;
+for(const seed of Object.keys(g.rows))$('seed').add(new Option('Seed '+seed,seed));
+function chart(){
+ const s=$('seed').value,mean=s==='mean',r=mean?g.means:g.rows[s], v=k=>r[k].total;
+ const floor=Math.floor((Math.min(...b.map(v),v('random16'),v('compact51'))-.007)*100)/100;
+ const x=n=>65+(n-16)*526/43,y=val=>30+230*(1-val)/(1-floor);
+ let svg='<svg viewBox="0 0 625 316" role="img" aria-label="Practice scores at seven budgets">';
+ for(let i=0;i<=4;i++){const n=1-(1-floor)*i/4;svg+='<path d="M61 '+y(n)+'H608" stroke="#dce6e1"/><text x="53" y="'+(y(n)+5)+'" text-anchor="end">'+n.toFixed(3)+'</text>'}
+ svg+='<polyline fill="none" stroke="#007e72" stroke-width="3" points="'+b.map(n=>x(n)+','+y(v(n))).join(' ')+'"/>';
+ for(let n of b){svg+='<text x="'+x(n)+'" y="287" text-anchor="middle">'+n+'</text><circle cx="'+x(n)+'" cy="'+y(v(n))+'" r="5" fill="#007e72"><title>'+n+' frames · '+fmt(v(n))+'</title></circle>'}
+ svg+='<path transform="translate('+x(16)+' '+y(v('random16'))+')" d="M0 -7L7 0L0 7L-7 0Z" fill="#b04824"><title>Random · '+fmt(v('random16'))+'</title></path><rect x="'+(x(51)-5)+'" y="'+(y(v('compact51'))-5)+'" width="10" height="10" fill="#394a71"><title>Compact · '+fmt(v('compact51'))+'</title></rect><text x="326" y="312" text-anchor="middle">Frames used</text></svg>';
+ $('chart').innerHTML=svg;
+ $('kpi').textContent=signed(v(59)-v(16));$('change').textContent=fmt(v(16))+' → '+fmt(v(59));
+ $('case').textContent='At 16 frames the design scores '+fmt(v(16))+' against '+fmt(v('random16'))+' for random selection. Compact 51 scores '+fmt(v('compact51'))+'.';
+}
+$('seed').onchange=chart;chart();
+const a=g.pairs['16-random16'],c=g.pairs['59-16'],z=g.pairs['59-compact51'];
+$('result').textContent='The designed 16 beats random selection on '+a.wins+' of 10 columns. The full sequence beats the first 16 on '+c.wins+' and beats Compact 51 on '+z.wins+'.';
+$('interval').textContent='Designed 16 minus random 16 · mean '+signed(a.delta)+' · paired 95% bootstrap interval ['+a.interval.map(signed).join(', ')+'].';
+const second=g.pairs['16-redraw'];
+$('redraw').textContent='Follow-up check · Five additional random subsets per stored bank averaged '+fmt(g.means.redraw.total)+'. The designed 16 won '+second.wins+' of 10 comparisons against the within-column averages. These 50 draws reuse images and are grouped by column.';
+detail('l1rows','L1',[...b,'random16','compact51','redraw']);
+const two=['original','isolated'],three=['centroids','descending','full'];
+table('l2',['Plan','Mean score','Lowest','Coverage','Width |z|','Gain |z|'],two.map(k=>{let r=d.L2.means[k];return [label[k],fmt(r.total),fmt(r.minimum),pct(r.coverage),r.half_width_mm.toFixed(2),r.gain.toFixed(2)]}));
+let u=d.L2.pairs['isolated-original'];
+$('l2result').textContent='The isolated plan wins '+u.wins+' of 5 pairs. Mean change '+signed(u.delta)+'. Both settings changed together, so their individual contributions remain uncertain.';
+detail('l2rows','L2',two);
+table('l3',['Observations','Frames used','Mean score','Accuracy','Interval','Coverage'],three.map((k,i)=>{let r=d.L3.means[k];return [label[k],[79,86,96][i],fmt(r.total),fmt(r.accuracy),fmt(r.interval),pct(r.coverage)]}));
+$('l3result').textContent='Mean score change from restoring current readings '+signed(d.L3.pairs['full-centroids'].delta)+'. Mean change from restoring upward paths '+signed(d.L3.pairs['full-descending'].delta)+'.';
+detail('l3rows','L3',three);
+</script></html>

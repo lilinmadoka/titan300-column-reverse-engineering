@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Titan 300 · Measurement design</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f0;color:#152f34;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1110px;margin:auto;padding:34px 24px 65px}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #b4c4c0;padding-bottom:16px}header,b,label{font-size:13px;letter-spacing:.09em;text-transform:uppercase;font-weight:650}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-.047em;margin:40px 0 18px;max-width:900px}
+h2{font-size:25px;letter-spacing:-.03em;margin:0 0 8px}p{margin:8px 0 18px;color:#486165;max-width:84ch}
+strong,.teal{color:#00766d}.rust{color:#b44b27}section{padding:26px;background:white;border:1px solid #d8dedb;border-radius:16px;margin-top:20px}
+button,select{font:inherit;font-size:14px;border-radius:22px;cursor:pointer;padding:8px 16px;background:transparent;color:inherit;border:1px solid #96aca9}
+button[aria-pressed=true]{background:#153b40;color:white}nav{justify-content:start;gap:8px;margin-top:26px}
+.grid{display:grid;grid-template-columns:1.28fr 1fr;gap:26px}.kpi{font-size:38px;letter-spacing:-.04em;font-weight:600}
+svg{display:block;width:100%;max-height:372px}svg text{fill:#496264;font:14px system-ui}
+hr{border:0;border-top:1px solid #dae4e1;margin:20px 0}summary{cursor:pointer;color:#00685e;font-weight:600;padding:9px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:right;white-space:nowrap}
+th,td{border-bottom:1px solid #dfe4e1;padding:9px}th{color:#486165;font-weight:500}td:first-child,th:first-child{text-align:left}
+.scroll{overflow:auto}small,footer{color:#576e70;font-size:14px}footer{margin-top:22px}
+@media(max-width:760px){main{padding:18px 12px}.grid{grid-template-columns:1fr}section{padding:16px}.kpi{font-size:29px}header{font-size:11px}}
+</style>
+<main>
+<header><span>Titan 300 &nbsp; / &nbsp; Column calibration</span><span>Solo practice &nbsp; · &nbsp; 12 Dec 2026</span></header>
+<h1>Which 16 frames tell us the most about a microscope?</h1>
+<p>Choose lens and deflector settings that separate the effects of 18 unknown parameters. Test the plan on fresh digital twins, then check what changes when the column has 33 or 52 unknowns.</p>
+<nav id="tabs"></nav>
+<section aria-live="polite">
+<div class="grid"><div><h2 id="question"></h2><p id="explain"></p><div id="numbers" class="row"></div><hr><div id="note"></div></div>
+<div><div class="row"><b id="key1" class="teal"></b><b id="key2" class="rust"></b></div><div id="plot"></div><small>Each line joins two scores on the same seed. Higher is better.</small></div></div>
+<details><summary>Inspect the paired scores</summary><div class="scroll" id="scores"></div></details>
+</section>
+<section>
+<div class="row"><h2>What changes with more unknowns?</h2><select aria-label="Level" id="level"><option>L2</option><option value="isolated">L2 · isolated</option><option selected>L3</option></select></div>
+<p id="method"></p><div class="scroll" id="levels"></div><p id="diagnosis"></p>
+<details><summary>Inspect individual parameter errors</summary>
+<p>Mean absolute error and reported standard deviation in units of prior uncertainty. Coverage counts how often the true value fell inside ±2σ across the three evaluation seeds.</p>
+<div class="scroll" id="params"></div></details>
+</section>
+<section><h2>Can we reduce the L2 bias?</h2>
+<p>After noticing a systematic error in the mini-condenser, we repeated all 75 acquisitions per seed with 19 settings changed. Both the upstream excitation and the gun drive changed. This follow-up reuses the same seeds and is exploratory.</p>
+<div class="scroll" id="isolation"></div>
+<small>Errors are measured in reported standard deviations. Coverage includes all 33 parameters on each of three evaluation seeds.</small></section>
+<section><h2>Where does the L3 information come from?</h2>
+<p>The model predicts how each observation changes near the prior centre. Remove one type of measurement at a time, keeping the same noise weights. Count parameters whose local standard deviation falls below half their prior uncertainty.</p>
+<div class="scroll" id="info"></div>
+<p>Direction reversals help distinguish lens gain from hysteresis. Current ratios add sensitivity to upstream lenses. This calculation uses development seed 3 and a local linear approximation. It does not measure the score loss from removing frames.</p></section>
+<footer>Local practice only · MLM3_Challenges 7043f1d · EDMORE 82263a1 · Scores use the bundled practice evaluator. Each random control uses one draw per seed. No leaderboard or physical-instrument results.</footer>
+</main>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), fmt=x=>x.toFixed(4), pct=x=>(100*x).toFixed(1)+'%';
+const title={pilot:'Designed 16',random16:'Random 16',fixed:'Fixed 28',adaptive:'Adaptive 28',random_tail:'Random tail 28',random:'Random 28'};
+function table(id,head,rows){
+ const tr=(items,tag)=>'<tr>'+items.map(x=>'<'+tag+'>'+x+'</'+tag+'>').join('')+'</tr>';
+ el(id).innerHTML='<table><thead>'+tr(head,'th')+'</thead><tbody>'+rows.map(r=>tr(r,'td')).join('')+'</tbody></table>'
+}
+const pages={
+ paired:['16 frames · fresh','Does planning beat a random draw?','Both arms acquire 16 images on each of nine new practice columns. A greedy D-optimal design selects from 59 commands using predicted centroid sensitivities at the nominal settings.','The design uses no previous image from the test column. The random arm samples without replacement from the same command list.'],
+ online:['28 frames · fresh','Does a second planning step help?','Start with the same 16 frames. Either continue with 12 planned settings or refit the model and choose the remaining 12. Each arm uses a fresh instance of the same practice column.','The adaptive arm trails the fixed arm on all three seeds. The 16-frame run is included in the table. Three comparisons give limited evidence.'],
+ replay:['Recorded frames','What happens on the original bank?','Replay subsets of nine previously recorded 59-frame acquisitions. Only the pilot rows enter the adaptive planning step. Each submission retains its actual acquisition count of 59.','Expand the table for all six comparisons. The random-tail arm keeps the designed pilot and selects the next 12 at random. These scores reuse development data.']
+};
+function view(id){
+ const d=data[id],keys=Object.keys(d.means),[a,b]=keys;
+ document.querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.id===id)));
+ el('question').textContent=pages[id][1];el('explain').textContent=pages[id][2];
+ el('numbers').innerHTML=[...([a,b].map(k=>[title[k],fmt(d.means[k])])),['Mean gap',(d.delta>=0?'+':'')+fmt(d.delta)]].map(([k,v])=>'<div><label>'+k+'</label><div class="kpi">'+v+'</div></div>').join('');
+ el('note').innerHTML='<strong>'+title[a]+' wins '+d.wins+' of '+d.rows.length+' pairs.</strong><p>'+pages[id][3]+'</p>';
+ el('key1').textContent='● '+title[a];el('key2').textContent='● '+title[b];
+ const step=id==='online'?.01:id==='paired'?.03:.05,low=1-5*step,x=v=>65+(v-low)*330/(1-low),h=36*d.rows.length+44;
+ let s='<svg viewBox="0 0 415 '+h+'" role="img" aria-label="Paired practice scores by seed"><text x="2" y="18">Seed</text>';
+ for(let i=0;i<=5;i++){let v=low+i*step;s+='<path stroke="#d6dfdc" d="M'+x(v)+' 29V'+h+'"/><text text-anchor="middle" x="'+x(v)+'" y="18">'+v.toFixed(2)+'</text>'}
+ d.rows.forEach((r,i)=>{const y=48+36*i;s+='<g><title>'+r.seed+' · '+fmt(r[a])+' vs '+fmt(r[b])+'</title><text x="4" y="'+(y+5)+'">'+r.seed+'</text><path stroke="#aabcb5" stroke-width="3" d="M'+x(r[a])+' '+y+'H'+x(r[b])+'"/><circle cx="'+x(r[b])+'" cy="'+y+'" r="6" fill="#c25d35"/><circle cx="'+x(r[a])+'" cy="'+y+'" r="6" fill="#00766d"/></g>'});
+ el('plot').innerHTML=s+'</svg>';
+ table('scores',['Seed',...keys.map(k=>title[k])],[...d.rows.map(r=>[r.seed,...keys.map(k=>fmt(r[k]))]),['Mean',...keys.map(k=>fmt(d.means[k]))]])
+}
+function level(){
+ const k=el('level').value,d=data[k],m=d.means;
+ el('method').textContent=(k==='L3'?'52 parameters · 79 beam centroids and 17 current ratios.':k==='isolated'?'33 parameters · 75 centroids. Switch off C1 and C2 for mini-condenser and objective sweeps and lower the gun drive during the mini-condenser sweep.':'33 parameters · 75 beam centroids.')+' Means exclude development seed 3. The baseline uses prior centres and prior uncertainties.';
+ table('levels',['Seed','Baseline','Fit','Accuracy','Interval','±2σ coverage'],[...d.rows.map(r=>[r.seed===3?'3 · dev':r.seed,r]),['Mean',m]].map(([s,r])=>[s,...['centered','total','accuracy','interval'].map(k=>fmt(r[k])),pct(r.coverage)]));
+ el('diagnosis').textContent='Largest mean error in prior units · '+d.parameters[0].parameter+' ('+d.parameters[0].error.toFixed(2)+'). '+(k==='L3'?'The projector lens 1 hysteresis estimate reaches a bound on seed 257.':'Check the interval coverage for mini-condenser width and gain.');
+ table('params',['Parameter','Mean |error|','Mean σ','Covered'],d.parameters.map(r=>[r.parameter,r.error.toFixed(3),r.sigma.toFixed(3),r.covered+' / 3']))
+}
+for(const [id,p] of Object.entries(pages)){const button=document.createElement('button');button.id=id;button.textContent=p[0];button.onclick=()=>view(id);el('tabs').append(button)}
+el('level').onchange=level;view('paired');level();
+table('isolation',['L2 design','Mean score','Coverage','Width · mean |z|','Gain · mean |z|'],[['L2','Original'],['isolated','Isolated']].map(([id,label])=>{
+ const d=data[id], z=k=>d.parameters.find(x=>x.parameter==='mini_condenser.'+k).mean_z.toFixed(2);
+ return [label,fmt(d.means.total),pct(d.means.coverage),z('half_width_mm'),z('gain')]}));
+table('info',['Measurements','Scalar observations','Rank','Below ½ prior','Hysteresis below ½ prior'],[['centroids','Centroids only'],['descending','Descending paths only'],['full','Full design']].map(([k,v])=>{const r=data.information[k];return [v,r.observations,r.rank,r.resolved+' / 52',r.hysteresis+' / 9']}));
+</script></html>

@@ -1,0 +1,88 @@
+{
+  "L1": {
+    "n": 30,
+    "valid": 30,
+    "success": 1.0,
+    "average_seconds": 79.16583333333334,
+    "failure_zero_mean": 0.9808,
+    "failures": [],
+    "mean": 0.9808,
+    "median": 0.981,
+    "sd": 0.00589213385619424,
+    "minimum": 0.964,
+    "p05": 0.9709,
+    "worst": [
+      262
+    ],
+    "paired_wins": 30,
+    "paired_gain": 0.5563,
+    "near_boundary": 0,
+    "bound_cases": 0,
+    "accuracy": 0.9841666666666666,
+    "interval": 0.9756,
+    "coverage": 0.9981481481481481,
+    "nominal": 0.4245,
+    "frames": 59
+  },
+  "L2": {
+    "n": 30,
+    "valid": 30,
+    "success": 1.0,
+    "average_seconds": 194.35843333333332,
+    "failure_zero_mean": 0.8502666666666666,
+    "failures": [],
+    "mean": 0.8502666666666666,
+    "median": 0.8585,
+    "sd": 0.034222329203196476,
+    "minimum": 0.716,
+    "p05": 0.79115,
+    "worst": [
+      532
+    ],
+    "paired_wins": 30,
+    "paired_gain": 0.43396666666666667,
+    "near_boundary": 0,
+    "bound_cases": 4,
+    "accuracy": 0.8462333333333333,
+    "interval": 0.8560666666666666,
+    "coverage": 0.9525252525252526,
+    "nominal": 0.4163,
+    "frames": 75
+  },
+  "L3": {
+    "n": 20,
+    "valid": 10,
+    "success": 0.5,
+    "average_seconds": 375.19795,
+    "failure_zero_mean": 0.40145,
+    "failures": [
+      873,
+      85,
+      310,
+      959,
+      280,
+      419,
+      640,
+      778,
+      261,
+      303
+    ],
+    "mean": 0.8029,
+    "median": 0.7995000000000001,
+    "sd": 0.0344849403524366,
+    "minimum": 0.742,
+    "p05": 0.75415,
+    "worst": [
+      179
+    ],
+    "paired_wins": 10,
+    "paired_gain": 0.4202,
+    "near_boundary": 1,
+    "bound_cases": 1,
+    "accuracy": 0.8115,
+    "interval": 0.7905,
+    "coverage": 0.9557692307692308,
+    "nominal": 0.3827,
+    "frames": 96
+  }
+}

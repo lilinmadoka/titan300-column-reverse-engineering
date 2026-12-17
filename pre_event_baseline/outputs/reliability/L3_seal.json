@@ -1,0 +1,315 @@
+[
+  {
+    "level": "L3",
+    "seed": 244,
+    "arm": "baseline",
+    "frames": 96,
+    "measurements_sha256": "faadcc5f65c4d4b7df560ea63328a304cb08c923c365b68f4317b21128aa062c",
+    "fit_sha256": "7a05a9c2457aab871e5ba7413c73d2201237eb2cb6039e81c8cd332af5525f26",
+    "converged": true,
+    "rank": 52,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 2,
+        "nfev": 16,
+        "cost": 1352.0723545171513,
+        "optimality": 94.49513386537576,
+        "seconds": 99.29376470763236
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "nfev": 19,
+        "cost": 350.41135844088046,
+        "optimality": 9.779597302772679,
+        "seconds": 82.03340000007302
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "9e00ffb636b6380b6677aa4d3bd4bfeeedc59bd853c6bc9b6e9bc54e53419cbd"
+  },
+  {
+    "level": "L3",
+    "seed": 244,
+    "arm": "candidate",
+    "frames": 96,
+    "measurements_sha256": "faadcc5f65c4d4b7df560ea63328a304cb08c923c365b68f4317b21128aa062c",
+    "fit_sha256": "13d8394a0b44e6bf249edd3ffe34c928cce11e71c6aaea1bf89dcf7dfb54c06c",
+    "converged": true,
+    "rank": 52,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 15,
+        "cost": 1352.0881152536444,
+        "optimality": 13.74238645078861,
+        "seconds": 112.04336516698822
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 18,
+        "cost": 350.39259320638735,
+        "optimality": 13.366163786097559,
+        "seconds": 97.49439908424392
+      }
+    ],
+    "max_current_residual": 0.08465350369529778,
+    "initialization": {
+      "selected": "1.0",
+      "log_current_l2": {
+        "nominal": 1.7249481997652951,
+        "0.5": 0.6866007518298999,
+        "1.0": 0.05103579440240356,
+        "1.5": 0.6517573629423881
+      },
+      "initial_rows": 15
+    },
+    "sha256": "c685f0ed2eb24daa8fea4e04a690deedb8f343a8ceeb9fbc2bf9f8b7ebecb7d1"
+  },
+  {
+    "level": "L3",
+    "seed": 979,
+    "arm": "baseline",
+    "frames": 96,
+    "measurements_sha256": "283e8517ca8ac51fde7e90f8489ddc3603b943dcdd03da030b1b406f4677d511",
+    "fit_sha256": "b9c0d37e666b1a94df01e2bec7312702c5aeeeca6c3df3388a0728409af327ed",
+    "converged": false,
+    "rank": 52,
+    "bound_hits": [
+      "c1_lens.hysteresis"
+    ],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 2,
+        "nfev": 14,
+        "cost": 241549.9086528205,
+        "optimality": 397.18207988676454,
+        "seconds": 88.61919545801356
+      },
+      {
+        "loss": "soft_l1",
+        "status": 0,
+        "nfev": 40,
+        "cost": 4186.600397607581,
+        "optimality": 133.6644361746644,
+        "seconds": 198.79231858300045
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null
+  },
+  {
+    "level": "L3",
+    "seed": 979,
+    "arm": "candidate",
+    "frames": 96,
+    "measurements_sha256": "283e8517ca8ac51fde7e90f8489ddc3603b943dcdd03da030b1b406f4677d511",
+    "fit_sha256": "bd241273ca67239151b7c4bdfc3544c2b5ecb09055c75adc546d46f5390ae25d",
+    "converged": true,
+    "rank": 52,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 3,
+        "message": "`xtol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 29,
+        "cost": 620.7853354415831,
+        "optimality": 281.66487496698403,
+        "seconds": 164.42213908256963
+      },
+      {
+        "loss": "soft_l1",
+        "status": 3,
+        "message": "`xtol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 14,
+        "cost": 297.01849714246566,
+        "optimality": 1121.881535532541,
+        "seconds": 48.80912637477741
+      }
+    ],
+    "max_current_residual": 0.346436112087789,
+    "initialization": {
+      "selected": "1.0",
+      "log_current_l2": {
+        "nominal": 2.1018824112290293,
+        "0.5": 3.199522794401442,
+        "1.0": 0.5401078980223489,
+        "1.5": 0.6504122563314041
+      },
+      "initial_rows": 15
+    },
+    "sha256": "84df76cdc56aa2714976494774546a6c3a856705228e5594a91d63f801159c13"
+  },
+  {
+    "level": "L3",
+    "seed": 424,
+    "arm": "baseline",
+    "frames": 96,
+    "measurements_sha256": "33549370904c05bb1faf142626a664eaa0ff032be174b721d75ad8d8748bbf62",
+    "fit_sha256": "50799842e9bfbb1598b82c0afddd71e42e9e5211f9a7aa621ec7dcea9a3cd891",
+    "converged": true,
+    "rank": 52,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 2,
+        "nfev": 17,
+        "cost": 1384.9617469430195,
+        "optimality": 55.01960680628575,
+        "seconds": 104.17552975006402
+      },
+      {
+        "loss": "soft_l1",
+        "status": 3,
+        "nfev": 22,
+        "cost": 363.4841938380835,
+        "optimality": 42.32634298357409,
+        "seconds": 77.29115887545049
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "1ffd3250fc1ed41560c070d690cbf25da574683bba70474f95efb898fd16badd"
+  },
+  {
+    "level": "L3",
+    "seed": 424,
+    "arm": "candidate",
+    "frames": 96,
+    "measurements_sha256": "33549370904c05bb1faf142626a664eaa0ff032be174b721d75ad8d8748bbf62",
+    "fit_sha256": "50232fca1d1f50d00479af2aa2cc532fd6804bf554d821da9d8b564f0c4bc9b7",
+    "converged": true,
+    "rank": 52,
+    "bound_hits": [],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 3,
+        "message": "`xtol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 25,
+        "cost": 1385.0771107124244,
+        "optimality": 132.04543007879735,
+        "seconds": 104.41187841631472
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "message": "`ftol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 17,
+        "cost": 362.7380192352932,
+        "optimality": 11.668493566585322,
+        "seconds": 62.961341166868806
+      }
+    ],
+    "max_current_residual": 0.21782579668355728,
+    "initialization": {
+      "selected": "1.0",
+      "log_current_l2": {
+        "nominal": 1.5724205633554131,
+        "0.5": 0.5804469323970737,
+        "1.0": 0.2397261563184926,
+        "1.5": 0.9495813366376461
+      },
+      "initial_rows": 15
+    },
+    "sha256": "e177c5d39e64c18f63b0a783a0d9432c30f80bcd91a232bcced4dc2e8f422c71"
+  },
+  {
+    "level": "L3",
+    "seed": 308,
+    "arm": "baseline",
+    "frames": 96,
+    "measurements_sha256": "8f0fc9aec49c991bbb0ac64203343c9c2ee97a6896baf7df793b9ccca2acc328",
+    "fit_sha256": "fde853179a225ba2da988ab272921340e05e7bc72206f5746e282c19524b9a21",
+    "converged": true,
+    "rank": 52,
+    "bound_hits": [
+      "objective_lens.hysteresis"
+    ],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 2,
+        "nfev": 16,
+        "cost": 546591.1867868652,
+        "optimality": 1204.546714121647,
+        "seconds": 128.37212229100987
+      },
+      {
+        "loss": "soft_l1",
+        "status": 2,
+        "nfev": 39,
+        "cost": 235.59284725421864,
+        "optimality": 18.16946604225829,
+        "seconds": 185.35520783392712
+      }
+    ],
+    "max_current_residual": null,
+    "initialization": null,
+    "sha256": "72c0cc383eecaae2ee8a3a05beec856431e5234f6ffdfb9101ce2c2340f18067"
+  },
+  {
+    "level": "L3",
+    "seed": 308,
+    "arm": "candidate",
+    "frames": 96,
+    "measurements_sha256": "8f0fc9aec49c991bbb0ac64203343c9c2ee97a6896baf7df793b9ccca2acc328",
+    "fit_sha256": "ae98e8b18d8cdbb0b9551bee89b3ec9492607af16ded0c66f02962fdbd90e3c0",
+    "converged": true,
+    "rank": 52,
+    "bound_hits": [
+      "objective_lens.hysteresis"
+    ],
+    "stages": [
+      {
+        "loss": "linear",
+        "status": 3,
+        "message": "`xtol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 23,
+        "cost": 485.8520277593534,
+        "optimality": 21.392894158601273,
+        "seconds": 108.48023966699839
+      },
+      {
+        "loss": "soft_l1",
+        "status": 3,
+        "message": "`xtol` termination condition is satisfied.",
+        "max_nfev": 40,
+        "nfev": 14,
+        "cost": 235.5925320871441,
+        "optimality": 16.03295131832386,
+        "seconds": 37.63616474997252
+      }
+    ],
+    "max_current_residual": 0.30266261984626674,
+    "initialization": {
+      "selected": "1.0",
+      "log_current_l2": {
+        "nominal": 3.284614728852128,
+        "0.5": 2.50788901285534,
+        "1.0": 0.30629006883079357,
+        "1.5": 1.0252517069963434
+      },
+      "initial_rows": 14
+    },
+    "sha256": "367225a8735f8ea78de5aac12dd222a5717479b648de240947a308645adc700f"
+  }
+]

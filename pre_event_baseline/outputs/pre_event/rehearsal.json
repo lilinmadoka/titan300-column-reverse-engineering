@@ -1,0 +1,78 @@
+[
+  {
+    "level": "L1",
+    "practice_seed": 50,
+    "frames": 16,
+    "parameters": 18,
+    "sha256": "f3a22e4e826e93b59d8c74da53d22abe0b106cd783841414db01ddcb6aab5a82",
+    "matches_archived_measurements_and_submission": true,
+    "bounds": [],
+    "calls": {
+      "info": 3,
+      "hidden_parameters": 1,
+      "state": 2,
+      "reset": 17,
+      "set_specimen": 16,
+      "set_lens": 64,
+      "set_deflector": 16,
+      "acquire": 16
+    }
+  },
+  {
+    "level": "L1",
+    "practice_seed": 364,
+    "frames": 59,
+    "parameters": 18,
+    "sha256": "a29303cd53f3ded59e91b72159b4130e09b6b7606ef4ab073f610074053303fb",
+    "matches_archived_measurements_and_submission": true,
+    "bounds": [],
+    "calls": {
+      "info": 3,
+      "hidden_parameters": 1,
+      "state": 2,
+      "reset": 60,
+      "set_specimen": 59,
+      "set_lens": 236,
+      "set_deflector": 59,
+      "acquire": 59
+    }
+  },
+  {
+    "level": "L2",
+    "practice_seed": 131,
+    "frames": 75,
+    "parameters": 33,
+    "sha256": "0b90f89d8258f29d1c257a7e484c3387d1293ee9e8d2044966860d7eaafb1d04",
+    "matches_archived_measurements_and_submission": true,
+    "bounds": [],
+    "calls": {
+      "info": 3,
+      "hidden_parameters": 1,
+      "state": 76,
+      "reset": 76,
+      "set_specimen": 75,
+      "set_lens": 633,
+      "set_deflector": 75,
+      "acquire": 75
+    }
+  },
+  {
+    "level": "L3",
+    "practice_seed": 3,
+    "frames": 96,
+    "parameters": 52,
+    "sha256": "50d52a64661c038304481477574ff5c3a159b230dbaeac4f8c8a52e7ac0987e7",
+    "matches_archived_measurements_and_submission": true,
+    "bounds": [],
+    "calls": {
+      "info": 3,
+      "hidden_parameters": 1,
+      "state": 97,
+      "reset": 97,
+      "set_specimen": 96,
+      "set_lens": 960,
+      "set_deflector": 96,
+      "acquire": 96
+    }
+  }
+]

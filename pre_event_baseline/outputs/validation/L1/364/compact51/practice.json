@@ -1,0 +1,189 @@
+{
+  "total": 0.9755585991604719,
+  "accuracy": 0.9739733964034676,
+  "interval": 0.9779364032959786,
+  "rows": [
+    {
+      "parameter": "diffraction_lens.z_mm",
+      "truth": 1058.0207078747878,
+      "error": 0.1535135536960297,
+      "prior_sigma": 2.0,
+      "accuracy": 0.9232432231519851,
+      "interval": 0.9393381859012068,
+      "claimed": "well",
+      "sigma": 0.12915862467699857
+    },
+    {
+      "parameter": "diffraction_lens.half_width_mm",
+      "truth": 5.719960528008883,
+      "error": -0.001955622934757706,
+      "prior_sigma": 0.75,
+      "accuracy": 0.9973925027536564,
+      "interval": 0.9949657164439966,
+      "claimed": "well",
+      "sigma": 0.0037948168510740657
+    },
+    {
+      "parameter": "diffraction_lens.gain",
+      "truth": 1.0025395626848514,
+      "error": 0.00047457858895394445,
+      "prior_sigma": 0.05,
+      "accuracy": 0.9905084282209211,
+      "interval": 0.9875735114327453,
+      "claimed": "well",
+      "sigma": 0.0006291424599484595
+    },
+    {
+      "parameter": "intermediate_lens.z_mm",
+      "truth": 1154.2370572192387,
+      "error": 0.1031088075592379,
+      "prior_sigma": 2.0,
+      "accuracy": 0.948445596220381,
+      "interval": 0.9585243947913937,
+      "claimed": "well",
+      "sigma": 0.08654053132916385
+    },
+    {
+      "parameter": "intermediate_lens.half_width_mm",
+      "truth": 5.001979377713276,
+      "error": -0.0022254107558765668,
+      "prior_sigma": 0.75,
+      "accuracy": 0.9970327856588312,
+      "interval": 0.9962589328727882,
+      "claimed": "well",
+      "sigma": 0.0028163364491178783
+    },
+    {
+      "parameter": "intermediate_lens.gain",
+      "truth": 0.9153023593544662,
+      "error": 0.0004425974354917983,
+      "prior_sigma": 0.05,
+      "accuracy": 0.991148051290164,
+      "interval": 0.9909956928715876,
+      "claimed": "well",
+      "sigma": 0.0004543060677852629
+    },
+    {
+      "parameter": "projector_lens_1.z_mm",
+      "truth": 1199.6785857984783,
+      "error": 0.08761027013292733,
+      "prior_sigma": 2.0,
+      "accuracy": 0.9561948649335363,
+      "interval": 0.9647963963378263,
+      "claimed": "well",
+      "sigma": 0.07297623373345795
+    },
+    {
+      "parameter": "projector_lens_1.half_width_mm",
+      "truth": 5.465612920457979,
+      "error": -0.0006863285111391448,
+      "prior_sigma": 0.75,
+      "accuracy": 0.9990848953184811,
+      "interval": 0.9965571900575745,
+      "claimed": "well",
+      "sigma": 0.0025910278733425073
+    },
+    {
+      "parameter": "projector_lens_1.gain",
+      "truth": 0.9461518878982268,
+      "error": 0.00030267601180311576,
+      "prior_sigma": 0.05,
+      "accuracy": 0.9939464797639377,
+      "interval": 0.9920162670546918,
+      "claimed": "well",
+      "sigma": 0.0004023992957802948
+    },
+    {
+      "parameter": "projector_lens_2.z_mm",
+      "truth": 1277.3547811348778,
+      "error": 0.07426579026491709,
+      "prior_sigma": 2.0,
+      "accuracy": 0.9628671048675415,
+      "interval": 0.9708532482828856,
+      "claimed": "well",
+      "sigma": 0.060043578715249415
+    },
+    {
+      "parameter": "projector_lens_2.half_width_mm",
+      "truth": 5.037441402304999,
+      "error": -0.00036419448872138105,
+      "prior_sigma": 0.75,
+      "accuracy": 0.9995144073483715,
+      "interval": 0.9956931229368033,
+      "claimed": "well",
+      "sigma": 0.0032441298659070224
+    },
+    {
+      "parameter": "projector_lens_2.gain",
+      "truth": 0.9260780218219143,
+      "error": 0.0002513533517797262,
+      "prior_sigma": 0.05,
+      "accuracy": 0.9949729329644055,
+      "interval": 0.9923108723408415,
+      "claimed": "well",
+      "sigma": 0.000387435423388038
+    },
+    {
+      "parameter": "image_deflector_upper.z_mm",
+      "truth": 952.4692968989225,
+      "error": 0.23661477330017533,
+      "prior_sigma": 2.0,
+      "accuracy": 0.8816926133499123,
+      "interval": 0.9105090939156095,
+      "claimed": "well",
+      "sigma": 0.19657333832776624
+    },
+    {
+      "parameter": "image_deflector_upper.gain_mT_per_unit",
+      "truth": 0.09309673924743694,
+      "error": 4.6127638822876516e-05,
+      "prior_sigma": 0.010000000000000002,
+      "accuracy": 0.9953872361177124,
+      "interval": 0.9964607519713368,
+      "claimed": "well",
+      "sigma": 3.551818796336391e-05
+    },
+    {
+      "parameter": "image_deflector_upper.rotation_deg",
+      "truth": -8.13570790953488,
+      "error": -0.009225568569696918,
+      "prior_sigma": 5.0,
+      "accuracy": 0.9981548862860606,
+      "interval": 0.9984335356443966,
+      "claimed": "well",
+      "sigma": 0.00784461008009114
+    },
+    {
+      "parameter": "image_deflector_lower.z_mm",
+      "truth": 993.3548963551444,
+      "error": 0.1863847748071521,
+      "prior_sigma": 2.0,
+      "accuracy": 0.906807612596424,
+      "interval": 0.9225968570996526,
+      "claimed": "well",
+      "sigma": 0.1677940745293196
+    },
+    {
+      "parameter": "image_deflector_lower.gain_mT_per_unit",
+      "truth": 0.10336046774623564,
+      "error": 3.2598987986631744e-05,
+      "prior_sigma": 0.010000000000000002,
+      "accuracy": 0.9967401012013368,
+      "interval": 0.9965318686816153,
+      "claimed": "well",
+      "sigma": 3.4802011128584263e-05
+    },
+    {
+      "parameter": "image_deflector_lower.rotation_deg",
+      "truth": 4.999093310806518,
+      "error": -0.008062933906213487,
+      "prior_sigma": 5.0,
+      "accuracy": 0.9983874132187573,
+      "interval": 0.9984396206906624,
+      "claimed": "well",
+      "sigma": 0.007814089490249686
+    }
+  ],
+  "nominal": 0.4685205713630069,
+  "coverage": 1.0
+}

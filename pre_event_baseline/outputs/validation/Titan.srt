@@ -1,0 +1,91 @@
+1
+00:00:00,500 --> 00:00:03,864
+How many images does it take to calibrate a microscope?
+
+2
+00:00:04,004 --> 00:00:08,121
+I tested that question on a public digital twin of the Titan three hundred.
+
+3
+00:00:08,261 --> 00:00:12,648
+Each dot shows where the beam landed after a change to the lenses or deflectors.
+
+4
+00:00:12,788 --> 00:00:17,857
+I used a physics model to choose settings that separate the effects of eighteen hidden parameters.
+
+5
+00:00:18,317 --> 00:00:24,837
+On ten new simulated columns, I compared the first sixteen images with sixteen randomly selected settings.
+
+6
+00:00:24,977 --> 00:00:30,910
+The designed sequence won six times. The uncertainty interval for the average difference includes zero.
+
+7
+00:00:31,050 --> 00:00:34,537
+Using all fifty-nine images improved the score on every column.
+
+8
+00:00:34,677 --> 00:00:39,867
+The largest improvement came here, where adding the first twelve extra images actually hurt.
+
+9
+00:00:40,327 --> 00:00:43,331
+At level two, I found a more serious problem.
+
+10
+00:00:43,471 --> 00:00:47,523
+The model could fit the images and still be far too confident about a lens.
+
+11
+00:00:47,663 --> 00:00:54,056
+I changed nineteen of the seventy-five settings, switching off two upstream lenses during selected measurements.
+
+12
+00:00:54,196 --> 00:00:57,757
+I also reduced the deflector drive in three of those measurements.
+
+13
+00:00:58,217 --> 00:01:00,895
+I tested both plans on five new columns.
+
+14
+00:01:01,035 --> 00:01:05,482
+The revised plan scored higher on all five, using the same number of images.
+
+15
+00:01:05,622 --> 00:01:12,074
+Across a hundred and sixty-five parameters, interval coverage rose from seventy-nine to ninety-two percent.
+
+16
+00:01:12,214 --> 00:01:16,397
+Both controls changed together. This test measures their combined effect.
+
+17
+00:01:16,857 --> 00:01:22,725
+Level three adds magnetic memory. A lens can respond differently depending on how you approach a setting.
+
+18
+00:01:22,865 --> 00:01:27,958
+I refitted three recorded experiments, removing one type of observation at a time.
+
+19
+00:01:28,098 --> 00:01:32,331
+Restoring beam current readings improved the mean score by about five hundredths.
+
+20
+00:01:32,471 --> 00:01:35,973
+Restoring the reverse paths improved it by nearly eight hundredths.
+
+21
+00:01:36,433 --> 00:01:39,224
+My strongest result is the level two correction.
+
+22
+00:01:39,364 --> 00:01:45,788
+By checking where uncertainty estimates failed, I could change the experiment and test the fix on fresh columns.
+
+23
+00:01:45,928 --> 00:01:52,242
+These are simulator results. The next question is whether the same strategy works on a physical microscope.

@@ -1,0 +1,1461 @@
+{
+  "level": "L2",
+  "isolate": true,
+  "seed": 821,
+  "acquisitions": 75,
+  "rows": [
+    {
+      "coil": "image_deflector_upper",
+      "drive": 5.0,
+      "settings": {},
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        1541.7528349919,
+        62.6269510658541
+      ],
+      "sigma_um": [
+        0.5652535711715926,
+        0.1697099763784712
+      ],
+      "counts": 933336,
+      "radius_um": 227.4319296033301
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 5.0,
+      "settings": {},
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        1325.4576467830648,
+        -194.1395237825116
+      ],
+      "sigma_um": [
+        0.4934605999858721,
+        0.18147201670945676
+      ],
+      "counts": 934321,
+      "radius_um": 227.3712367786343
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 5.0,
+      "settings": {},
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        1976.99836094883,
+        7.982864367712722
+      ],
+      "sigma_um": [
+        0.7121142210773064,
+        0.1683117730960235
+      ],
+      "counts": 934077,
+      "radius_um": 227.45616713228884
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 5.0,
+      "settings": {},
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        1643.4222168844717,
+        -355.6183692005134
+      ],
+      "sigma_um": [
+        0.599303191439597,
+        0.20935186660513616
+      ],
+      "counts": 932561,
+      "radius_um": 227.32984022405077
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {},
+      "up": false,
+      "current": 9.974798050990867e-10,
+      "xy_um": [
+        -1660.0468746819508,
+        1446.4809599057237
+      ],
+      "sigma_um": [
+        0.6356901169118171,
+        0.5628711574309985
+      ],
+      "counts": 933425,
+      "radius_um": 427.942284444141
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "diffraction_lens": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        296.3218852738938,
+        145.20189529420202
+      ],
+      "sigma_um": [
+        0.21157775572145374,
+        0.19134610404903674
+      ],
+      "counts": 934103,
+      "radius_um": 270.2702192851053
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "diffraction_lens": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        546.7647152707186,
+        150.27230922982827
+      ],
+      "sigma_um": [
+        0.265654469958199,
+        0.19154372011682338
+      ],
+      "counts": 933571,
+      "radius_um": 269.6188910172917
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "diffraction_lens": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -148.46225154215216,
+        -29.67497429746402
+      ],
+      "sigma_um": [
+        0.19162757022957003,
+        0.18453049544132225
+      ],
+      "counts": 933760,
+      "radius_um": 269.96218161788454
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "diffraction_lens": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1032.1701899524555,
+        -980.5674175519023
+      ],
+      "sigma_um": [
+        0.7428171283540734,
+        0.7344868395529467
+      ],
+      "counts": 934497,
+      "radius_um": 1233.4457645867278
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "diffraction_lens": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -348.2948130960372,
+        -224.29797837914344
+      ],
+      "sigma_um": [
+        0.6602659356088972,
+        0.6541045085669721
+      ],
+      "counts": 932618,
+      "radius_um": 1232.0732141856608
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "diffraction_lens": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1529.9718291481686,
+        -843.6215630009979
+      ],
+      "sigma_um": [
+        0.8419450599551609,
+        0.7122961288250076
+      ],
+      "counts": 935009,
+      "radius_um": 1233.2911233835293
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "diffraction_lens": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1813.7078460038986,
+        -2807.3018706610583
+      ],
+      "sigma_um": [
+        1.3460261127504767,
+        1.5414839679819459
+      ],
+      "counts": 935712,
+      "radius_um": 2285.2707917378707
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "diffraction_lens": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1019.8163824982539,
+        -1073.825303915225
+      ],
+      "sigma_um": [
+        1.238904810242237,
+        1.2463410307179277
+      ],
+      "counts": 933484,
+      "radius_um": 2282.555614718654
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "diffraction_lens": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2568.140973988461,
+        -2362.0556393346687
+      ],
+      "sigma_um": [
+        1.488746258772898,
+        1.4466090982684443
+      ],
+      "counts": 933009,
+      "radius_um": 2281.179384378397
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 2.0,
+      "settings": {
+        "diffraction_lens": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1703.620330208254,
+        -1499.214232175199
+      ],
+      "sigma_um": [
+        0.8820817656833063,
+        0.8355615292477152
+      ],
+      "counts": 932563,
+      "radius_um": 1233.988227019454
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {
+        "diffraction_lens": 0.66
+      },
+      "up": false,
+      "current": 9.974798050990867e-10,
+      "xy_um": [
+        12339.571652234628,
+        27.079222361913995
+      ],
+      "sigma_um": [
+        4.5945985016613795,
+        0.9325533506339391
+      ],
+      "counts": 933802,
+      "radius_um": 2481.9917767179163
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "intermediate_lens": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -635.1215736361513,
+        -429.9929024363587
+      ],
+      "sigma_um": [
+        0.3513966818312068,
+        0.31058400702024147
+      ],
+      "counts": 933278,
+      "radius_um": 471.17458716852025
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "intermediate_lens": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -354.93253294522304,
+        -153.7473822396638
+      ],
+      "sigma_um": [
+        0.298711739042563,
+        0.27658624657726577
+      ],
+      "counts": 932381,
+      "radius_um": 470.00093793422695
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "intermediate_lens": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -702.3347998942106,
+        -249.6769825608102
+      ],
+      "sigma_um": [
+        0.3660878933048435,
+        0.28500155907167085
+      ],
+      "counts": 933931,
+      "radius_um": 469.96066427924
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "intermediate_lens": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2420.470796354042,
+        -3798.668325737587
+      ],
+      "sigma_um": [
+        1.2548494295268942,
+        1.6202061463579722
+      ],
+      "counts": 933856,
+      "radius_um": 1774.229794753297
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "intermediate_lens": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2128.381509551984,
+        -2268.759900088686
+      ],
+      "sigma_um": [
+        1.1880922582607385,
+        1.218281043034879
+      ],
+      "counts": 933628,
+      "radius_um": 1771.8745248945952
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "intermediate_lens": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2483.6724817445447,
+        -2311.6177019735946
+      ],
+      "sigma_um": [
+        1.26929664336628,
+        1.228840431576184
+      ],
+      "counts": 932461,
+      "radius_um": 1771.0891597237417
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "intermediate_lens": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2029.2621803280094,
+        -8128.220197525785
+      ],
+      "sigma_um": [
+        1.762914848731865,
+        3.279398054679541
+      ],
+      "counts": 933144,
+      "radius_um": 3125.885281897091
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "intermediate_lens": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2512.0175937001063,
+        -5374.491861173606
+      ],
+      "sigma_um": [
+        1.8392399680436877,
+        2.4822928981012584
+      ],
+      "counts": 933857,
+      "radius_um": 3117.686345786568
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "intermediate_lens": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2926.082024406678,
+        -5372.49945347009
+      ],
+      "sigma_um": [
+        1.9139348188448626,
+        2.4845231392366562
+      ],
+      "counts": 934990,
+      "radius_um": 3125.0292383955452
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 2.0,
+      "settings": {
+        "intermediate_lens": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2382.9176108894526,
+        -3456.489013427438
+      ],
+      "sigma_um": [
+        1.2451447755544516,
+        1.523362322887894
+      ],
+      "counts": 932866,
+      "radius_um": 1771.9808814044397
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {
+        "intermediate_lens": 0.66
+      },
+      "up": false,
+      "current": 9.974798050990867e-10,
+      "xy_um": [
+        17054.25028037603,
+        4325.850592985948
+      ],
+      "sigma_um": [
+        6.353982329490923,
+        2.0599754153699874
+      ],
+      "counts": 935351,
+      "radius_um": 3531.4344627217542
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_1": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1021.3889302024554,
+        -862.9313339948267
+      ],
+      "sigma_um": [
+        0.47655442573873097,
+        0.4366765183799129
+      ],
+      "counts": 933242,
+      "radius_um": 563.0216056599756
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_1": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -776.8568203158115,
+        -438.827711573853
+      ],
+      "sigma_um": [
+        0.4160979020783821,
+        0.35026247928358356
+      ],
+      "counts": 931885,
+      "radius_um": 561.8285040939214
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "projector_lens_1": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -939.6910447936976,
+        -451.5453392048977
+      ],
+      "sigma_um": [
+        0.4548913701721683,
+        0.3519782995481655
+      ],
+      "counts": 933993,
+      "radius_um": 561.4106567232598
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_1": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2228.672739676294,
+        -5551.723315366335
+      ],
+      "sigma_um": [
+        1.295927858089612,
+        2.2032378646476545
+      ],
+      "counts": 933749,
+      "radius_um": 1990.048427056658
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_1": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2387.9450540494167,
+        -3744.290030885381
+      ],
+      "sigma_um": [
+        1.3306159486060964,
+        1.67017881142764
+      ],
+      "counts": 932480,
+      "radius_um": 1986.1204164894664
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "projector_lens_1": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2458.931330141246,
+        -3329.3167276246927
+      ],
+      "sigma_um": [
+        1.3448881292748263,
+        1.5577949646160287
+      ],
+      "counts": 933976,
+      "radius_um": 1984.3491945285193
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_1": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        4.638457032130149,
+        -10565.119793309601
+      ],
+      "sigma_um": [
+        1.7529425669352465,
+        4.087924701689283
+      ],
+      "counts": 932022,
+      "radius_um": 3366.877342439127
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_1": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1479.5203332197389,
+        -7761.549290177432
+      ],
+      "sigma_um": [
+        1.8090390664443525,
+        3.2318758144683803
+      ],
+      "counts": 936079,
+      "radius_um": 3362.9773796824634
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "projector_lens_1": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1807.197205453203,
+        -6907.164514528407
+      ],
+      "sigma_um": [
+        1.8581116191043887,
+        2.9850415717823715
+      ],
+      "counts": 933103,
+      "radius_um": 3371.144262754778
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 2.0,
+      "settings": {
+        "projector_lens_1": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2058.360245504007,
+        -4627.60032162097
+      ],
+      "sigma_um": [
+        1.2593273865604957,
+        1.9229441553501156
+      ],
+      "counts": 932775,
+      "radius_um": 1985.1262486094781
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {
+        "projector_lens_1": 0.66
+      },
+      "up": false,
+      "current": 9.974798050990867e-10,
+      "xy_um": [
+        17807.113698361856,
+        8260.448117584232
+      ],
+      "sigma_um": [
+        6.640939969420168,
+        3.353551920694583
+      ],
+      "counts": 934411,
+      "radius_um": 3894.706334551315
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_2": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        253.58177223116354,
+        104.93199059424995
+      ],
+      "sigma_um": [
+        0.1499489337906106,
+        0.12634253503578408
+      ],
+      "counts": 932621,
+      "radius_um": 22.89367969888411
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_2": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        295.88207253196833,
+        59.659759013398755
+      ],
+      "sigma_um": [
+        0.15928898790870924,
+        0.12260460532491343
+      ],
+      "counts": 932251,
+      "radius_um": 23.818944301095378
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "projector_lens_2": 0.38
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        78.14450546682117,
+        9.563117422752141
+      ],
+      "sigma_um": [
+        0.12390787640081444,
+        0.12088399441509744
+      ],
+      "counts": 932809,
+      "radius_um": 22.308827118390344
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_2": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1281.3482077049061,
+        -960.2596835496524
+      ],
+      "sigma_um": [
+        0.5348178579490629,
+        0.44704561522431224
+      ],
+      "counts": 934807,
+      "radius_um": 516.803296983899
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_2": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1082.0621532106152,
+        -535.2823515073244
+      ],
+      "sigma_um": [
+        0.47802675392684224,
+        0.3459066896307372
+      ],
+      "counts": 935366,
+      "radius_um": 513.0265343036575
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "projector_lens_2": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1005.6825430098672,
+        -414.47377483642026
+      ],
+      "sigma_um": [
+        0.4567977811885868,
+        0.32418307242389877
+      ],
+      "counts": 935018,
+      "radius_um": 511.4474565669572
+    },
+    {
+      "coil": "image_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_2": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2461.014710514643,
+        -2764.442322568479
+      ],
+      "sigma_um": [
+        1.0290342953689553,
+        1.122266511030326
+      ],
+      "counts": 933346,
+      "radius_um": 1068.2782353305558
+    },
+    {
+      "coil": "image_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "projector_lens_2": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -2273.5462758181206,
+        -1767.7670352738314
+      ],
+      "sigma_um": [
+        0.9723296081140372,
+        0.8329443789258363
+      ],
+      "counts": 933695,
+      "radius_um": 1053.4343385748089
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 2.0,
+      "settings": {
+        "projector_lens_2": 0.88
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1959.9484956911756,
+        -1330.8922209557795
+      ],
+      "sigma_um": [
+        0.8844504636378272,
+        0.7276271121506468
+      ],
+      "counts": 932621,
+      "radius_um": 1053.6577340729118
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 2.0,
+      "settings": {
+        "projector_lens_2": 0.66
+      },
+      "up": false,
+      "current": 9.972216825992025e-10,
+      "xy_um": [
+        -1089.60498462798,
+        -760.218757400698
+      ],
+      "sigma_um": [
+        0.4799226123547102,
+        0.394564684620825
+      ],
+      "counts": 933189,
+      "radius_um": 512.687505692471
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {
+        "projector_lens_2": 0.66
+      },
+      "up": false,
+      "current": 9.974798050990867e-10,
+      "xy_um": [
+        5153.492099523412,
+        -581.2053759860205
+      ],
+      "sigma_um": [
+        1.9313368785693659,
+        0.4564534435573814
+      ],
+      "counts": 933931,
+      "radius_um": 1071.5096609603377
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "objective_lens": 0.08,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        -188.31982568152293,
+        -74.46061085422906
+      ],
+      "sigma_um": [
+        0.15058408494026662,
+        0.13773051575774586
+      ],
+      "counts": 14711464,
+      "radius_um": 479.4535629674133
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "objective_lens": 0.08,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        230.55622213029338,
+        36.95990159747813
+      ],
+      "sigma_um": [
+        0.15746096723609207,
+        0.1357986265875996
+      ],
+      "counts": 14716696,
+      "radius_um": 477.5264397126353
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "objective_lens": 0.14,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        -2973.9637599980642,
+        -2291.2486946754284
+      ],
+      "sigma_um": [
+        1.0698886904696414,
+        0.8391253365239479
+      ],
+      "counts": 14714348,
+      "radius_um": 1658.2114875925486
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "objective_lens": 0.14,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        -1792.704606678324,
+        -842.2466046822778
+      ],
+      "sigma_um": [
+        0.674202567279878,
+        0.3843172883406616
+      ],
+      "counts": 14709080,
+      "radius_um": 1652.7336114071802
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "objective_lens": 0.21,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        -5492.276962635129,
+        -8243.016631808985
+      ],
+      "sigma_um": [
+        1.985233111685943,
+        2.927634020141163
+      ],
+      "counts": 14717942,
+      "radius_um": 3698.1354086201827
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 4.0,
+      "settings": {
+        "objective_lens": 0.21,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        -4193.932197958808,
+        -4035.184502293437
+      ],
+      "sigma_um": [
+        1.5491104408255885,
+        1.496733990058689
+      ],
+      "counts": 14705221,
+      "radius_um": 3685.555811293863
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 7.0,
+      "settings": {
+        "mini_condenser": 0.7,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        2672.4275783926446,
+        240.41177475312423
+      ],
+      "sigma_um": [
+        0.9430902165516893,
+        0.1470401557434807
+      ],
+      "counts": 14706992,
+      "radius_um": 89.42534956995414
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 7.0,
+      "settings": {
+        "mini_condenser": 0.7,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        2294.051189405939,
+        -294.72602993849625
+      ],
+      "sigma_um": [
+        0.8119202129657809,
+        0.1586858151097557
+      ],
+      "counts": 14716170,
+      "radius_um": 88.94450369053628
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.1,
+      "settings": {
+        "mini_condenser": 0.7,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.571144570783476e-08,
+      "xy_um": [
+        6.583562213986998,
+        0.45182635305977215
+      ],
+      "sigma_um": [
+        0.12175076615314678,
+        0.12089016326305022
+      ],
+      "counts": 14708903,
+      "radius_um": 135.42858162478618
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 7.0,
+      "settings": {
+        "mini_condenser": 1.45,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        2366.0,
+        434.0
+      ],
+      "sigma_um": [
+        0.8367494308333887,
+        0.19358101663128027
+      ],
+      "counts": 14710734,
+      "radius_um": 1.0
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 7.0,
+      "settings": {
+        "mini_condenser": 1.45,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        2173.8526713563556,
+        -75.72156160250438
+      ],
+      "sigma_um": [
+        0.7702575334087282,
+        0.12292702550844521
+      ],
+      "counts": 14704459,
+      "radius_um": 13.403918265199183
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.1,
+      "settings": {
+        "mini_condenser": 1.45,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.571144570783476e-08,
+      "xy_um": [
+        72.87914982522508,
+        14.0
+      ],
+      "sigma_um": [
+        0.1227010947355185,
+        0.1201
+      ],
+      "counts": 14713210,
+      "radius_um": 1.0
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 7.0,
+      "settings": {
+        "mini_condenser": 1.9,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        2086.148993813944,
+        502.89318636282536
+      ],
+      "sigma_um": [
+        0.7399975922762952,
+        0.21319336854196377
+      ],
+      "counts": 14706624,
+      "radius_um": 63.33181756057485
+    },
+    {
+      "coil": "beam_deflector_lower",
+      "drive": 7.0,
+      "settings": {
+        "mini_condenser": 1.9,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        2054.254321397114,
+        38.471449581887974
+      ],
+      "sigma_um": [
+        0.728983778637998,
+        0.12105175196900814
+      ],
+      "counts": 14713760,
+      "radius_um": 63.14355068927968
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.1,
+      "settings": {
+        "mini_condenser": 1.9,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.571144570783476e-08,
+      "xy_um": [
+        137.8516817035956,
+        32.54826353921746
+      ],
+      "sigma_um": [
+        0.13027361175437407,
+        0.12105875958514503
+      ],
+      "counts": 14712224,
+      "radius_um": 102.90738668257873
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {
+        "c3_lens": 0.35
+      },
+      "up": false,
+      "current": 9.984500421973312e-10,
+      "xy_um": [
+        -1463.5521595024943,
+        784.4592359734846
+      ],
+      "sigma_um": [
+        0.5584610681849688,
+        0.333405240821891
+      ],
+      "counts": 936512,
+      "radius_um": 324.7947141510905
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {
+        "c3_lens": 0.65
+      },
+      "up": false,
+      "current": 9.99284543514655e-10,
+      "xy_um": [
+        -381.07624944866245,
+        117.89971437502943
+      ],
+      "sigma_um": [
+        0.1863100492285721,
+        0.13168285147216746
+      ],
+      "counts": 934092,
+      "radius_um": 82.23400499890214
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {
+        "c3_lens": 0.95
+      },
+      "up": false,
+      "current": 1.000122069772168e-09,
+      "xy_um": [
+        1539.0249442902295,
+        -165.04094080008213
+      ],
+      "sigma_um": [
+        0.5808559464583459,
+        0.17497192011840756
+      ],
+      "counts": 935204,
+      "radius_um": 291.978738657767
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {
+        "c3_lens": 1.25
+      },
+      "up": false,
+      "current": 1.000962685285944e-09,
+      "xy_um": [
+        4093.9930804261808,
+        352.2402568177213
+      ],
+      "sigma_um": [
+        1.5174556524535756,
+        0.3490844073422853
+      ],
+      "counts": 937630,
+      "radius_um": 783.3140621355011
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {
+        "c3_lens": 1.55
+      },
+      "up": false,
+      "current": 1.001806426729303e-09,
+      "xy_um": [
+        6909.125702347596,
+        1975.2785041623365
+      ],
+      "sigma_um": [
+        2.560611034050859,
+        0.8987442339891171
+      ],
+      "counts": 937214,
+      "radius_um": 1375.862698837308
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {
+        "c3_lens": 1.3
+      },
+      "up": true,
+      "current": 1.0011030611685963e-09,
+      "xy_um": [
+        4556.297000637753,
+        540.607668633339
+      ],
+      "sigma_um": [
+        1.688250031104759,
+        0.40852302344226815
+      ],
+      "counts": 936099,
+      "radius_um": 875.3348488779238
+    },
+    {
+      "coil": "gun_deflector",
+      "drive": 1.5,
+      "settings": {
+        "c3_lens": 1.3
+      },
+      "up": false,
+      "current": 1.0011030611685963e-09,
+      "xy_um": [
+        4555.443535348795,
+        539.7108663472982
+      ],
+      "sigma_um": [
+        1.6880829452678354,
+        0.4080860405681988
+      ],
+      "counts": 937684,
+      "radius_um": 876.2367301314335
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "mini_condenser": 1.6,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": true,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        1302.0,
+        265.99957552950724
+      ],
+      "sigma_um": [
+        0.4712350687289731,
+        0.1518801604727502
+      ],
+      "counts": 14710092,
+      "radius_um": 1.0
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "mini_condenser": 1.6,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        1302.0,
+        265.9996632023032
+      ],
+      "sigma_um": [
+        0.4712350687289731,
+        0.15188017873232482
+      ],
+      "counts": 14715065,
+      "radius_um": 1.0
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "objective_lens": 0.16,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": true,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        -3886.8260142235167,
+        -3622.7925885788827
+      ],
+      "sigma_um": [
+        1.3948151444140988,
+        1.304832846906219
+      ],
+      "counts": 14712536,
+      "radius_um": 2175.6454595398022
+    },
+    {
+      "coil": "beam_deflector_upper",
+      "drive": 4.0,
+      "settings": {
+        "objective_lens": 0.16,
+        "c1_lens": 0.0,
+        "c2_lens": 0.0
+      },
+      "up": false,
+      "current": 1.5711392791168474e-08,
+      "xy_um": [
+        -3886.995740798735,
+        -3621.809321430933
+      ],
+      "sigma_um": [
+        1.394860396844899,
+        1.30451130724058
+      ],
+      "counts": 14701348,
+      "radius_um": 2174.805976053074
+    }
+  ]
+}

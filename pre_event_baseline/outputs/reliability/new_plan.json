@@ -1,0 +1,32 @@
+{
+  "scope": "Pre-event local spot check only; not used for development. No replacements. Freeze before collection, score all at end.",
+  "selection": "Next four titan:pre15 IDs after excluding all history, reserved IDs and the 80-column cohort",
+  "samples": {
+    "L3": [
+      28,
+      439
+    ],
+    "L2": [
+      251,
+      620
+    ]
+  },
+  "primary": {
+    "L2": "weighted",
+    "L3": "candidate"
+  },
+  "secondary": "L2 candidate (C3 calibration only)",
+  "metrics": "Pass count, paired score with local zero on failure, successful coverage, interval, C3 error. Do not reselect parameters or model on this set.",
+  "hashes": {
+    "src/titan_blind.py": "d7ecc1875ca2f2f329712fea7bf0e7ec950cd44aa3b8915024decd3dd95aeb95",
+    "src/titan_validation.py": "cb9f9e6bddaa790bce711c0ced405c59a3f6470e91fc2878de5d7b955394ad03",
+    "src/titan_l1.py": "8c78b3b2de0c776a6c1e2a13b17ac13edb8c576b33789eb4a77dd5751e933138",
+    "src/titan_policy.py": "1bb83708449f71a1f4ec9a6dfc982ad04c8706b85a3717668301d84a3eefe06a",
+    "src/titan_extended.py": "b586cdafc879101d727562a0b2997e5503c50bc50b300f40acd514f4a32d9d6f",
+    "src/titan_reliable.py": "1c802b2917257afedf73757fb41c8ee98a3d082bae21dd30b295c0d2f7fa3d55",
+    "outputs/reliability/nominal_c3.json": "24cfbf1fd29f3edb04ecd49a813b2176db20cb60436d3fb79b70cd552ffb09a0",
+    "outputs/reliability/nominal_other.json": "4ab0efbdefbdb9229e2717ce27be9cc795f5fcdfe1600f34e22762a6650e7d66",
+    "tools/reliability/check_new.py": "4f68cd2dd082a5854ad4c4ead0dc9ce2a107da11b1110ad5f9a707ebf1484185",
+    "tools/reliability/compare.py": "59bca1556b8e40c865f3cd5fa217d3e80919bb35bbff3a480f8da3bdbc164905"
+  }
+}

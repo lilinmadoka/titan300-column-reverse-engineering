@@ -1,0 +1,29 @@
+{
+  "beijing": "2026-12-15 02:32:57",
+  "state": "\u672c\u5730\u8bc4\u6d4b\u7ed3\u675f",
+  "finished": 80,
+  "frames": 5940,
+  "levels": {
+    "L1": {
+      "planned": 30,
+      "ok": 30,
+      "failed": 0,
+      "frames": 1770,
+      "started": 30
+    },
+    "L2": {
+      "planned": 30,
+      "ok": 30,
+      "failed": 0,
+      "frames": 2250,
+      "started": 30
+    },
+    "L3": {
+      "planned": 20,
+      "ok": 10,
+      "failed": 10,
+      "frames": 1920,
+      "started": 20
+    }
+  }
+}

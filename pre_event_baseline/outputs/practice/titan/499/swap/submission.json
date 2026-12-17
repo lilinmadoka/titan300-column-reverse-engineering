@@ -1,0 +1,112 @@
+{
+  "estimates": {
+    "diffraction_lens": {
+      "gain": [
+        0.9761341000579783,
+        0.0006482918213716522
+      ],
+      "half_width_mm": [
+        4.430735207270388,
+        0.0031847360726854406
+      ],
+      "z_mm": [
+        1065.4609373237806,
+        0.1313924572739673
+      ]
+    },
+    "image_deflector_lower": {
+      "gain_mT_per_unit": [
+        0.09960065725903916,
+        3.54793048960514e-05
+      ],
+      "rotation_deg": [
+        -1.272507051483547,
+        0.007565734170873672
+      ],
+      "z_mm": [
+        991.0013891983448,
+        0.17822942732455593
+      ]
+    },
+    "image_deflector_upper": {
+      "gain_mT_per_unit": [
+        0.0990744279587408,
+        3.844367255053188e-05
+      ],
+      "rotation_deg": [
+        -3.182387188082812,
+        0.007309313459060974
+      ],
+      "z_mm": [
+        948.8175061546705,
+        0.20939917601399466
+      ]
+    },
+    "intermediate_lens": {
+      "gain": [
+        1.06441056444595,
+        0.0005468474978056325
+      ],
+      "half_width_mm": [
+        4.752125618075493,
+        0.002675347137264741
+      ],
+      "z_mm": [
+        1153.7499215106925,
+        0.09077742463956431
+      ]
+    },
+    "projector_lens_1": {
+      "gain": [
+        1.0122153241844534,
+        0.0004524997971513767
+      ],
+      "half_width_mm": [
+        4.352867539868981,
+        0.0022409326980198166
+      ],
+      "z_mm": [
+        1200.4134296981365,
+        0.0754675594112753
+      ]
+    },
+    "projector_lens_2": {
+      "gain": [
+        0.9332496251403277,
+        0.0004005893344382944
+      ],
+      "half_width_mm": [
+        5.1411459631458465,
+        0.0033311606241211763
+      ],
+      "z_mm": [
+        1277.263751264933,
+        0.060944480700594716
+      ]
+    }
+  },
+  "identifiability": {
+    "diffraction_lens.gain": "well",
+    "diffraction_lens.half_width_mm": "well",
+    "diffraction_lens.z_mm": "well",
+    "image_deflector_lower.gain_mT_per_unit": "well",
+    "image_deflector_lower.rotation_deg": "well",
+    "image_deflector_lower.z_mm": "well",
+    "image_deflector_upper.gain_mT_per_unit": "well",
+    "image_deflector_upper.rotation_deg": "well",
+    "image_deflector_upper.z_mm": "well",
+    "intermediate_lens.gain": "well",
+    "intermediate_lens.half_width_mm": "well",
+    "intermediate_lens.z_mm": "well",
+    "projector_lens_1.gain": "well",
+    "projector_lens_1.half_width_mm": "well",
+    "projector_lens_1.z_mm": "well",
+    "projector_lens_2.gain": "well",
+    "projector_lens_2.half_width_mm": "well",
+    "projector_lens_2.z_mm": "well"
+  },
+  "team": "Solo",
+  "level": "L1",
+  "seed": 499,
+  "acquisitions": 59
+}
